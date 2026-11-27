@@ -31,11 +31,10 @@ export function Games({ appid }: { appid?: string }) {
 function Discover() {
   const [kind, setKind] = useState<string>("demos");
   const [tags, setTags] = useState<string[]>(["incremental", "idler"]);
-  const [mac, setMac] = useState(false);
   const [price, setPrice] = useState<number | undefined>(undefined);
   const q = useQuery({
-    queryKey: ["steam_discover", kind, tags.join(","), mac, price],
-    queryFn: () => runTool("steam_discover", { kind, tags, mac_only: mac, limit: 36, ...(price !== undefined ? { max_price_usd: price } : {}) }),
+    queryKey: ["steam_discover", kind, tags.join(","), price],
+    queryFn: () => runTool("steam_discover", { kind, tags, limit: 36, ...(price !== undefined ? { max_price_usd: price } : {}) }),
     enabled: tags.length > 0,
     staleTime: 5 * 60_000,
   });
@@ -56,7 +55,7 @@ function Discover() {
             <Field label="Price">
               <div className="inline-flex flex-wrap rounded-xl bg-white/[0.04] p-1 ring-1 ring-inset ring-white/10">{PRICES.map(([l, v]) => <button key={l} className={chip(price === v)} aria-pressed={price === v} onClick={() => setPrice(v)}>{l}</button>)}</div>
             </Field>
-            <label className="flex min-h-11 items-center gap-2.5 text-ink2"><input type="checkbox" checked={mac} onChange={(e) => setMac(e.target.checked)} className="size-5 accent-[var(--color-gold)]" /> Mac build only</label>
+            <p className="min-h-11 content-center text-sm text-muted">Windows games are fine: CrossOver Steam is the main way to play.</p>
           </div>
         </div>
       </Card>
@@ -73,7 +72,6 @@ function Discover() {
                     <div className="space-y-2 p-3.5">
                       <div className="line-clamp-2 font-semibold leading-snug text-ink group-hover:text-gold">{g.name}</div>
                       <div className="flex flex-wrap gap-1.5">
-                        <Badge tone={g.platforms.mac ? "teal" : "muted"}>{g.platforms.mac ? "Mac ✓" : "Windows"}</Badge>
                         <Badge>{usd(g.price_usd)}</Badge>
                         {g.is_demo && <Badge tone="gold">demo</Badge>}
                         {g.youtube_videos_stored === 0 && <Badge tone="gold" dot>no YT yet</Badge>}
@@ -145,7 +143,7 @@ function GameCard({ env }: { env: any }) {
     mutationFn: () => post("/api/ideas", { title: g.name, game: g.name, status: "idea", evidence: { source: "steam_game", appid: g.appid, price: g.price.text, mac: g.platforms.mac, demo: g.brimlo_checks.demo.ok, reviews: g.reviews, players_now: g.players_now, youtube_videos_stored: g.youtube_coverage_local_db.videos, url: g.links.steam } }),
     onSuccess: () => { toast({ title: "Saved to Ideas", body: g.name, tone: "ok" }); qc.invalidateQueries({ queryKey: ["ideas"] }); },
   });
-  const checks: [string, any][] = [["Mac", g.brimlo_checks.mac], ["Budget", g.brimlo_checks.budget], ["Demo", g.brimlo_checks.demo], ["Fresh", g.brimlo_checks.fresh]];
+  const checks: [string, any][] = [["Runs", g.brimlo_checks.runs ?? g.brimlo_checks.mac], ["Budget", g.brimlo_checks.budget], ["Demo", g.brimlo_checks.demo], ["Fresh", g.brimlo_checks.fresh]];
   const hist = (g.history ?? []).map((h: any) => ({ day: h.taken_at.slice(5), players: h.players }));
   return (
     <div className="space-y-5">
@@ -160,7 +158,7 @@ function GameCard({ env }: { env: any }) {
             <p className="mt-3 line-clamp-3 text-ink2">{g.short_description}</p>
             <div className="mt-4 flex flex-wrap gap-2">
               <Badge tone="gold">{g.price.text}{g.price.discount_percent ? ` (−${g.price.discount_percent}%)` : ""}</Badge>
-              <Badge tone={g.platforms.mac ? "teal" : "bad"} dot>{g.platforms.mac ? "Mac build" : "Windows only"}</Badge>
+              <Badge>{g.platforms.mac ? "Mac + Windows" : "Windows · CrossOver"}</Badge>
               {g.demo_appids.length > 0 && <Badge tone="teal">demo</Badge>}
               {g.tags.slice(0, 5).map((t: string) => <Badge key={t}>{t}</Badge>)}
             </div>

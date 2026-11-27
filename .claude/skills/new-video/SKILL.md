@@ -46,4 +46,4 @@ Plan one video end to end and save it in the repo. Write in **simple English, sh
 - One game = one video. Never plan a "Part 2".
 - If the game is a demo/playtest with an end date, put the deadline in bold at the top; that usually makes it 🔥 FAST (publish within 1–2 days).
 - Publish time: the 2:30–4:00 AM Dhaka window (3:30–5 PM ET), as soon as the video is ready. No fixed upload days, and never write upload days in the description.
-- Score the title options with `brimlo_score_title` (free, no quota) and note the score next to each option. Do not spend vidIQ credits here unless he asks. For a deeper check use `brimlo_idea_engine` (about 204 units, say the cost first).
+- Score the title options with `brimlo_score_title` (free, no quota; pass `game` so it checks the no-game-name rule) and note the score next to each option. Do not spend vidIQ credits here unless he asks. For a deeper check use `brimlo_idea_engine` (about 204 units, say the cost first).

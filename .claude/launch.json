@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "brimlo-radar",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd tools/research && node scripts/dev.mjs"],
+      "port": 5173
+    }
+  ]
+}

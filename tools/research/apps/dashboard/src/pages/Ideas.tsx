@@ -24,7 +24,7 @@ export function Ideas() {
   const del = useMutation({ mutationFn: (id: number) => api(`/api/ideas/${id}`, { method: "DELETE" }), onSuccess: inv });
   return (
     <>
-      <PageTitle title="Ideas" icon={Lightbulb} sub="Video ideas with their evidence. Claude saves ideas here too (idea_save). Rules: one game = one video, and check Mac/CrossOver first." />
+      <PageTitle title="Ideas" icon={Lightbulb} sub="Video ideas with their evidence. Claude saves ideas here too (idea_save). Rules: one game = one video, GO or FOLLOW only, and run the 10-minute CrossOver Steam test first." />
       <Card className="mb-6">
         <form className="flex flex-col gap-3 md:flex-row" onSubmit={(e) => { e.preventDefault(); if (title.trim().length >= 3) add.mutate(); }}>
           <Input icon={Lightbulb} value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Idea or video title" className="md:flex-[2]" aria-label="Idea" />

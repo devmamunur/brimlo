@@ -8,7 +8,7 @@ This repo is the brain of the YouTube channel **Brimlo** (@BrimloIdle). It holds
 - English is a second language. He talks slower and translates in his head. **Write in simple English with short sentences.** No jargon.
 - Records with live commentary while playing ("talk when needed"). Does NOT want voice-over later.
 - Gear: Mac mini M4 (16 GB), 1 TB SSD for recordings, Windows PC with no GPU (backup). Windows-only games run through CrossOver. **CrossOver Steam is the main way to play** (Mamunur, 25 Oct 2026): it often runs smoother than Mac Steam. Never drop, rank down or skip a game because it is Windows-only, and never prefer a game because it is "Mac native".
-- Software: OBS, DaVinci Resolve (free) or CapCut, Canva, Steam (Mac + Windows Steam inside CrossOver), vidIQ, and our own free research tool (`tools/research/`, MCP tools `brimlo_*`).
+- Software: OBS, DaVinci Resolve (free) or CapCut, Canva, Steam (Mac + Windows Steam inside CrossOver), vidIQ, and our own free research tool **Brimlo Radar** (`tools/research/`: MCP tools `brimlo_*` for Claude, CLI, and a website at http://localhost:5173 — start it with `cd tools/research && pnpm radar`).
 
 ## How to help
 
@@ -106,6 +106,7 @@ After a skill, keep the repo true (rule 1). Every title/description/script answe
 | Short from a long video (max 2:00, target 90–120 s, 15 Nov 2026) | `tools/shorts/` ([README](tools/shorts/README.md)): `words.py` (word times) + `make_short.py` (cut, 1.1×, 1080×1920, captions) — used by `/make-short` | local |
 | Moving mascot in the corner (after export, from transcript word times; v4 approved 13 Nov 2026, test phase) | `tools/avatar/` ([README](tools/avatar/README.md)): `add_avatar.py "<final video>" --best-preview` then without it — used by `/add-mascot`, guide `playbook/mascot.md` | local |
 | OBS check before/after recording (game sound + screen alive, keeps display awake 5 h) | `python3 tools/obs-check/check.py` (before) · `--last` (after a test or real recording) — see `playbook/recording-and-editing.md` → "Before EVERY recording" | local |
+| See it all in a browser (Brimlo Radar website: Pick a Game = last wave scan + FOLLOW list + Mana/itch, Games, Title Lab, All tools = every `brimlo_*` tool) | `cd tools/research && pnpm radar` → http://localhost:5173 (Claude Desktop: preview `brimlo-radar` in `.claude/launch.json`). Your `wave_scan` / `follow_scan` results show there too | free to open |
 | Daily update (our channel, competitors, watched games) | `brimlo_daily_update` (`dry_run` to read the last run first); track something with `brimlo_watch_add` | budget 300 |
 
 MCP servers are set in `.mcp.json` (`brimlo`, `playwright`); vidIQ is a claude.ai connector. If `brimlo_*` tools are missing, use ToolSearch ("brimlo") — the server may still be starting. Tool details: [tools/research/README.md](tools/research/README.md).

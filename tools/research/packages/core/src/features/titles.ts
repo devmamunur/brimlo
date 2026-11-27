@@ -24,8 +24,9 @@ export function creatorNames(): string[] {
 export const scoreTitleInput = z.object({
   title: z.string().min(3).optional().describe("One title to score"),
   titles: z.array(z.string().min(3)).max(5).optional().describe("Up to 5 titles to score and compare"),
-  keyword: z.string().optional().describe("Main keyword the title should contain. Default: 'incremental'"),
-  check_demand: z.boolean().default(true).describe("Check YouTube autocomplete for the keyword (free, no quota)"),
+  game: z.string().optional().describe("The game's name. Titles must NOT contain it (titles.md rule 1); give it so the check runs"),
+  keyword: z.string().optional().describe("Optional search phrase for the autocomplete demand check (not required in the title)"),
+  check_demand: z.boolean().default(true).describe("Check YouTube autocomplete for the keyword (free, no quota). Skipped when no keyword is given"),
 });
 export interface TitleDeps {
   suggest?: (q: string) => Promise<string[]>;
@@ -36,20 +37,20 @@ export async function scoreTitleTool(input: z.infer<typeof scoreTitleInput>, dep
   if (!list.length) throw new Error("Give `title` or `titles`.");
   let suggestions: string[] | null = null;
   const warnings: string[] = [];
-  if (i.check_demand) {
+  if (i.check_demand && i.keyword) {
     try {
-      suggestions = await (deps.suggest ?? suggest)((i.keyword ?? "incremental game").toLowerCase());
+      suggestions = await (deps.suggest ?? suggest)(i.keyword.toLowerCase());
     } catch {
       warnings.push("Autocomplete failed. The 'demand' part was skipped.");
     }
   }
   const reference = allVideoRows(!config().demo).filter((v) => !isShort(v.duration_sec)).slice(0, 150).map((v) => ({ id: v.id, title: v.title, views: v.views }));
   const names = creatorNames();
-  const results = list.map((t) => scoreTitle(t, { keyword: i.keyword, creatorNames: names, suggestions, reference: reference.length >= 10 ? reference : null }));
+  const results = list.map((t) => scoreTitle(t, { game: i.game, keyword: i.keyword, creatorNames: names, suggestions, reference: reference.length >= 10 ? reference : null }));
   if (!names.length) warnings.push("No competitors are tracked, so creator names were not checked. Run competitors_seed.");
   const ranked = [...results].sort((a, b) => b.score - a.score);
   return {
-    data: { results, ranking: ranked.map((r) => ({ title: r.title, score: r.score })), best: ranked[0]?.title, how: "Checklist score from playbook/titles.md: length 15, template 15, keyword 15, CAPS 10, rules (no emoji/creator names) 10, power words 15, clarity 10, demand 5, proven-shape 5. Parts that cannot be checked are left out and the score is rescaled. It is not a prediction of views." },
+    data: { results, ranking: ranked.map((r) => ({ title: r.title, score: r.score })), best: ranked[0]?.title, how: "Checklist score from playbook/titles.md (27 Nov 2026): pattern 20 (house 'I [chore] 100% of [GIANT] With [tiny tool]' > P1–P7 > other 'I…'), length 15 (30–55 chars, 5–9 words), banned 20 (game name, Demo, incremental, emoji, creator names, series), style 10 (Title Case, max 1 CAPS word), first person 10, hook 15 (1,000,000+ in digits / giant vs tiny / twist), clarity 10, demand 5, proven-shape 5. Parts that cannot be checked are left out and the score is rescaled. Not a prediction of views; a bold joke title with a lower score is fine (rule 6)." },
     summary: results.length === 1 ? `"${results[0]!.title}": ${results[0]!.score}/100 (${results[0]!.label}). Top fix: ${results[0]!.fixes[0] ?? "none"}` : `Best of ${results.length}: "${ranked[0]!.title}" (${ranked[0]!.score}/100).`,
     source: "local",
     fetched_at: new Date().toISOString(),
@@ -96,7 +97,7 @@ export async function titlePatterns(input: z.infer<typeof titlePatternsInput>, d
     byTpl.set(k, [...(byTpl.get(k) ?? []), x]);
   }
   const patterns = [...byTpl.entries()]
-    .map(([id, xs]) => ({ template: id === "none" ? "no playbook template" : `${id}: ${TEMPLATE_NAMES[id as TemplateId]}`, count: xs.length, share: Math.round((xs.length / pick.length) * 100) / 100, median_views: Math.round(median(xs.map((x) => x.v.views))), examples: [...xs].sort((a, b) => b.v.views - a.v.views).slice(0, 3).map((x) => ({ title: x.v.title, views: x.v.views })) }))
+    .map(([id, xs]) => ({ template: id === "none" ? "no Brimlo pattern" : `${id}: ${TEMPLATE_NAMES[id as TemplateId]}`, count: xs.length, share: Math.round((xs.length / pick.length) * 100) / 100, median_views: Math.round(median(xs.map((x) => x.v.views))), examples: [...xs].sort((a, b) => b.v.views - a.v.views).slice(0, 3).map((x) => ({ title: x.v.title, views: x.v.views })) }))
     .sort((a, b) => b.count - a.count);
   const titles = pick.map((x) => x.v.title);
   const struct = STRUCT.map(([name, fn]) => ({ feature: name, share: Math.round((titles.filter(fn).length / Math.max(1, titles.length)) * 100) / 100 }));

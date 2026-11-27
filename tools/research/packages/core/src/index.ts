@@ -1,4 +1,4 @@
-export { tools, type ToolDef } from "./tools.ts";
+export { tools, type ToolDef, lastToolResult, REMEMBERED_TOOLS } from "./tools.ts";
 export { formatEnvelope, type Envelope } from "./result.ts";
 export { config, RESEARCH_ROOT } from "./config.ts";
 export { getDb, closeDb, useMemoryDb } from "./db/client.ts";

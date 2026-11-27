@@ -45,7 +45,7 @@ Skip the research block, timing table, running-joke list and practice drills. **
    11. **Thinking out loud**: 3 lines.
    12. **Ending**: 4 short, warm lines, like finishing a story for friends: "And that's it! I was just [tiny start]. And look at me now. [result with numbers]." → "My favorite part? [X]." (good part only) → "If you like calm games where something small gets really big, you'll like this one." → "Thanks for watching. See you next time." **Don't add** (Mamunur, 6 Nov 2026): a bad part, price or "link in the description", a joke/story close line, "Which game should I play next? Tell me in the comments", or "You rest. I'll keep going."
    13. **Practice lines**: 5 (the 3 start lines + the 2 hardest ones). Line 1 of the start is always practice line 1.
-5. **Titles:** if the file has an A/B/C set, repeat it; if not, make one (`playbook/titles.md` → "Title recipe by game type" first, then "A/B/C title set"), score with `brimlo_score_title`, and save it. The start (Reason → Goal → Go) must fit title A. Note which claim each title needs to be true.
+5. **Titles:** if the file has an A/B/C set, repeat it; if not, make one (`playbook/titles.md` → "Title recipe by game type" first, then "A/B/C title set"), score with `brimlo_score_title` (pass `game`), and save it. The start (Reason → Goal → Go) must fit title A. Note which claim each title needs to be true.
 6. **Reply** in chat as plain text (no HTML): the A/B/C titles (one code block), the **playlist(s)** in one line (exact names from `playbook/upload-checklist.md` → Settings), the 3 start lines, the "before you press record" list, the 5 practice lines, and the file path. Keep the reply short; the full card is in the file.
 
 ## Simple English (most important style rule)

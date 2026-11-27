@@ -1,12 +1,12 @@
-# Brimlo Research Tool
+# Brimlo Radar
 
-Our own free vidIQ. It finds keywords, outlier videos, competitor uploads, title and tag ideas, and tracks the channel. It also researches **outside YouTube**: Steam games, demos and reviews, itch.io, Reddit (official API) and any web page (polite scraper). Claude Code can use it directly (MCP), you can use it in the terminal (CLI), and you can look at the same data in a dashboard.
+**Brimlo Radar** = our own free vidIQ (folder `tools/research/`). Say "open Radar" / "run Radar" to start the website. It finds keywords, outlier videos, competitor uploads, title and tag ideas, and tracks the channel. It also researches **outside YouTube**: Steam games, demos and reviews, itch.io, Reddit (official API) and any web page (polite scraper). Claude Code can use it directly (MCP), you can use it in the terminal (CLI), and you can look at the same data in a dashboard.
 
 | Way | How |
 |---|---|
 | **Claude Code (MCP)** | Registered in the repo's `.mcp.json`. Tools are named `brimlo_*`. Restart Claude Code once to load them. |
 | **Terminal (CLI)** | `pnpm research:cli <command> "<text>" [--flag value] [--json]` |
-| **Dashboard** | `pnpm research:dev` → http://localhost:5173 |
+| **Website** | `pnpm radar` (same as `pnpm research:dev`) → http://localhost:5173 · Claude Desktop: preview `brimlo-radar` |
 
 All three read and write one SQLite file in `data/`. What Claude finds shows up in the dashboard.
 
@@ -74,7 +74,7 @@ Free limit: **10,000 units per day**, reset at midnight Pacific time.
 | `video_stats`, `video_tags`, `video_comments` | One video | 1–4 |
 | `video_transcript` | Captions with timestamps (yt-dlp) | 0 |
 | `similar_videos`, `similar_channels` | By title words and tags. Local DB is free; `online` adds a search | 0 / 100 |
-| `score_title` | Scores 1–5 titles 0–100 against `playbook/titles.md` | 0 |
+| `score_title` | Scores 1–5 titles 0–100 against `playbook/titles.md` (27 Nov 2026: house pattern + P1–P7, no game name — pass `game`, no Demo/incremental, 30–55 chars, max 1 CAPS word) | 0 |
 | `title_patterns` | Which title shapes win in a niche | ~102 |
 | `description_and_tags` | Common tags (≤500 chars), hashtags, description keywords | ~102 |
 | `trending` | Fast-growing videos in a niche | ~102 |
@@ -153,18 +153,18 @@ The exact formula comes back with every score. Code: `packages/core/src/scoring/
 - **Competition (0–100)**: how strong the ranking videos and channels are. Higher = harder. 40% share of channels with 100K+ subs, 30% median views, 30% median channel size.
 - **Opportunity (0–100)**: 40% demand (median views per day), 40% small channels (<50K subs) whose video has 3× more views than they have subs, 20% fresh videos (<90 days).
 - **Outlier ×** = views ÷ channel baseline. Baseline = median of the channel's last ~20 long-form uploads, or (rough fallback in niche search) total views ÷ video count. Videos under 3 days old are flagged `young`. Shorts are excluded by default.
-- **Title score**: a checklist from `playbook/titles.md` (length 15, template A–I 15, keyword 15, CAPS 10, rules 10, power words 15, clarity 10, autocomplete demand 5, shape vs stored high-view titles 5). It also flags emoji, creator names and "part 1" wording. It is **not** a prediction of views.
+- **Title score**: a checklist from `playbook/titles.md` (27 Nov 2026): pattern 20 (house "I [did the chore] 100% of [GIANT THING] With [tiny tool]" > P1–P7 > other "I…"), length 15 (30–55 chars, 5–9 words), banned 20 (game name, Demo, incremental, emoji, creator names, "part 1"), style 10 (Title Case, max 1 CAPS word), first person 10, hook 15 (true 1,000,000+ in digits / giant vs tiny / twist), clarity 10, autocomplete demand 5 (only with `keyword`), shape vs stored high-view titles 5. It is **not** a prediction of views; a bold joke title with a lower score is fine.
 
 Search volume does not exist in the free YouTube API. These are proxies built from what ranks and how it performs.
 
-## Dashboard
+## Website (dashboard)
 
 ```bash
-pnpm research:dev        # API on :8787 + dashboard on :5173 (development)
+pnpm radar               # API on :8787 + website on :5173 (same as pnpm research:dev)
 pnpm research:build      # build the dashboard, then pnpm research:api serves everything on :8787
 ```
 
-Pages: Overview (YPP progress, quota, subscriber trend, new outliers), Keywords, Outliers (sortable, save as idea), Competitors, Title Lab (compare up to 5 titles), Video detail, Ideas (idea → planned → recorded), Settings (status, CSV/JSON export). Anything that spends quota asks you to confirm first. The API only accepts requests from your own computer.
+Pages: Overview (YPP progress, quota, subscriber trend, new outliers), **Pick a Game** (last `wave_scan` with GO / FOLLOW / LATE per game, the FOLLOW list from `follow_scan`, new Mana + itch.io games from the two Python watchers with a free "Check now", and a quick `youtube_search`; scans Claude runs show up here too, so nothing is spent twice), Games, Keywords, Outliers (sortable, save as idea), Competitors, Title Lab (score the A/B/C set; give the game name so it checks "no game name"), Video detail, Ideas (idea → planned → recorded), **All tools** (every tool in the registry with a form, its `brimlo_*` name and the CLI line — a new tool appears here by itself), Settings (status, CSV/JSON export). Anything that spends quota asks you to confirm first. The API only accepts requests from your own computer.
 
 ## Your channel and Google connection
 
@@ -190,7 +190,7 @@ Then press **Connect with Google**, pick **Brimlo** (not your personal channel),
 ## How Claude should use this
 
 - Until the vidIQ subscription ends (November 2026) use **both**: `brimlo_*` for bulk work (free), vidIQ for its own scores and to cross-check key decisions. After that, `brimlo_*` is the main tool. The vidIQ credit rule in `CLAUDE.md` is for vidIQ only.
-- Start big jobs with `brimlo_quota_status`. Ask before spending more than 300 units in one task.
+- Start big jobs with `brimlo_quota_status`. Use the quota as needed (no need to ask, CLAUDE.md rule 2); say the cost in one line when a task spends more than ~300 units.
 - Read `source`. `demo` means fake numbers: never use them for decisions.
 - Say that scores are estimates.
 - Lists are capped (top 20 by default). Use `limit` for more. Long texts (transcripts) come in parts.

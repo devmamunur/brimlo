@@ -1,13 +1,15 @@
 import { useQuery } from "@tanstack/react-query";
-import { Command, Flame, Gamepad2, LayoutDashboard, Lightbulb, Menu, Search, Settings as SettingsIcon, Users, WandSparkles, X, type LucideIcon } from "lucide-react";
+import { Command, Crosshair, Flame, Gamepad2, LayoutDashboard, Lightbulb, Menu, Search, Settings as SettingsIcon, Users, WandSparkles, Wrench, X, type LucideIcon } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { api, compact } from "./api";
+import { AllTools } from "./pages/AllTools";
 import { Competitors } from "./pages/Competitors";
 import { Games } from "./pages/Games";
 import { Ideas } from "./pages/Ideas";
 import { Keywords } from "./pages/Keywords";
 import { Outliers } from "./pages/Outliers";
 import { Overview } from "./pages/Overview";
+import { PickGame } from "./pages/PickGame";
 import { Settings } from "./pages/Settings";
 import { TitleLab } from "./pages/TitleLab";
 import { VideoDetail } from "./pages/VideoDetail";
@@ -16,12 +18,14 @@ import { Badge, cx } from "./ui";
 
 const NAV: [string, string, LucideIcon][] = [
   ["", "Overview", LayoutDashboard],
+  ["pick", "Pick a Game", Crosshair],
+  ["games", "Games", Gamepad2],
   ["keywords", "Keywords", Search],
   ["outliers", "Outliers", Flame],
   ["competitors", "Competitors", Users],
-  ["games", "Games", Gamepad2],
   ["titles", "Title Lab", WandSparkles],
   ["ideas", "Ideas", Lightbulb],
+  ["tools", "All tools", Wrench],
   ["settings", "Settings", SettingsIcon],
 ];
 
@@ -51,7 +55,7 @@ function Logo() {
       </span>
       <span className="leading-tight">
         <span className="block text-[17px] font-bold tracking-tight text-ink">Brimlo</span>
-        <span className="block text-xs font-medium uppercase tracking-[0.18em] text-gold">Research</span>
+        <span className="block text-xs font-medium uppercase tracking-[0.18em] text-gold">Radar</span>
       </span>
     </a>
   );
@@ -113,6 +117,8 @@ export function App() {
 
   const page =
     root === "keywords" ? <Keywords selected={arg ? Number(arg) : undefined} initialQuery={q.get("q") ?? ""} /> :
+    root === "pick" ? <PickGame /> :
+    root === "tools" ? <AllTools /> :
     root === "outliers" ? <Outliers /> :
     root === "competitors" ? <Competitors /> :
     root === "titles" ? <TitleLab /> :

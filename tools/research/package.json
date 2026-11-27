@@ -1,5 +1,5 @@
 {
-  "name": "brimlo-research",
+  "name": "brimlo-radar",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@9.15.9",
@@ -7,6 +7,7 @@
     "node": ">=24"
   },
   "scripts": {
+    "radar": "node scripts/dev.mjs",
     "research:cli": "tsx packages/cli/src/index.ts",
     "research:mcp": "tsx packages/mcp/src/index.ts",
     "test": "vitest run",

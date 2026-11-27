@@ -6,8 +6,9 @@ import { localEnvelope, type Envelope } from "../result.ts";
 import { analyze } from "../scoring/sentiment.ts";
 
 const HOUR = 3600;
-/** Monthly game budget from CLAUDE.md ($10–15). */
-export const BUDGET_USD = 15;
+/** Game budget from CLAUDE.md (27 Nov 2026): GO/FOLLOW games up to $5, plus one GO game a month up to $10 ($10–15 a month in all). */
+export const BUDGET_USD = 5;
+export const BUDGET_GO_MAX_USD = 10;
 
 const usd = (cents: number | null) => (cents === null ? null : Math.round(cents) / 100);
 
@@ -32,14 +33,22 @@ export function ruleChecks(d: AppDetails) {
   const released = d.release.coming_soon ? null : Date.parse(d.release.date);
   const ageDays = released && !isNaN(released) ? Math.floor((Date.now() - released) / 86400000) : null;
   return {
-    mac: d.platforms.mac
-      ? { ok: true, text: "Native macOS build on Steam." }
-      : { ok: false, text: "Windows only: test in CrossOver first (games/checklist.md). Check the ProtonDB link as a hint; CrossOver and Proton are both based on Wine." },
+    // CrossOver Steam is the main way to play (CLAUDE.md, 25 Oct 2026): Windows-only is never a minus, Mac native is never a plus.
+    runs: {
+      ok: true,
+      text: d.platforms.mac
+        ? "Run the 10-minute test in CrossOver Steam (main) or Mac Steam before planning (games/checklist.md)."
+        : "Windows game: run the 10-minute test in CrossOver Steam (main way) before planning (games/checklist.md). ProtonDB is only a hint.",
+    },
     budget: d.is_free
       ? { ok: true, text: "Free." }
       : price === null
         ? { ok: d.demo_appids.length > 0, text: d.demo_appids.length ? "No price yet, but a demo exists." : "No price yet." }
-        : { ok: price <= BUDGET_USD, text: price <= BUDGET_USD ? `$${price} fits the $${BUDGET_USD}/month budget.` : `$${price} is over the $${BUDGET_USD}/month budget. Wait for a sale, use the demo, or ask for a key.` },
+        : price <= BUDGET_USD
+          ? { ok: true, text: `$${price}: fits (GO or FOLLOW games up to $${BUDGET_USD}; budget $10–15 a month). Mamunur decides each buy.` }
+          : price <= BUDGET_GO_MAX_USD
+            ? { ok: true, text: `$${price}: only as the one GO game of the month (up to $${BUDGET_GO_MAX_USD}). Not for a FOLLOW game. Mamunur decides.` }
+            : { ok: false, text: `$${price} is over budget (≤ $${BUDGET_USD}, or one GO game a month ≤ $${BUDGET_GO_MAX_USD}). Use the demo, wait for a sale, or ask for a key.` },
     demo: { ok: d.demo_appids.length > 0 || d.type === "demo", text: d.type === "demo" ? "This is a demo." : d.demo_appids.length ? `Demo available (app ${d.demo_appids[0]}).` : "No demo on Steam." },
     fresh: d.release.coming_soon ? { ok: true, text: `Coming soon (${d.release.date || "date not set"}): a demo/playtest video can be early.` } : { ok: ageDays !== null && ageDays <= 30, text: ageDays === null ? "Release date unknown." : `Released ${ageDays} days ago${ageDays <= 30 ? " — still fresh." : "."}` },
   };
@@ -114,7 +123,7 @@ export async function steamGame(input: z.infer<typeof steamGameInput>): Promise<
       header_image: d.header_image,
       links: links(d.appid, d.name),
     },
-    `${d.name}: ${d.price_text}, ${d.platforms.mac ? "Mac ✓" : "Windows only"}, ${v.reviews.score_desc} (${v.reviews.total.toLocaleString("en-US")} reviews${v.reviews.positive_pct !== null ? `, ${v.reviews.positive_pct}% positive` : ""}), ${v.players ?? "?"} playing now, demo ${checks.demo.ok ? "yes" : "no"}, ${coverage.videos} stored YouTube videos.`,
+    `${d.name}: ${d.price_text}, ${d.platforms.mac ? "Mac + Windows" : "Windows (CrossOver)"}, ${v.reviews.score_desc} (${v.reviews.total.toLocaleString("en-US")} reviews${v.reviews.positive_pct !== null ? `, ${v.reviews.positive_pct}% positive` : ""}), ${v.players ?? "?"} playing now, demo ${checks.demo.ok ? "yes" : "no"}, ${coverage.videos} stored YouTube videos.`,
     "steam",
     { cached: res.cached, fetchedAt: res.fetchedAt, warnings },
   );
@@ -233,7 +242,7 @@ export async function steamPlaytest(input: z.infer<typeof steamPlaytestInput>): 
     const v = res.value;
     const s = v.signal;
     return localEnvelope(
-      { ...v, mac_note: v.mac ? "Native macOS build." : "Windows only: test in CrossOver first.", links: links(v.appid, v.name), note: PLAYTEST_NOTE },
+      { ...v, mac_note: "Run the 10-minute test in CrossOver Steam (main way) before planning.", links: links(v.appid, v.name), note: PLAYTEST_NOTE },
       s ? `${v.name}: playtest ${s.state}${s.ends ? ` (ends ${s.ends})` : ""}, announced ${s.date}: "${s.title}".` : `${v.name}: no playtest announcement in the latest news.`,
       "steam",
       { cached: res.cached, fetchedAt: res.fetchedAt, warnings: [PLAYTEST_NOTE] },

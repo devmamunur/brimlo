@@ -57,7 +57,8 @@ def scan() -> dict:
     for block in re.findall(r"<url>(.*?)</url>", sitemap, re.S):
         loc = re.search(r"<loc>([^<]+)</loc>", block).group(1)
         slug = loc.replace(BASE, "").strip("/")
-        if slug in NOT_GAMES or "/" in slug:
+        # games live at /game/<name> (since ~Nov 2026); old top-level slugs still count; "@..." = profile pages
+        if slug in NOT_GAMES or slug.startswith("@") or ("/" in slug and not slug.startswith("game/")):
             continue
         lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", block)
         html = get(f"{BASE}/{slug}")
@@ -74,6 +75,9 @@ def main() -> None:
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     games = scan()
     old = json.loads(STATE.read_text()) if STATE.exists() else None
+    # state from before the /game/<name> fix (28 Nov 2026) saw no games: start a fresh baseline
+    if old is not None and not any(k.startswith("game/") for k in old.get("games", {})):
+        old = None
     changes = []
     if old is not None:
         prev = old.get("games", {})

@@ -19,51 +19,56 @@ beforeEach(() => {
 
 describe("detectTemplate (examples from playbook/titles.md)", () => {
   it.each([
-    ["The rat incremental game where your swarm eats EVERYTHING", "A"],
-    ["I Turned One Tiny Spark into a Fire Bigger Than the SUN", "B"],
-    ["I 100% the Incremental Game Where You Feed an AI", "C"],
-    ["A Game Where You Grow a Parasite Army and It's DISTURBING!", "D"],
-    ["Will This City Survive the Swarm in This Incremental Game?", "E"],
-    ["The Rat Swarm Incremental Game Where You EAT the Whole City | I Am Plague Playtest", "F"],
-    ["Best Incremental Demos of Steam Next Fest October 2026", "G"],
-    ["Best New Incremental Games of October 2026", "G"],
-    ["This Is Basically Cookie Clicker… But With ROCKS!", "H"],
-    ["I made a fire so big it bullied the sun", "I"],
+    ["I Drank 100% of the OCEAN With a Straw", "HOUSE"],
+    ["I Emptied 100% of a DESERT With a Spoon", "HOUSE"],
+    ["I Pressed This Button 1 MILLION Times", "P1"],
+    ["I can't leave until I pick up 1,000,000 coins", "P5"],
+    ["I Flipped Bottles Until I Lost My Mind", "P2"],
+    ["They Gave Me A Toothbrush And Told Me To Clean The Moon", "P3"],
+    ["This Lake Isn't Going to Empty Itself", "P4"],
+    ["I Had to Spend $1 Billion Before the Tax Man Took It", "P5"],
+    ["A Game Where Being Adorable Gets You Canned", "P6"],
+    ["The Fire Must Be Fed", "P7"],
+    ["I Kicked a Rock and Broke Reality", "I"],
     ["random words here", null],
   ])("%s → %s", (t, id) => expect(detectTemplate(t)).toBe(id));
 });
 
-describe("scoreTitle", () => {
-  it("scores a good playbook title higher than a bad one", () => {
-    const good = scoreTitle("The swarm incremental game where you EAT the whole city", ctx);
+describe("scoreTitle (27 Nov 2026 rules)", () => {
+  it("scores the house pattern far above an old-style title", () => {
+    const good = scoreTitle("I Drank 100% of the OCEAN With a Straw", { ...ctx, game: "Drink the Ocean" });
     const bad = scoreTitle("🔥🔥 game video part 1 AZRILICH PLAYS EVERYTHING IN THE WORLD RIGHT NOW!!!", ctx);
+    expect(good.template).toBe("HOUSE");
+    expect(good.score).toBeGreaterThanOrEqual(80);
     expect(good.score).toBeGreaterThan(bad.score + 30);
-    expect(good.template).toBe("A");
-    expect(bad.fixes.length).toBeGreaterThan(0);
-    expect(bad.problems.join(" ")).toMatch(/rules/);
-    expect(scoreTitle("incremental game part 1", ctx).parts.find((p) => p.name === "rules")!.points).toBe(7);
+    expect(bad.problems.join(" ")).toMatch(/banned/);
   });
-  it("flags creator names and emoji", () => {
-    const r = scoreTitle("Idle Cub would love this incremental game 🔥", ctx);
-    expect(r.parts.find((p) => p.name === "rules")!.points).toBe(3);
+  it("flags game name, Demo, incremental, creator names and emoji", () => {
+    const r = scoreTitle("Drink the Ocean Demo incremental game Idle Cub 🔥", { ...ctx, game: "Drink the Ocean" });
+    const banned = r.parts.find((p) => p.name === "banned")!;
+    expect(banned.points).toBe(2);
+    expect(banned.note).toMatch(/game name/);
     expect(findCreatorNames("Azrilich made this", ["azrilich"])).toEqual(["azrilich"]);
+  });
+  it("max one CAPS word, Title Case", () => {
+    expect(scoreTitle("I Drank the OCEAN With a STRAW and a SPOON", ctx).parts.find((p) => p.name === "style")!.points).toBe(2);
+    expect(scoreTitle("i drank the ocean with a straw today", ctx).parts.find((p) => p.name === "style")!.points).toBe(3);
+  });
+  it("big number must be digits", () => {
+    expect(scoreTitle("I Pressed This Button 1,000,000 Times", ctx).parts.find((p) => p.name === "hook")!.note).toMatch(/digits/);
+    expect(scoreTitle("I Pressed This Button a Million Times", ctx).fixes.join(" ")).toMatch(/digits/);
   });
   it("returns max 3 fixes and rescales when parts are unavailable", () => {
     const r = scoreTitle("some title", { creatorNames: [], suggestions: null, reference: null });
     expect(r.fixes.length).toBeLessThanOrEqual(3);
-    expect(r.scored_out_of).toBe(90);
+    expect(r.scored_out_of).toBe(100);
     expect(r.score).toBeLessThanOrEqual(100);
   });
-  it("template I is allowed without 'incremental' and short", () => {
-    const r = scoreTitle("I made a fire so big it bullied the sun", ctx);
-    expect(r.parts.find((p) => p.name === "length")!.points).toBe(15);
-    expect(r.parts.find((p) => p.name === "keyword")!.points).toBe(12);
-  });
   it("tool compares up to 5 titles and ranks them", async () => {
-    const env = await scoreTitleTool({ titles: ["The swarm incremental game where you EAT the whole city", "play game", "I turned one rock into a SATISFYING mountain of gold"], check_demand: true }, { suggest: async () => ["incremental game steam"] });
+    const env = await scoreTitleTool({ titles: ["I Emptied 100% of a DESERT With a Spoon", "play game", "Every Last Grain Demo | incremental"], game: "Every Last Grain", keyword: "sand game", check_demand: true }, { suggest: async () => ["sand game"] });
     const d: any = env.data;
     expect(d.results).toHaveLength(3);
-    expect(d.ranking[0].score).toBeGreaterThanOrEqual(d.ranking[2].score);
+    expect(d.ranking[0].title).toBe("I Emptied 100% of a DESERT With a Spoon");
     expect(env.quota_used).toBe(0);
   });
   it("tool needs a title", async () => {

@@ -99,15 +99,17 @@ describe("sentiment", () => {
 
 describe("Brimlo rule checks", () => {
   const base = { appid: 1, name: "X", type: "game", is_free: false, price_cents: 699, discount_percent: 0, price_text: "$6.99", platforms: { windows: true, mac: true, linux: false }, release: { coming_soon: false, date: new Date(Date.now() - 5 * 86400000).toDateString() }, demo_appids: [2], fullgame_appid: null, developers: [], publishers: [], genres: [], categories: [], short_description: "", header_image: "", website: null, recommendations: null, mac_requirements: null };
-  it("passes a fresh, cheap Mac game with a demo", () => {
+  it("passes a fresh $6.99 game with a demo (only as the one GO game of the month)", () => {
     const c = ruleChecks(base);
-    expect([c.mac.ok, c.budget.ok, c.demo.ok, c.fresh.ok]).toEqual([true, true, true, true]);
+    expect([c.runs.ok, c.budget.ok, c.demo.ok, c.fresh.ok]).toEqual([true, true, true, true]);
+    expect(c.budget.text).toMatch(/one GO game/);
   });
-  it("flags Windows-only and over-budget games", () => {
+  it("never marks Windows-only as a minus; flags over-budget games", () => {
     const c = ruleChecks({ ...base, price_cents: 2499, platforms: { windows: true, mac: false, linux: false } });
-    expect(c.mac.ok).toBe(false);
-    expect(c.mac.text).toMatch(/CrossOver/);
+    expect(c.runs.ok).toBe(true);
+    expect(c.runs.text).toMatch(/CrossOver/);
     expect(c.budget.ok).toBe(false);
+    expect(ruleChecks({ ...base, price_cents: 499 }).budget.text).toMatch(/fits/);
   });
 });
 

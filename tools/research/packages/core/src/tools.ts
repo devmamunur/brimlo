@@ -23,6 +23,7 @@ import { videoComments, videoCommentsInput, videoStats, videoStatsInput, videoTa
 import { waveScan, waveScanInput, youtubeSearch, youtubeSearchInput } from "./features/youtubeSearch.ts";
 import { quotaStatus } from "./quota/guard.ts";
 import type { Envelope } from "./result.ts";
+import { getSetting, setSetting } from "./settings.ts";
 
 /**
  * One registry. The CLI, the MCP server and the HTTP API all read this list.
@@ -136,7 +137,7 @@ export const tools: ToolDef[] = [
   {
     name: "score_title",
     title: "Score title",
-    description: "Free, local, no quota. Scores 1–5 titles 0–100 against playbook/titles.md (length, template A–I, keyword, CAPS, no emoji/creator names, power words, clarity, autocomplete demand, shape vs stored high-view titles). Returns reasons and 3 fixes. A checklist, not a prediction of views.",
+    description: "Free, local, no quota. Scores 1–5 titles 0–100 against playbook/titles.md (27 Nov 2026 rules): Brimlo house pattern 'I [did the chore] [100% of] [GIANT THING] With [tiny tool]' or P1–P7, 30–55 chars / 5–9 words, NO game name (pass `game` to check), no 'Demo'/'incremental', Title Case with max 1 CAPS word, first person, true 1,000,000+ number in digits, no emoji/creator names/series. Returns reasons and 3 fixes. A checklist, not a prediction of views: a bold joke title with a lower score is fine.",
     primary: "title",
     schema: scoreTitleInput,
     run: scoreTitleTool,
@@ -212,7 +213,7 @@ export const tools: ToolDef[] = [
   {
     name: "steam_game",
     title: "Steam game card",
-    description: "Everything about one Steam game, free and no YouTube quota: price, Mac build yes/no, demo, release date, reviews (% positive), players now, owner estimate (SteamSpy), tags, latest news, Brimlo rule checks (Mac, $15 budget, demo, freshness) and how many stored YouTube videos cover it. Input: name, app id or store URL. Cached 12h.",
+    description: "Everything about one Steam game, free and no YouTube quota: price, platforms, demo, release date, reviews (% positive), players now, owner estimate (SteamSpy), tags, latest news, Brimlo rule checks (runs: CrossOver Steam 10-minute test — Windows-only is never a minus; budget ≤ $5, or one GO game a month ≤ $10; demo; freshness) and how many stored YouTube videos cover it. Input: name, app id or store URL. Cached 12h.",
     primary: "game",
     schema: steamGameInput,
     run: steamGame,
@@ -280,3 +281,21 @@ export const tools: ToolDef[] = [
   { name: "backup_now", title: "Backup database", description: "Save a consistent copy of the research database to data/backups (keeps the newest 10). Free.", schema: backupInput, run: backup },
   quotaTool,
 ];
+
+/** Tools whose last real answer is kept, so the dashboard's "Pick a Game" page shows Claude's latest scan without spending units again. */
+export const REMEMBERED_TOOLS = ["wave_scan", "follow_scan"] as const;
+for (const t of tools) {
+  if (!(REMEMBERED_TOOLS as readonly string[]).includes(t.name)) continue;
+  const run = t.run;
+  t.run = async (input) => {
+    const env = await run(input);
+    if (!input?.estimate_only && env.source !== "demo") setSetting(`last:${t.name}`, JSON.stringify({ ...env, input }));
+    return env;
+  };
+}
+
+/** The last remembered answer of a tool (see REMEMBERED_TOOLS), or null. */
+export function lastToolResult(name: string): (Envelope & { input: unknown }) | null {
+  const raw = getSetting(`last:${name}`);
+  return raw ? JSON.parse(raw) : null;
+}

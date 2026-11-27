@@ -23,11 +23,14 @@ export const ideaEngineInput = z.object({
 });
 
 const RULES = [
-  "Mac/CrossOver check first (games/checklist.md) before planning any game.",
-  "One game = one video. No multi-part series.",
+  "Niche: simple one-goal chore incrementals first (collect / clean / dig / empty a GIANT amount); swarm games 1–2 a week; no long menus, story or deck building.",
+  "Pick = GO (before the big channels) or FOLLOW (1+ English video ≥ 50K in 21 days); else rest. Use wave_scan.",
+  "Run check first: 10-minute test in CrossOver Steam (main) or Mac Steam. Windows-only is fine.",
+  "One game = one video, 40–70 min. No multi-part series. No Shorts.",
+  "Titles: A = 'I [did the chore] [100% of] [GIANT THING] With [tiny tool]'; no game name, no 'Demo', no 'incremental'.",
   "Never put other creators' names in titles, tags or descriptions.",
   "No long silent idle stretches: speed up or cut.",
-  "Game budget max $10–15/month. Free first: demos, playtests, free-to-play.",
+  "Game budget $10–15/month: games ≤ $5, plus one GO game a month ≤ $10. Free first.",
 ];
 
 /**
@@ -80,7 +83,7 @@ export async function ideaEngine(input: z.infer<typeof ideaEngineInput>, deps: D
   if (i.save_as) saved = saveIdea({ title: i.save_as, game: i.topic, status: "idea", evidence });
 
   return {
-    data: { evidence, rules: RULES, saved_idea: saved, next_steps: ["Pick 1–2 angles from outliers + gaps.", "Write 3 titles using playbook/titles.md templates, then run score_title.", "Check the game on Mac/CrossOver and its price before planning.", "Save the best with idea_save (include evidence)."] },
+    data: { evidence, rules: RULES, saved_idea: saved, next_steps: ["Pick 1–2 angles from outliers + gaps.", "Write the A/B/C titles (A = house pattern, B + C = other P1–P7 patterns, playbook/titles.md), then run score_title with `game`.", "Run the 10-minute test in CrossOver Steam and check the price before planning.", "Save the best with idea_save (include evidence)."] },
     summary: `Idea pack for "${topic}": competition ${kw.competition.score}, opportunity ${kw.opportunity.score}, ${out.found} outliers, ${gaps.length} search gaps, ${covered.length} competitor videos on this topic.`,
     source: yt.name,
     fetched_at: new Date().toISOString(),

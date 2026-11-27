@@ -1,4 +1,5 @@
-import { existsSync } from "node:fs";
+import { execFile } from "node:child_process";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import fastifyStatic from "@fastify/static";
@@ -6,12 +7,42 @@ import {
   competitorsList, deleteIdea, exportTable, exportTables, IDEA_STATUSES, keywordDetail, listIdeas, listKeywords,
   outliersFromDb, overview, recentSearches, saveIdea, settingsInfo, tools, updateIdea, videoDetail, config, type ExportTable,
   startAuth, finishAuth, disconnect, saveClient, removeClient, oauthSummary, saveRedditClient, removeRedditClient,
-  getSetting, setSetting, lastRuns, dailyPlan, DEFAULT_DAILY_BUDGET, listWatch, listBackups,
+  getSetting, setSetting, lastRuns, dailyPlan, DEFAULT_DAILY_BUDGET, listWatch, listBackups, lastToolResult, REMEMBERED_TOOLS, RESEARCH_ROOT,
 } from "@brimlo/core";
 import Fastify from "fastify";
 import { z } from "zod";
 
 const LOCAL_HOST = /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/;
+const REPO_ROOT = path.resolve(RESEARCH_ROOT, "../..");
+/** The two Python watchers (free, no YouTube quota): new games on mana.gs and itch.io. */
+const WATCHERS = { mana: "tools/mana-watch", itch: "tools/itch-watch" } as const;
+const readJson = (file: string) => {
+  try {
+    return JSON.parse(readFileSync(file, "utf8"));
+  } catch {
+    return null;
+  }
+};
+function watcherState() {
+  const mana = readJson(path.join(REPO_ROOT, WATCHERS.mana, "out/known.json"));
+  const itch = readJson(path.join(REPO_ROOT, WATCHERS.itch, "out/known.json"));
+  const manaGames = Object.values<any>(mana?.games ?? {}).filter((g) => g.name !== "@Mana").sort((a, b) => String(b.lastmod ?? b.first_seen).localeCompare(String(a.lastmod ?? a.first_seen)));
+  const itchGames = Object.values<any>(itch?.games ?? {});
+  return {
+    mana: { checked: mana?.checked ?? null, games: manaGames },
+    itch: { checked: itch?.checked ?? null, games: itchGames, seen: itch?.seen?.length ?? 0 },
+  };
+}
+const runWatcher = (dir: string) =>
+  new Promise<any>((resolve) => {
+    execFile("python3", ["-I", path.join(REPO_ROOT, dir, "check.py"), "--json"], { cwd: REPO_ROOT, timeout: 120_000, maxBuffer: 8 << 20 }, (err, stdout) => {
+      try {
+        resolve(JSON.parse(stdout));
+      } catch {
+        resolve({ error: err ? err.message : "No JSON from the watcher." });
+      }
+    });
+  });
 
 export function createServer() {
   const app = Fastify({ logger: false });
@@ -40,7 +71,28 @@ export function createServer() {
   app.get("/api/searches", async () => recentSearches());
 
   // ----- tools: the same registry that CLI and MCP use -----
-  app.get("/api/tools", async () => tools.map((t) => ({ name: t.name, title: t.title, description: t.description, primary: t.primary ?? null })));
+  app.get("/api/tools", async () =>
+    tools.map((t) => {
+      let input_schema: unknown = null;
+      try {
+        input_schema = z.toJSONSchema(t.schema, { io: "input", unrepresentable: "any" });
+      } catch {
+        /* the runner then shows a plain JSON box */
+      }
+      return { name: t.name, title: t.title, description: t.description, primary: t.primary ?? null, mcp_name: `brimlo_${t.name}`, input_schema };
+    }),
+  );
+  // Last answer of wave_scan / follow_scan (from Claude, the CLI or this page): costs nothing to show again.
+  app.get<{ Params: { name: string } }>("/api/last/:name", async (req, reply) =>
+    (REMEMBERED_TOOLS as readonly string[]).includes(req.params.name) ? { result: lastToolResult(req.params.name) } : reply.code(404).send({ error: "Not found" }),
+  );
+
+  // ----- Mana + itch.io watchers (Python, free) -----
+  app.get("/api/watchers", async () => watcherState());
+  app.post("/api/watchers/run", async () => {
+    const [mana, itch] = await Promise.all([runWatcher(WATCHERS.mana), runWatcher(WATCHERS.itch)]);
+    return { ...watcherState(), run: { mana, itch } };
+  });
   app.post<{ Params: { name: string } }>("/api/tools/:name", async (req, reply) => {
     const t = tools.find((x) => x.name === req.params.name);
     if (!t) return reply.code(404).send({ error: "Unknown tool", tool: req.params.name });
