@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { channelStats, channelStatsInput, channelVideos, channelVideosInput } from "./features/channels.ts";
 import { channelDump, channelDumpInput } from "./features/channelDump.ts";
+import { channelAnalytics, channelAnalyticsInput } from "./features/channelAnalytics.ts";
 import { followScan, followScanInput } from "./features/followScan.ts";
 import { competitorsAdd, competitorsAddInput, competitorsList, competitorsListInput, competitorsRefresh, competitorsRefreshInput, competitorsRemove, competitorsRemoveInput, competitorsSeed, competitorsSeedInput } from "./features/competitors.ts";
 import { ideaEngine, ideaEngineInput } from "./features/ideaEngine.ts";
@@ -160,9 +161,9 @@ export const tools: ToolDef[] = [
   },
   {
     name: "youtube_search",
-    title: "YouTube search (like vidIQ)",
+    title: "YouTube search",
     description:
-      "YouTube search like vidIQ's: last N hours (default 48), sorted by views, long videos only by default, English bias. Each video has channel subs, age in hours, views per hour, outlier score (views ÷ channel average, estimate), language and the GAME NAME read from Steam/itch/browser-game links and the description ('The game is called …'), not only the title. ~102 units, 0 if the same search ran in the last 2 hours.",
+      "YouTube search with research numbers: last N hours (default 48), sorted by views, long videos only by default, English bias. Each video has channel subs, age in hours, views per hour, outlier score (views ÷ channel average, estimate), language and the GAME NAME read from Steam/itch/browser-game links and the description ('The game is called …'), not only the title. ~102 units, 0 if the same search ran in the last 2 hours.",
     primary: "query",
     schema: youtubeSearchInput,
     run: youtubeSearch,
@@ -200,6 +201,14 @@ export const tools: ToolDef[] = [
     description: "Brimlo's own stats: subscribers, views, recent uploads, YPP progress (1,000 subs + 8,000 watch hours). Public part ~3 units. If OAuth is connected it also returns watch hours (365 days) and per-video views, average view duration and percentage. Impressions/CTR are NOT available from any API (read them in Studio).",
     schema: ownChannelInput,
     run: ownChannel,
+  },
+  {
+    name: "channel_analytics",
+    title: "My channel analytics (Studio numbers)",
+    description: "Brimlo's own YouTube Studio numbers through the YouTube Analytics API. Reports: summary (views, engaged views, watch hours, avg view duration/percentage, subs + 365-day watch hours for YPP), daily, per_video, traffic_sources (Browse / Search / Suggested… in plain names), search_terms (YouTube search words that found us), audience_retention (one video: curve, checkpoints at 1/5/10/25/50%, rewatch spikes = best moments), geography, devices. Optional `video` filters to one video. Needs the Google connection (Settings → Google connection). 0 YouTube Data units. Impressions and CTR are not in any API (YouTube Studio only).",
+    primary: "report",
+    schema: channelAnalyticsInput,
+    run: channelAnalytics,
   },
   {
     name: "own_channel_set",

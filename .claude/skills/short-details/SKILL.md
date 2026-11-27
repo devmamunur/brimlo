@@ -38,7 +38,7 @@ Help Brimlo reach [next goal] subs :)
 ```
 Never write upload days. No chapters in a Short.
 
-**Tags:** 12–16 tags, ≤ 500 characters. Game name forms first (Game, Game gameplay, Game + item/moment, Game demo if it is a demo), then genre words (vidIQ `vidiq_keyword_research` on the genre once if unsure), then 1–2 broad words (new indie games, steam demo, incremental games). No creator names.
+**Tags:** 12–16 tags, ≤ 500 characters. Game name forms first (Game, Game gameplay, Game + item/moment, Game demo if it is a demo), then genre words (`brimlo_keyword_research` on the genre once if unsure), then 1–2 broad words (new indie games, steam demo, incremental games). No creator names.
 
 **Other fields:** Game title = the game (pick the exact match in the list). **Related video = the long video.** **Playlists: none**: Shorts never go in playlists (Mamunur, 13 Nov 2026).
 

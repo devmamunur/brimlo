@@ -41,14 +41,14 @@ Style: simple, natural, lively. Not corporate (Mamunur's choice, 23 Oct 2026).
 - English is a second language. Talks slower, which fits calm long videos.
 - Mac mini M4 (16 GB) + 1 TB SSD. Windows PC (no GPU) as backup.
 - Mic: FIFINE AmpliGame AM8 RGB (USB, dynamic). Better mic only after income starts.
-- Software: OBS, DaVinci Resolve free / CapCut, Canva, Steam + CrossOver, vidIQ.
+- Software: OBS, DaVinci Resolve free / CapCut, Canva, Steam + CrossOver, Brimlo Radar (our research tool, replaced vidIQ 28 Nov 2026).
 
 ## Accounts and tools
 
 | Tool | Status |
 |---|---|
 | YouTube channel | Live, phone-verified (check) |
-| vidIQ | Connected in Claude Code. Channel not fully authorized yet (see CLAUDE.md). |
+| Brimlo Radar | Our research tool (`tools/research/`, `brimlo_*` in Claude). vidIQ dropped 28 Nov 2026. |
 | CrossOver | Trial started early Oct 2026 — **decide to buy before the trial ends (around 23 Oct)**, so Next Fest is covered. |
 | Keymailer | Not yet. Register in week 4 (early Nov). |
 | Business email | Not yet. Create one and add it to the channel description. |

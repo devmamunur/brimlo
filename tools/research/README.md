@@ -1,6 +1,6 @@
 # Brimlo Radar
 
-**Brimlo Radar** = our own free vidIQ (folder `tools/research/`). Say "open Radar" / "run Radar" to start the website. It finds keywords, outlier videos, competitor uploads, title and tag ideas, and tracks the channel. It also researches **outside YouTube**: Steam games, demos and reviews, itch.io, Reddit (official API) and any web page (polite scraper). Claude Code can use it directly (MCP), you can use it in the terminal (CLI), and you can look at the same data in a dashboard.
+**Brimlo Radar** = our own free research tool, the vidIQ replacement since 28 Nov 2026 (folder `tools/research/`). Say "open Radar" / "run Radar" to start the website. It finds keywords, outlier videos, competitor uploads, title and tag ideas, and tracks the channel. It also researches **outside YouTube**: Steam games, demos and reviews, itch.io, Reddit (official API) and any web page (polite scraper). Claude Code can use it directly (MCP), you can use it in the terminal (CLI), and you can look at the same data in a dashboard.
 
 | Way | How |
 |---|---|
@@ -78,11 +78,12 @@ Free limit: **10,000 units per day**, reset at midnight Pacific time.
 | `title_patterns` | Which title shapes win in a niche | ~102 |
 | `description_and_tags` | Common tags (≤500 chars), hashtags, description keywords | ~102 |
 | `trending` | Fast-growing videos in a niche | ~102 |
-| `youtube_search` | One search like vidIQ: last N hours (`hours: 0` = all time), sort by views/date, long/medium/short, Gaming category, English bias. Each video: subs, age in hours, views per hour, outlier score (estimate), language, live yes/no and the **game name** (from Steam/itch/browser-game links → "The game is called …" / "I played 100% of X" in the description → title). Cached 2 h | ~102 |
+| `youtube_search` | One YouTube search with research numbers: last N hours (`hours: 0` = all time), sort by views/date, long/medium/short, Gaming category, English bias. Each video: subs, age in hours, views per hour, outlier score (estimate), language, live yes/no and the **game name** (from Steam/itch/browser-game links → "The game is called …" / "I played 100% of X" in the description → title). Cached 2 h | ~102 |
 | `wave_scan` | For /pick-game: 7 searches (last 48 h) grouped **by game**; each game gets OPEN / CROWDED / OLD / NO_ENGLISH_SIGNAL, hours since the English wave started, English long videos, best outlier, English views per hour. Then a **history check** (game name, all time) for every OPEN or CROWDED game (up to 10): older videos of the same game → OLD; same name but maybe another game (Roblox…) → `possible_name_clash`. Signal videos with no game name are listed in `unknown_game_signals`. `shortlist` = up to 3 OPEN games. `estimate_only` first | ~102 per search (≈700–1,700) |
 | `idea_engine` | Evidence pack for a game/topic. Claude writes the ideas | ~204 cold |
 | `ideas_list / idea_save / idea_update` | Saved ideas (idea → planned → recorded) | 0 |
 | `own_channel` | Your channel's subs, views, recent uploads, YPP progress; watch hours with Google connected | ~3 |
+| `channel_analytics` | Your Studio numbers (Google connection): summary + 365-day watch hours, daily, per video, traffic sources, search terms, retention curve with rewatch spikes, countries, devices | 0 (Analytics API) |
 | `own_channel_set` | Choose which channel is yours | ~1 |
 | `steam_game` | One game: price, Mac build, demo, reviews, players now, owner estimate, news, Brimlo rule checks, stored YouTube coverage | 0 |
 | `steam_discover` | New releases / demos / coming soon / popular new / top rated by niche tag; Mac and price filters | 0 |
@@ -124,7 +125,7 @@ The **daily update** refreshes everything in one go. If "Update by itself" is on
 - **Highlights** list only *new* things (a competitor outlier is shown the first day it appears, a game with +10% reviews, a keyword whose opportunity moved 10+ points).
 - Turn it off in Settings → Automation. Run it now with the **Run now** button, `daily_update` in Claude, or the CLI.
 - **Local use (no server, no cron needed):** press **Update data** in the top bar when you start research. It shows "Updated 2h ago" when today's data is fresh; a second click is needed before it spends units. Or run `pnpm research:update` in a terminal.
-- **Optional, only if you ever want it while the dashboard is closed:** a cron line (`crontab -e`): `15 9 * * * cd /home/devmamun/www/brimlo/tools/research && node_modules/.bin/tsx packages/cli/src/index.ts daily_update --trigger cli >> data/daily.log 2>&1`. It is safe together with the button: the update runs once per day unless you press Run again.
+- **Runs by itself every day (28 Nov 2026):** the Claude scheduled task `radar-daily-update` runs `scripts/daily.sh` at 9:15 AM, with 9:15 PM as a backup (Claude app open; a missed run happens when the app opens). Log: `data/daily.log`. macOS blocks cron/launchd from the Documents folder, so a cron line does not work here.
 - **Restore a backup:** stop the dashboard and Claude Code, then copy a file from `data/backups/` over `data/brimlo.sqlite`.
 
 ## Research outside YouTube
@@ -189,7 +190,7 @@ Then press **Connect with Google**, pick **Brimlo** (not your personal channel),
 
 ## How Claude should use this
 
-- Until the vidIQ subscription ends (November 2026) use **both**: `brimlo_*` for bulk work (free), vidIQ for its own scores and to cross-check key decisions. After that, `brimlo_*` is the main tool. The vidIQ credit rule in `CLAUDE.md` is for vidIQ only.
+- `brimlo_*` is the only research tool (vidIQ dropped 28 Nov 2026). Cross-check key decisions with a second Radar tool or the real YouTube search in Chrome.
 - Start big jobs with `brimlo_quota_status`. Use the quota as needed (no need to ask, CLAUDE.md rule 2); say the cost in one line when a task spends more than ~300 units.
 - Read `source`. `demo` means fake numbers: never use them for decisions.
 - Say that scores are estimates.

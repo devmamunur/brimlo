@@ -96,7 +96,7 @@ If a game fits two rows, use the row of its **main loop** (what you do 80% of th
 3. **A (live title)** = the row's winning hook, our own words, the core fact. Name only if the row says so.
 4. **B** = a different pattern (P1–P7) of the same row. **C** = the name version if the row allows a name; otherwise a third pattern.
 5. Check against the **Rules** (true, **the 3 MUST checks: true number of 1,000,000+ (only if the video has one), one clear goal, short**, Title Case, hook first, not the same pattern as the last 2 videos, never the name first, not a copy).
-6. Score with `brimlo_score_title` (and vidIQ if useful) **only to compare** — the truth and the row win over a score.
+6. Score with `brimlo_score_title` (pass `game`) **only to compare** — the truth and the row win over a score.
 
 ## A/B/C title set (every video) + hand swaps
 

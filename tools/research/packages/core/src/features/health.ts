@@ -99,7 +99,7 @@ export async function healthCheck(input: z.infer<typeof healthInput>): Promise<E
     return `${g.length} games`;
   }));
   checks.push(redditConfigured() ? await check("Reddit API", async () => (await redditPing(), "logged in")) : skip("Reddit API", "not connected (optional)"));
-  checks.push(oauthConnected() ? await check("Google connection", async () => (await getAccessToken(), "token OK")) : skip("Google connection", "not connected (optional)"));
+  checks.push(oauthConnected() ? await check("Google connection", async () => (await getAccessToken(), "token OK")) : skip("Google connection", "not connected: needed for channel_analytics (watch hours, retention, traffic). Settings → Google connection"));
   checks.push(await check("yt-dlp", async () => {
     const { stdout } = await run(ytDlpPath(), ["--version"], { timeout: 15_000 });
     const v = stdout.trim();
@@ -112,7 +112,7 @@ export async function healthCheck(input: z.infer<typeof healthInput>): Promise<E
   const at = new Date().toISOString();
   setSetting("health_last", JSON.stringify({ at, failed: failed.map((f) => f.name), total: checks.length }));
   return {
-    ...localEnvelope({ at, checks, failed: failed.length, ok: checks.filter((c) => c.ok).length, skipped: checks.filter((c) => c.ok === null).length }, failed.length ? `${failed.length} source(s) failing: ${failed.map((f) => f.name).join(", ")}.` : `All ${checks.filter((c) => c.ok).length} sources OK (${checks.filter((c) => c.ok === null).length} optional skipped).`, "health"),
+    ...localEnvelope({ at, checks, failed: failed.length, ok: checks.filter((c) => c.ok).length, skipped: checks.filter((c) => c.ok === null).length }, failed.length ? `${failed.length} source(s) failing: ${failed.map((f) => f.name).join(", ")}.` : `All ${checks.filter((c) => c.ok).length} sources OK (${checks.filter((c) => c.ok === null).length} not connected).`, "health"),
     quota_used: unitsCounter() - before,
   };
 }

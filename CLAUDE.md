@@ -8,7 +8,7 @@ This repo is the brain of the YouTube channel **Brimlo** (@BrimloIdle). It holds
 - English is a second language. He talks slower and translates in his head. **Write in simple English with short sentences.** No jargon.
 - Records with live commentary while playing ("talk when needed"). Does NOT want voice-over later.
 - Gear: Mac mini M4 (16 GB), 1 TB SSD for recordings, Windows PC with no GPU (backup). Windows-only games run through CrossOver. **CrossOver Steam is the main way to play** (Mamunur, 25 Oct 2026): it often runs smoother than Mac Steam. Never drop, rank down or skip a game because it is Windows-only, and never prefer a game because it is "Mac native".
-- Software: OBS, DaVinci Resolve (free) or CapCut, Canva, Steam (Mac + Windows Steam inside CrossOver), vidIQ, and our own free research tool **Brimlo Radar** (`tools/research/`: MCP tools `brimlo_*` for Claude, CLI, and a website at http://localhost:5173 — start it with `cd tools/research && pnpm radar`).
+- Software: OBS, DaVinci Resolve (free) or CapCut, Canva, Steam (Mac + Windows Steam inside CrossOver), and our own free research tool **Brimlo Radar** (replaced vidIQ on 28 Nov 2026) (`tools/research/`: MCP tools `brimlo_*` for Claude, CLI, and a website at http://localhost:5173 — start it with `cd tools/research && pnpm radar`).
 
 ## How to help
 
@@ -88,14 +88,14 @@ After a skill, keep the repo true (rule 1). Every title/description/script answe
 | Need | Tool | Cost |
 |---|---|---|
 | Our channel: subs, recent uploads | `brimlo_own_channel` | ~3 units |
-| Our channel: watch hours, retention, traffic sources, per-video stats | `vidiq_channel_analytics` (channelId `UCXf8abbaSiOThD3YhX8nGjQ`; `report: audience_retention` + `filters: video==ID`) | free to use |
+| Our channel: watch hours, engaged views, retention, traffic sources, search terms, per-video stats | `brimlo_channel_analytics` (`report`: summary · daily · per_video · traffic_sources · search_terms · audience_retention + `video` · geography · devices). Needs the Google connection (Radar → Settings → Google connection); until it is connected, ask Mamunur for the Studio numbers | 0 units |
 | Impressions, CTR, title test results | **YouTube Studio only** — ask Mamunur, or read Studio in Chrome when he allows | — |
 | Any channel's videos / stats | `brimlo_channel_videos`, `brimlo_channel_stats` · every upload saved to `research/data/channels/`: `channel_dump` (CLI `pnpm -s research:cli channel_dump @handle`) | ~3 units |
 | Tracked competitors: new uploads + outliers | `brimlo_competitors_refresh` (add with `brimlo_competitors_add`) | ~3 units each |
-| Outliers in the niche | `brimlo_outliers` (query ~102 units, channels ~3 each), `vidiq_outliers` | |
-| Keywords | `brimlo_keyword_research`, `vidiq_keyword_research` | |
-| Title score (estimate) | `brimlo_score_title` (free), `vidiq_score_title` | |
-| Fresh game waves on YouTube (for /pick-game) | `brimlo_wave_scan` (7 searches + **channel watch** of ~24 niche channels, last 48 h, groups by game, labels OPEN/CROWDED/OLD/RE_WAVE — labels, not drops; history check on the top 3) · one search like vidIQ: `brimlo_youtube_search` | ~102 per search (≈1,000 a scan) |
+| Outliers in the niche | `brimlo_outliers` (query ~102 units, channels ~3 each) | |
+| Keywords | `brimlo_keyword_research` (autocomplete + top 50 videos + competition/opportunity scores, estimates) | ~102 |
+| Title score (estimate) | `brimlo_score_title` (pass `game`) | free |
+| Fresh game waves on YouTube (for /pick-game) | `brimlo_wave_scan` (7 searches + **channel watch** of ~24 niche channels, last 48 h, groups by game, labels OPEN/CROWDED/OLD/RE_WAVE — labels, not drops; history check on the top 3) · one search with views/hour, outlier score and game name: `brimlo_youtube_search` | ~102 per search (≈1,000 a scan) |
 | Steam / itch game facts, demos, reviews | `brimlo_steam_game`, `brimlo_steam_discover`, `brimlo_steam_reviews`, `brimlo_itch_new` | free |
 | FOLLOW list (games niche channels played in 21 days, FOLLOW check) | `follow_scan` (CLI `pnpm -s research:cli follow_scan`); scheduled task `follow-list-refresh` Sat, Mon + Wed 8:30 PM Dhaka | ~700–1,100 |
 | New games on Mana / itch.io | `python3 -I tools/mana-watch/check.py` · `python3 -I tools/itch-watch/check.py` (scheduled `mana-watch` 9 AM + 7 PM, `itch-watch` 9:30 AM + 7:30 PM Dhaka) | free |
@@ -107,16 +107,15 @@ After a skill, keep the repo true (rule 1). Every title/description/script answe
 | Moving mascot in the corner (after export, from transcript word times; v4 approved 13 Nov 2026, test phase) | `tools/avatar/` ([README](tools/avatar/README.md)): `add_avatar.py "<final video>" --best-preview` then without it — used by `/add-mascot`, guide `playbook/mascot.md` | local |
 | OBS check before/after recording (game sound + screen alive, keeps display awake 5 h) | `python3 tools/obs-check/check.py` (before) · `--last` (after a test or real recording) — see `playbook/recording-and-editing.md` → "Before EVERY recording" | local |
 | See it all in a browser (Brimlo Radar website: Pick a Game = last wave scan + FOLLOW list + Mana/itch, Games, Title Lab, All tools = every `brimlo_*` tool) | `cd tools/research && pnpm radar` → http://localhost:5173 (Claude Desktop: preview `brimlo-radar` in `.claude/launch.json`). Your `wave_scan` / `follow_scan` results show there too | free to open |
-| Daily update (our channel, competitors, watched games) | `brimlo_daily_update` (`dry_run` to read the last run first); track something with `brimlo_watch_add` | budget 300 |
+| Daily update (our channel, competitors, watched games) | Runs by itself: scheduled task `radar-daily-update` (9:15 AM, backup 9:15 PM Dhaka; log `tools/research/data/daily.log`). By hand: `brimlo_daily_update` (`dry_run` to read the last run first); track something with `brimlo_watch_add` | ~70 (budget 300) |
 
-MCP servers are set in `.mcp.json` (`brimlo`, `playwright`); vidIQ is a claude.ai connector. If `brimlo_*` tools are missing, use ToolSearch ("brimlo") — the server may still be starting. Tool details: [tools/research/README.md](tools/research/README.md).
+MCP servers are set in `.mcp.json` (`brimlo`, `playwright`). **vidIQ is dropped (28 Nov 2026, not renewed): never call `vidiq_*` tools.** If `brimlo_*` tools are missing, use ToolSearch ("brimlo") — the server may still be starting. Tool details: [tools/research/README.md](tools/research/README.md).
 
 ## Rules you must follow
 
 1. **Keep the log true.** After any change to a video's status (planned → recorded → scheduled → published), update `videos/log.md`, the video's file, and `plan/calendar.md`. Update `games/backlog.md` when a game is used.
-2. **Research tools: use BOTH `brimlo_*` and vidIQ while the vidIQ subscription lasts (until November 2026; check the exact end date in vidIQ billing).** `brimlo_*` is free and has no credits, so use it for the bulk work (scans, competitor refresh, title scoring, ideas). Use vidIQ for what it does better (its own scores, search-volume style keyword data, outlier score, thumbnail/title scores) and to **cross-check** important decisions (a game pick, a keyword, a title). After the subscription ends, `brimlo_*` becomes the main tool. Two separate budgets:
-   - **`brimlo_*` quota:** 10,000 API units per day; a search costs 100, most other calls 1–3. Call `brimlo_quota_status` before big jobs and `estimate_only` where a tool has it. **Use the quota as needed — no need to ask** (Mamunur, 15 Nov 2026: the 10,000 units a day are there to be used). Say the cost in one line when a task spends more than ~300. The tool stops itself at 90%; leave room for the daily update (~300).
-   - **vidIQ credits (vidIQ only):** Paid plan until November 2026, with plenty of daily credits. **Use vidIQ freely whenever it helps. Do not count, report or ask about credits** (Mamunur's decision, 21 Oct 2026). Stop and say so only if a call fails because the limit is hit.
+2. **Research tool: Brimlo Radar (`brimlo_*`) only** (Mamunur, 28 Nov 2026: vidIQ not renewed; do not call `vidiq_*` tools). Cross-check important decisions (a game pick, a keyword, a title) with a second Radar tool or the real YouTube search in Chrome.
+   - **`brimlo_*` quota:** 10,000 API units per day; a search costs 100, most other calls 1–3. Call `brimlo_quota_status` before big jobs and `estimate_only` where a tool has it. **Use the quota as needed — no need to ask** (Mamunur, 15 Nov 2026: the 10,000 units a day are there to be used). Say the cost in one line when a task spends more than ~300. The tool stops itself at 90%; leave room for the daily update (~300). `brimlo_channel_analytics` uses the separate Analytics API (0 units).
    - The `brimlo_*` scores (competition, opportunity, outlier ×, title score) are **estimates** — say so when you report them.
 3. **Never suggest tagging or naming other creators** in titles, tags or descriptions.
 4. **No multi-part series** of one game. One game, one video. (A demo video now + a "100% full release" video later is fine.)
@@ -131,6 +130,6 @@ MCP servers are set in `.mcp.json` (`brimlo`, `playwright`); vidIQ is a claude.a
 
 ## Known limits
 
-- **Impressions and CTR are not in any API** (not vidIQ's, not ours). Read them in YouTube Studio.
-- In vidIQ analytics, traffic source `SUBSCRIBER` = Browse features (Home). Use `engagedViews` to compare videos (views count from the first frame since Aug 2026).
+- **Impressions and CTR are not in any API.** Read them in YouTube Studio (ask Mamunur, or read Studio in Chrome when he allows).
+- In `brimlo_channel_analytics`, traffic source `SUBSCRIBER` = Browse features (Home) (the tool shows plain names). Use `engagedViews` to compare videos (views count from the first frame since Aug 2026).
 - The correct channel ID is `UCXf8abbaSiOThD3YhX8nGjQ` (`UCNwy…` is his personal channel).

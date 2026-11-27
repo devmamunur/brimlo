@@ -9,7 +9,7 @@ import { truncate } from "../scoring/text.ts";
 import { loadChannel, loadUploads, type Deps } from "./channels.ts";
 
 /**
- * YouTube search like vidIQ's: last N hours, sort by views, long only, with
+ * YouTube search with research numbers: last N hours, sort by views, long only, with
  * channel size, views per hour, outlier score, language and the GAME NAME
  * (read from links and the description, not only the title).
  * wave_scan runs several searches and groups the results by game.
@@ -135,7 +135,7 @@ export interface SearchRow {
   views: number;
   age_hours: number;
   views_per_hour: number;
-  /** views ÷ channel average views per video. Estimate, like vidIQ's outlier score. */
+  /** views ÷ channel average views per video. Estimate. */
   outlier_score: number;
   duration_min: number;
   language: string;

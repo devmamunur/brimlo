@@ -85,7 +85,7 @@ export function Settings() {
         </Card>
 
         {/* ---------- google connection ---------- */}
-        <Card title="Google connection" subtitle="Optional · adds watch hours and retention" icon={ShieldCheck} right={o.connected ? <Badge tone="teal" dot>connected</Badge> : o.client_configured ? <Badge tone="gold" dot>ready to connect</Badge> : <Badge dot>not set up</Badge>}>
+        <Card title="Google connection" subtitle="Needed for your Studio numbers: watch hours, retention, traffic sources (channel_analytics)" icon={ShieldCheck} right={o.connected ? <Badge tone="teal" dot>connected</Badge> : o.client_configured ? <Badge tone="gold" dot>ready to connect</Badge> : <Badge dot>not set up</Badge>}>
           {o.connected ? (
             <div className="space-y-4">
               <div className="flex items-center gap-3 rounded-2xl bg-teal/[0.07] p-4 ring-1 ring-inset ring-teal/25">

@@ -195,7 +195,7 @@ function QuickSearch() {
   });
   const rows: any[] = (run.data?.data as any)?.videos ?? [];
   return (
-    <Card title="Check one game on YouTube" subtitle="Like vidIQ search: views/hour, outlier score (estimate), game name (brimlo_youtube_search)" icon={Search}>
+    <Card title="Check one game on YouTube" subtitle="Views/hour, outlier score (estimate) and game name for each video (brimlo_youtube_search)" icon={Search}>
       <form className="flex flex-col gap-3 sm:flex-row" onSubmit={(e) => e.preventDefault()}>
         <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Game name or search words" icon={Search} className="flex-1" aria-label="Search words" />
         <select value={hours} onChange={(e) => setHours(Number(e.target.value))} className="min-h-11 rounded-xl border border-white/10 bg-bg/60 px-3 text-ink" aria-label="Time window">

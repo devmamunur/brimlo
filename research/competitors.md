@@ -34,6 +34,31 @@ Plays classic incrementals **and** satisfying job-sims (carpet cleaning, junkyar
 | [Ash Swoon](https://www.youtube.com/@ashswoon) | ? | 3.51K (8 Nov 2026) | **Tracked from Sun 8 Nov 2026** (Mamunur). Early radar for new demo waves: Wait, They Can Climb?! demo got 7.3K views in 9 h (714 per hour) with a 1:10:31 video on 8 Nov. Check before picking a hot demo. |
 | [Ridiculously Random](https://www.youtube.com/@Ridiculously-Random) | GB | 1.02K | 118 → 1,020 subs in 20 days (5–25 Oct 2026). ~1 long video/day, middle length 38 min, tiny itch.io/Steam games, "I did X until BILLIONS!!!" titles, big number + red arrow thumbnails. Beat our Quadrillion Carrots (7.2K vs 57) while publishing 4 days later. Full study: [reports/2026-10-25-ridiculously-random-study.md](reports/2026-10-25-ridiculously-random-study.md) |
 
+## Same-age growing channels (four-channel study, 27 Nov 2026)
+
+The "five tracked channels" for `/weekly-review` are LuckyLemon, IdleAlex, Ridiculously Random, KitGain and Azrilich. Study: [reports/2026-11-27-four-channel-study/README.md](reports/2026-11-27-four-channel-study/README.md).
+
+| Channel | Subs (28 Nov 2026) | Notes |
+|---|---|---|
+| [IdleAlex](https://www.youtube.com/@realIdleAlex) | 1,020 | Started 16 Oct 2026, 42 long videos, **1 a day at 20:00 UTC**. "I Get Paid to…" titles. Best: AMMO DUMP 92.7K. Fast follower of big waves. |
+| [KitGain](https://www.youtube.com/@KitGain) | 360 | Started 24 Oct 2026, ~2 a week. First video on YouTube for Drink the Ocean (105.6K) and Big Ice (36.8K): watches new Mana games. |
+
+## Small channels tracked in Brimlo Radar (added 28 Nov 2026)
+
+From the wave-timing study (27 Nov 2026) and the fresh-game timing study (10 Nov 2026): small channels that got big views on a wave. They are also in the wave-scan channel watch.
+
+| Channel | Subs (28 Nov 2026) | Why |
+|---|---|---|
+| [Normalhs](https://www.youtube.com/@notmalhs) | 1,180 | Kick Rocks 225K on day 12 |
+| [Yusterday](https://www.youtube.com/@yusterday) | 3,240 | Mycelarium 245K on launch day, One More Floor 13K |
+| [Trey Tries Games](https://www.youtube.com/@treytriesgames) | 3,760 | Mycelarium 1.5M on day 9 ("100%" angle) |
+| [Jyku Plays](https://www.youtube.com/@jykuplays) | 4,380 | Drink the Ocean 205K (after us) |
+| [Fox Clicks Again](https://www.youtube.com/@foxclicksagain) | 9,460 | "I Played 100% of…" 174K |
+| [Beevr](https://www.youtube.com/@beevr_gaming) | 11,400 | Channel watch (incremental waves) |
+| [Idle Enns](https://www.youtube.com/@idleenns) | 220 | AMMO DUMP 62K (9 days before IdleAlex) |
+
+Bigger channels (ImCade, DangerouslyFunny, mcveety, Sonoket, Malakye G, GrayStillPlays, Floydsonson, Skoottie) are **not** tracked as competitors. They stay in the wave-scan channel watch (`WATCH_CHANNELS`) as wave signals only.
+
 ## Warning cases
 
 | Channel | What happened | Lesson |

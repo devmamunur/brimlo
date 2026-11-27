@@ -59,11 +59,9 @@ The full map (folders, tools, which command for which request) is in [CLAUDE.md]
 
 ---
 
-## 6. vidIQ
+## 6. Research tool
 
-vidIQ is connected and authorized for the Brimlo channel (6 Nov 2026). Claude uses it freely for analytics, keywords and title checks. Impressions and CTR are only in YouTube Studio.
-
----
+Brimlo Radar (`tools/research/`) replaced vidIQ on 28 Nov 2026 (not renewed). Claude uses `brimlo_*` tools; you can open the website with `cd tools/research && pnpm radar` → http://localhost:5173. Own-channel analytics need the Google connection (Radar → Settings). Impressions and CTR are only in YouTube Studio.
 
 ## 7. Keep it true
 

@@ -59,7 +59,7 @@ Update this every Sunday (`/weekly-review`) and after big events.
 ## Open to-dos
 
 - [ ] Fill in the published titles in [videos/log.md](../videos/log.md)
-- [x] Authorize the YouTube channel in vidIQ (done Fri 6 Nov 2026; `vidiq_channel_analytics` works for UCXf8abbaSiOThD3YhX8nGjQ)
+- [x] Connect Google in Brimlo Radar (done Sat 28 Nov 2026; `brimlo_channel_analytics` works: watch hours, retention, traffic sources, search terms. vidIQ dropped the same day)
 - [ ] Create a business email and add it to the channel description (Mamunur, 23 Oct 2026: add it later, after monetization)
 - [x] New logo for "Brimlo" (gold money-bag mascot, 23 Oct 2026)
 - [x] Logo uploaded as profile picture + new channel description live (23 Oct 2026)

@@ -21,7 +21,7 @@ Tool: `tools/shorts/` ([README](../../../tools/shorts/README.md)). The first Sho
 2. **Transcript: check first, never make it twice** (Mamunur, 13 Nov 2026). Look in both places: `videos/transcripts/<slug>.md` (in the repo) and `tools/transcribe/out/<slug>/` (`grep -l '<file name>' tools/transcribe/out/*/summary.json`). If `segments.json` exists **for this same file** (`summary.json` → `video`), reuse it. If only the repo copy exists, read it to pick moments, but you still need `segments.json` for word times. Only if there is none, run it in the background (~6 min per hour):
    `tools/transcribe/run.sh "<path>" --game "<Game>" --name <video-file-slug>`
 3. **Find the best moments.** Use both sources:
-   - **Rewatch spikes** (if the video is published): `vidiq_channel_analytics` with `report: audience_retention`, `filters: video==<ID>` and dates from publish day to today. Skip the first 1–2% (intro). A point where `audienceWatchRatio` goes **up** compared with its neighbors = people skip there or rewatch it = the best moment. Multiply the ratio by the length to get the time.
+   - **Rewatch spikes** (if the video is published): `brimlo_channel_analytics` with `report: audience_retention`, `video: <ID>` (its `rewatch_spikes` list does the next step for you). Skip the first 1–2% (intro). A point where the watch ratio goes **up** compared with its neighbors = people skip there or rewatch it = the best moment. Multiply the ratio by the length to get the time.
    - **Transcript**: read `by-minute.md` around those times. Look for: a big reveal ("what is this, a minigun?"), a fail or a funny line, a huge number, an upgrade that changes everything, a win ("region cleared!").
 4. **Build one story** of 10–18 clips, in time order: **problem → find/upgrade → power → payoff**.
    - **Final length: up to 120 s, never over 2:00. Shorter is fine when that tells the story better (my choice per video)** (Mamunur, 15 Nov 2026: 60 s was too short to show the important moments of a 1-hour video). Raw clips total ≤ ~132 s at speed 1.1. YouTube allows Shorts up to 3 min, but our max is 2 min.
@@ -59,4 +59,4 @@ Tool: `tools/shorts/` ([README](../../../tools/shorts/README.md)). The first Sho
 - 30 fps output (he does not need 60 fps). No progress bar.
 - Do not change the long video or its file. Write only new files in the `shorts/` folder.
 - A Short of a game whose launch wave is still on (≤ 48 h, rule 11) is worth doing fast; say so. Otherwise there is no rush.
-- Cost: transcript is local and free. Retention is one vidIQ call (free to use). No `brimlo_*` quota needed.
+- Cost: transcript is local and free. Retention is one `brimlo_channel_analytics` call (0 units, needs the Google connection). No `brimlo_*` quota needed.

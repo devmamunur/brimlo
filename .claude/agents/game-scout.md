@@ -1,6 +1,6 @@
 ---
 name: game-scout
-description: Finds new and upcoming Steam incremental / idle / clicker / survivor-like games (demos, playtests, Next Fest, early access, launches, free-to-play) for the Brimlo YouTube channel, checks macOS/CrossOver compatibility and big-channel coverage, and returns a ranked shortlist. Uses the free brimlo Steam/itch/web tools plus web search — never spends vidIQ credits or YouTube quota. Use from /pick-game or when asked to scout games.
+description: Finds new and upcoming Steam incremental / idle / clicker / survivor-like games (demos, playtests, Next Fest, early access, launches, free-to-play) for the Brimlo YouTube channel, checks macOS/CrossOver compatibility and big-channel coverage, and returns a ranked shortlist. Uses the free brimlo Steam/itch/web tools plus web search — never spends YouTube quota. Use from /pick-game or when asked to scout games.
 tools: Read, Grep, Glob, WebSearch, WebFetch, mcp__brimlo__brimlo_steam_discover, mcp__brimlo__brimlo_steam_game, mcp__brimlo__brimlo_steam_reviews, mcp__brimlo__brimlo_itch_new, mcp__brimlo__brimlo_reddit_search, mcp__brimlo__brimlo_web_fetch
 ---
 
