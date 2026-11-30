@@ -71,6 +71,7 @@ Mamunur often writes in plain English without a slash command. **Match his reque
 | "find a game", "what game next", "is [game] good", "any hot game", "scout" | `/pick-game` (uses agent `game-scout`) |
 | "plan a video", "prepare [game]", "next video is [game]" — **before recording** | `/new-video` |
 | "write script", "what should I say", "practice lines", "opening line" | `/script` |
+| a RAW recording (.mov in `obs/`) + "edit it", "edit in DaVinci", "cut the boring/silent parts", "what should I cut" — **before his hand edit** | `/edit-video` |
 | a video path (.mov/.mp4), "I recorded/edited", "make title and description", "make chapters", "read my video" — **after recording** | `/finish-video` |
 | "title ideas", "is this title good", "thumbnail idea/prompt", "A/B titles" (no recording to read) | `/titles` |
 | "make the hook", "fix the first seconds", "intro", "cold open" | `/hook` |
@@ -100,6 +101,7 @@ After a skill, keep the repo true (rule 1). Every title/description/script answe
 | FOLLOW list (games niche channels played in 21 days, FOLLOW check) | `follow_scan` (CLI `pnpm -s research:cli follow_scan`); scheduled task `follow-list-refresh` Sat, Mon + Wed 8:30 PM Dhaka | ~700–1,100 |
 | New games on Mana / itch.io | `python3 -I tools/mana-watch/check.py` · `python3 -I tools/itch-watch/check.py` (scheduled `mana-watch` 9 AM + 7 PM, `itch-watch` 9:30 AM + 7:30 PM Dhaka) | free |
 | Read a web page | `brimlo_web_fetch` (robots.txt) → `playwright` MCP for JavaScript pages | free |
+| Rough cut in DaVinci (cut list in voice silence → FCPXML → new timeline via Console) | `tools/edit/build_edit.py` (`prep` + `build`) — used by `/edit-video` | local |
 | Read a recording | `tools/transcribe/run.sh "<path>" --game "<game>" --name <video-file-name>` (~5 min per hour; run in background) → `tools/transcribe/out/<name>/` | local |
 | Subtitles cleanup | `tools/subtitles/` ([README](tools/subtitles/README.md)) | local |
 | Hook text image | `tools/hook/make_text.py` (used by `/hook`) | local |

@@ -6,6 +6,7 @@ tools/research/data/
 tools/research/apps/dashboard/dist/
 tools/transcribe/out/
 tools/avatar/out/
+tools/edit/out/
 tools/transcribe/.venv/
 __pycache__/
 tools/mana-watch/out/
