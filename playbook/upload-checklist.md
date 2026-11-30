@@ -23,7 +23,7 @@ Run through this before every upload. After uploading, run `/publish`.
 
 ## Thumbnail
 
-- [ ] House style v3: 2D cartoon, navy+gold POV hands **doing the job**, one big object close up, background full of the game world/resource, **no text** (or a true progress number / in-game word), never the title's words
+- [ ] House style v4 premium paint (`playbook/thumbnails.md`): thick even outlines, two-tone shading, clean bright colors, simple background, navy+gold POV hand **doing the job** with a natural grip, one big object close up, top 25% empty; text added in Canva in text style v3 (Lilita One, outline 85, black 3D copy), never the title's words
 - [ ] Made with the master prompt + AVOID part in [thumbnails.md](thumbnails.md); object looks like the real game
 - [ ] Readable at phone size
 - [ ] No corner boxes and no mascot/logo stamp in any corner

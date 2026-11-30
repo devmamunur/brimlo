@@ -44,9 +44,9 @@ Quick check before it goes live (from [playbook/upload-checklist.md](../playbook
 
 
 YouTube Studio A/B test (Test & Compare), running with 3 thumbnails in house style v2 ("$10 HOUSE"):
-1. ChatGPT first version (busy backyard with patio): `playbook/thumbnail-examples/2026-10-28-digging-hole-v2-chatgpt-first.jpg`
-2. ChatGPT final (simpler background, radial lines): `playbook/thumbnail-examples/2026-10-28-digging-hole-v2-chatgpt.jpg`
-3. Gemini (flatter cartoon, smaller text): `playbook/thumbnail-examples/2026-10-28-digging-hole-v2-gemini.jpg`
+1. ChatGPT first version (busy backyard with patio): `playbook/thumbnail-examples/2026-10-28-digging-hole-v2-chatgpt-first.jpg` (old image removed 30 Nov 2026; in git history)
+2. ChatGPT final (simpler background, radial lines): `playbook/thumbnail-examples/2026-10-28-digging-hole-v2-chatgpt.jpg` (old image removed 30 Nov 2026; in git history)
+3. Gemini (flatter cartoon, smaller text): `playbook/thumbnail-examples/2026-10-28-digging-hole-v2-gemini.jpg` (old image removed 30 Nov 2026; in git history)
 
 The old "GOT RICH!" thumbnail (CTR 1.6%) was already replaced before the test, so it is not part of it. Low traffic: check the result in 1–2 weeks (Studio → video → Analytics or the thumbnail test). Write the winner and its watch-time share here.
 
