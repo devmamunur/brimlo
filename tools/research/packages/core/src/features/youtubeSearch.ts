@@ -313,6 +313,7 @@ export const WATCH_CHANNELS: Record<string, string> = {
   "Trey Tries Games": "UCPO-R0aGsHYVCdEY2SWwYaQ",
   Floydsonson: "UCO9XZbb3iTp4l5dsLkW8Z1w",
   Skoottie: "UCI_NMOUQwdBGLw-PlcdcWsw",
+  IdleRocky: "UCiA7OPYYYRjo0UZ9c4pxAlA",
 };
 
 export const waveScanInput = z.object({
@@ -325,6 +326,7 @@ export const waveScanInput = z.object({
   watch_channels: z.array(z.string().min(2)).max(60).default(Object.values(WATCH_CHANNELS)).describe("Channel watch: channel ids (UC…) or @handles whose newest uploads join the scan, so a game is found even when no search query matches its title. ~2 units each (2-h cache). [] = off"),
   channel_uploads: z.number().int().min(1).max(50).default(8).describe("Newest uploads read per watched channel"),
   history_check: z.number().int().min(0).max(15).default(5).describe("For the top N candidates with a live English wave (the shortlist size by default), search the game name with NO time limit (~102 units each) to find when the English wave really started and how many English videos exist in total. A 48-h search alone cannot see older videos"),
+  foreign_check: z.number().int().min(0).max(10).default(5).describe("Also history-check up to N games seen only in non-English videos with strong views (≥ 5,000 or outlier ≥ min_outlier): their English wave may be older than the window (Ball Picker, 28 Nov 2026: one German video in 48 h, but Dead Squirrel 59K + 8 more English videos 2–9 days old). ~102 units each"),
   limit: z.number().int().min(1).max(40).default(15),
   estimate_only: z.boolean().default(false),
   refresh: z.boolean().default(false),
@@ -510,11 +512,17 @@ export function judgeHistory(g: WaveGame, rows: SearchRow[], minOutlier: number,
     // a different game that shares the name (Roblox / Minecraft maps, other platforms)
     if (/roblox|minecraft|fortnite/i.test(r.title + " " + r.description_start + " " + (r.game_link ?? ""))) continue;
     // the game name read from the video (link, description, title) is the same → same game (e.g. Steam demo + main app)
-    if (r.game && nameKey(r.game) === nk) strong.push(r);
+    if (r.game && (nameKey(r.game) === nk || (nk.length >= 9 && nameKey(r.game).startsWith(nk + " ")))) strong.push(r);
     // the words only appear in the title/description → maybe the same game, maybe a name clash
     else if (words.length >= 4 && text(r).includes(words)) weak.push(r);
   }
   const enOf = (list: SearchRow[]) => list.filter((r) => r.english && r.duration_min >= 10);
+  // a "maybe" video from the same weeks as the sure ones is the same game (Dead Squirrel's Ball Picker video had no Steam link,
+  // 28 Nov 2026); name clashes are usually much older (real gold paydirt, other games from years ago)
+  const sureOldestH = enOf(strong).length ? Math.max(...enOf(strong).map((r) => r.age_hours)) : null;
+  if (sureOldestH !== null) {
+    for (let k = weak.length - 1; k >= 0; k--) if (weak[k]!.age_hours <= sureOldestH + 7 * 24) strong.push(...weak.splice(k, 1));
+  }
   const en = enOf(strong);
   const enWeak = enOf(weak);
   const sig = (list: SearchRow[]) => list.filter((r) => isSignal(r, minOutlier) || r.views >= 5_000);
@@ -539,7 +547,10 @@ export function judgeHistory(g: WaveGame, rows: SearchRow[], minOutlier: number,
   } else if (en.length > 5 || biggest > 100_000) {
     status = status === "OLD" ? "OLD" : "CROWDED";
     history.note = `${en.length} English long videos in total, biggest channel ${biggest.toLocaleString("en-US")} subs.`;
-  } else history.note = `Fresh: ${en.length} English long videos of this game in total, first signal ${days(firstSignalH) ?? "-"} days ago.`;
+  } else {
+    if (status === "NO_ENGLISH_SIGNAL" && firstSignalH !== null) status = "OPEN";
+    history.note = `Fresh: ${en.length} English long videos of this game in total, first signal ${days(firstSignalH) ?? "-"} days ago.`;
+  }
   if (olderWeak.length) history.note += ` ${olderWeak.length} older video(s) share the name but may be a different game (name clash) — check in Chrome.`;
   const firstH = Math.max(firstSignalH ?? 0, g.english_wave_age_hours ?? 0);
   const reWave = status === "OLD" && g.inside_48h;
@@ -557,7 +568,7 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
   const yt = deps.yt ?? getYouTube();
   const queries = [...new Set(i.queries.map((q) => q.trim().toLowerCase()))];
   if (i.estimate_only) {
-    const units = (queries.length + i.history_check) * ONE_SEARCH_COST + i.watch_channels.length * 2;
+    const units = (queries.length + i.history_check + i.foreign_check) * ONE_SEARCH_COST + i.watch_channels.length * 2;
     return { data: { queries, estimated_units: units, note: "Searches run in the last 2 hours cost 0 (cache)." }, summary: `Wave scan: ${queries.length} searches ≈ ${units} units (less if cached).`, source: yt.name, fetched_at: new Date().toISOString(), cached: false, quota_used: 0, warnings: [] };
   }
   const before = unitsCounter();
@@ -609,9 +620,14 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
   // history check: the hottest live candidates first, up to history_check
   // likely GO games first (no big English video seen in the window), then the hottest
   const candidates = games.filter(isLive).sort((a, b) => Number(a.stage !== "EARLY") - Number(b.stage !== "EARLY") || b.english_views_per_hour - a.english_views_per_hour);
+  // games seen only in other languages with strong views: the English wave can be older than the window (Ball Picker, 28 Nov 2026)
+  const foreign = games
+    .filter((g) => g.status === "NO_ENGLISH_SIGNAL" && g.top.some((t) => t.views >= 5_000 || t.outlier_score >= i.min_outlier))
+    .sort((a, b) => b.total_views - a.total_views)
+    .slice(0, i.foreign_check);
   const toCheck: WaveGame[] = [];
-  for (const g of candidates) {
-    if (toCheck.length >= i.history_check) break;
+  const queue = [...candidates.slice(0, i.history_check), ...foreign];
+  for (const g of queue) {
     toCheck.push(g);
     try {
       const res = await searchPool(g.game, { hours: 0, order: "relevance", duration: "any", english: true, gaming: false }, deps, i.refresh);
@@ -656,7 +672,7 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
       verdict_text: overallText,
       verdict_rules: "GO = live English wave ≤ window AND (0 big English videos ≥ 30K, or exactly 1 that is ≤ 24 h old) AND not cooling, history checked. FOLLOW = after the big channels, but the wave is proven and live (1+ English video ≥ 50K in the last 21 days) and not cooling. LATE = 2+ big videos or the first > 24 h old. NO = old or cooling. From the wave-timing study 27 Nov 2026 (Brimlo before big channels ~1,800 avg, after ~400, no wave ~110). Claude still runs the hard gates and the Brimlo fit gate.",
       shortlist: live.slice(0, 3).map((g) => ({ game: g.game, verdict: g.verdict, verdict_reason: g.verdict_reason, stage: g.stage, big_videos: g.big_videos, proven_videos_21d: g.proven_videos_21d, first_big_video_hours_ago: g.first_big_video_hours_ago, cooling: g.cooling, label: g.re_wave ? "RE_WAVE" : g.status, history_checked: Boolean(g.history), english_wave_age_hours: g.english_wave_age_hours, english_views_per_hour: g.english_views_per_hour, english_long_videos: g.history?.english_long_videos_all_time ?? g.english_long_videos, link: g.link })),
-      history_note: i.history_check ? `History checked for the top ${toCheck.length} candidates. Games without 'history' were only seen in the ${i.hours}-h window: run wave_scan again with more history_check or check them in Chrome.` : "No history check: a game can look fresh but have older videos.",
+      history_note: i.history_check || i.foreign_check ? `History checked for ${toCheck.length} games (top live candidates + ${foreign.length} seen only in other languages). Games without 'history' were only seen in the ${i.hours}-h window: run wave_scan again with more history_check or check them in Chrome.` : "No history check: a game can look fresh but have older videos.",
       games: games.slice(0, i.limit),
       unknown_game_signals: unknown.slice(0, 10).map((r) => ({ title: r.title, channel: r.channel, channel_subs: r.channel_subs, views: r.views, age_hours: r.age_hours, outlier_score: r.outlier_score, language: r.language, url: r.url, description_start: r.description_start })),
     },

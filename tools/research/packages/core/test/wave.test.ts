@@ -136,6 +136,38 @@ describe("judgeHistory", () => {
   });
 });
 
+describe("judgeHistory: game first seen only in another language (Ball Picker, 28 Nov 2026)", () => {
+  it("finds the older English wave under the long Steam name and gives FOLLOW", () => {
+    const chans = new Map([["de", ch("de", 88_600, 88_600 * 4)], ["ds", ch("ds", 588_000, 588_000 * 80)], ["st", ch("st", 5_460, 5_460)], ["pe", ch("pe", 5_550, 5_550 * 20)]]);
+    const rows = [vid("g1", "de", "1.000.000 Golfbälle mit BLOSSEN Händen sammeln?! | Ball Picker", "", 63_000, 26, 60, "de")].map((v) => ({ ...toRow(v, chans.get(v.channelId), now), query: "q" }));
+    const g = groupWaves(rows, 2).games[0]!;
+    expect(g.status).toBe("NO_ENGLISH_SIGNAL");
+    const steam = "https://store.steampowered.com/app/5035380/BALL_PICKER_Clean_Up_the_Golf_Yard/";
+    const hist = [
+      vid("e1", "ds", "I PICKED UP 250,000 GOLF BALLS FOR 3 HOURS!!!", steam, 58_900, 159, 168, "en"),
+      vid("e2", "st", "BALL PICKER FULL GAME", steam, 39_000, 211, 184, "en"),
+      vid("e3", "pe", "I 100%'d Ball Picker", steam, 2_900, 57, 77, "en"),
+      // no Steam link, name only in the title, same weeks → same game; a 2-year-old clash stays a clash
+      vid("e4", "ds", "BALL PICKER - Clean Up the Golf Yard is HARD", "", 51_000, 110, 170, "en"),
+      vid("e5", "ds", "Old ball picker machine at the range", "", 900_000, 24 * 700, 20, "en"),
+    ].map((v) => toRow(v, chans.get(v.channelId), now));
+    const j = judgeHistory(g, hist, 2, 48);
+    expect(j.history!.english_long_videos_all_time).toBe(4);
+    expect(j.proven_videos_21d).toBe(2);
+    expect(j.history!.possible_name_clash).toHaveLength(1);
+    expect(j.status).toBe("OLD");
+    expect(j.verdict).toBe("FOLLOW");
+  });
+  it("a fresh English wave of a game first seen in another language becomes OPEN", () => {
+    const chans = new Map([["jp", ch("jp", 50_400, 50_400 * 5)], ["a", ch("a", 3_000, 30_000)]]);
+    const rows = [vid("j1", "jp", "【Just Weeding】草を抜く | Just Weeding", "", 8_000, 22, 60, "ja")].map((v) => ({ ...toRow(v, chans.get(v.channelId), now), query: "q" }));
+    const g = groupWaves(rows, 2).games[0]!;
+    const hist = [vid("e1", "a", "I Pulled 100,000 Weeds | Just Weeding", "", 6_000, 20, 60, "en")].map((v) => toRow(v, chans.get(v.channelId), now));
+    const j = judgeHistory(g, hist, 2, 48);
+    expect(j.status).toBe("OPEN");
+  });
+});
+
 describe("isSignal floor", () => {
   it("a 5-view video on a 3-sub channel is not a wave", () => {
     const chans = new Map([["z", ch("z", 3, 10, 10)]]);

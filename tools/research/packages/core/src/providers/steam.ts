@@ -9,7 +9,13 @@ import { DEFAULT_MAX_BYTES, decodeEntities, getJson, getText, politeFetchUrl, re
  */
 
 const STORE = "https://store.steampowered.com";
-const CC = "cc=US&l=english";
+/**
+ * Store region for prices. Mamunur buys on a Bangladesh Steam account, and Steam gives
+ * Bangladesh its own (cheaper) regional USD price: Bamboo Ronin was $5.59 for cc=US but
+ * $3.43 for cc=BD on 28 Nov 2026. Override with BRIMLO_STEAM_CC (2-letter country code).
+ */
+export const STEAM_CC = (process.env.BRIMLO_STEAM_CC || "BD").trim().toUpperCase();
+const CC = `cc=${STEAM_CC}&l=english`;
 
 /** Niche tag ids (from store.steampowered.com/tagdata/populartags/english, checked 14 Oct 2026). */
 export const STEAM_TAGS: Record<string, number> = {
@@ -44,6 +50,8 @@ export interface AppDetails {
   price_cents: number | null;
   discount_percent: number;
   price_text: string;
+  /** Currency Steam priced the game in for STEAM_CC (BD = USD). */
+  currency: string | null;
   platforms: Platforms;
   release: { coming_soon: boolean; date: string };
   demo_appids: number[];
@@ -74,6 +82,7 @@ export async function appDetails(appid: number): Promise<AppDetails | null> {
     price_cents: d.is_free ? 0 : (d.price_overview?.final ?? null),
     discount_percent: d.price_overview?.discount_percent ?? 0,
     price_text: d.is_free ? "Free" : (d.price_overview?.final_formatted || (d.release_date?.coming_soon ? "Not released" : "–")),
+    currency: d.price_overview?.currency ?? null,
     platforms: { windows: !!d.platforms?.windows, mac: !!d.platforms?.mac, linux: !!d.platforms?.linux },
     release: { coming_soon: !!d.release_date?.coming_soon, date: d.release_date?.date ?? "" },
     demo_appids: (d.demos ?? []).map((x: any) => x.appid),
@@ -88,6 +97,17 @@ export async function appDetails(appid: number): Promise<AppDetails | null> {
     recommendations: d.recommendations?.total ?? null,
     mac_requirements: mac || null,
   };
+}
+
+export interface PriceNow { price_cents: number | null; initial_cents: number | null; discount_percent: number; price_text: string; currency: string | null; region: string }
+
+/** Only the current price (small call), so a sale that starts or ends shows up fast. */
+export async function priceNow(appid: number): Promise<PriceNow | null> {
+  const j = await getJson<any>(`${STORE}/api/appdetails?appids=${appid}&${CC}&filters=price_overview`);
+  if (!j?.[appid]?.success) return null;
+  const p = j[appid].data?.price_overview;
+  if (!p) return { price_cents: null, initial_cents: null, discount_percent: 0, price_text: "", currency: null, region: STEAM_CC };
+  return { price_cents: p.final ?? null, initial_cents: p.initial ?? null, discount_percent: p.discount_percent ?? 0, price_text: p.final_formatted ?? "", currency: p.currency ?? null, region: STEAM_CC };
 }
 
 export interface ReviewSummary { score_desc: string; total: number; positive: number; negative: number; positive_pct: number | null }
@@ -232,7 +252,7 @@ export interface SearchRow {
 }
 
 export function searchUrl(tags: number[], kind: DiscoverKind, count: number, start = 0) {
-  const p = new URLSearchParams({ query: "", start: String(start), count: String(Math.min(100, count)), tags: tags.join(","), infinite: "1", cc: "US", l: "english", ndl: "1" });
+  const p = new URLSearchParams({ query: "", start: String(start), count: String(Math.min(100, count)), tags: tags.join(","), infinite: "1", cc: STEAM_CC, l: "english", ndl: "1" });
   if (kind === "new") (p.set("sort_by", "Released_DESC"), p.set("category1", "998"));
   if (kind === "demos") (p.set("sort_by", "Released_DESC"), p.set("category1", "10"));
   if (kind === "coming_soon") p.set("filter", "comingsoon");

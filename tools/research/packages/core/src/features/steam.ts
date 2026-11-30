@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { cached } from "../cache.ts";
 import { getDb } from "../db/client.ts";
-import { appDetails, currentPlayers, findPlaytest, news, newsWithText, resolveApp, reviews, searchByTags, STEAM_TAGS, steamSpy, type AppDetails, type DiscoverKind, type PlaytestSignal, type SearchRow } from "../providers/steam.ts";
+import { appDetails, currentPlayers, priceNow, STEAM_CC, findPlaytest, news, newsWithText, resolveApp, reviews, searchByTags, STEAM_TAGS, steamSpy, type AppDetails, type DiscoverKind, type PlaytestSignal, type SearchRow } from "../providers/steam.ts";
 import { localEnvelope, type Envelope } from "../result.ts";
 import { analyze } from "../scoring/sentiment.ts";
 
@@ -73,7 +73,7 @@ export async function steamGame(input: z.infer<typeof steamGameInput>): Promise<
   const found = await resolveApp(i.game);
   if (!found) throw new Error(`No Steam game found for "${i.game}".`);
   const res = await cached(
-    `steam:game:v2:${found.appid}`,
+    `steam:game:v3:${STEAM_CC}:${found.appid}`,
     12 * HOUR,
     async () => {
       let d = await appDetails(found.appid);
@@ -89,7 +89,9 @@ export async function steamGame(input: z.infer<typeof steamGameInput>): Promise<
     { refresh: i.refresh },
   );
   const v = res.value;
-  const d = v.details;
+  // The rest of the game data may be up to 12 h old; the price is checked again every hour (sales start and end).
+  const live = v.details.is_free ? null : await cached(`steam:price:v1:${STEAM_CC}:${v.details.appid}`, HOUR, async () => ({ value: await priceNow(v.details.appid), source: "steam" }), { refresh: i.refresh }).then((r) => r.value).catch(() => null);
+  const d: AppDetails = live && live.price_cents !== null ? { ...v.details, price_cents: live.price_cents, discount_percent: live.discount_percent, price_text: live.price_text, currency: live.currency } : v.details;
   const db = getDb();
   db.prepare("INSERT OR REPLACE INTO steam_apps (appid, name, data, fetched_at) VALUES (?,?,?,?)").run(d.appid, d.name, JSON.stringify(v), res.fetchedAt);
   db.prepare("INSERT OR REPLACE INTO steam_snapshots (appid, taken_at, players, reviews_total, positive_pct, owners, price_cents) VALUES (?,?,?,?,?,?,?)").run(d.appid, res.fetchedAt.slice(0, 10), v.players, v.reviews.total, v.reviews.positive_pct, v.spy?.owners ?? null, d.price_cents);
@@ -106,7 +108,7 @@ export async function steamGame(input: z.infer<typeof steamGameInput>): Promise<
       short_description: d.short_description,
       developers: d.developers,
       publishers: d.publishers,
-      price: { usd: usd(d.price_cents), text: d.price_text, discount_percent: d.discount_percent, is_free: d.is_free },
+      price: { usd: d.currency === null || d.currency === "USD" ? usd(d.price_cents) : null, text: d.price_text, discount_percent: d.discount_percent, is_free: d.is_free, region: STEAM_CC, currency: d.currency, checked: live ? "live (≤ 1 h)" : "with game data (≤ 12 h)" },
       release: d.release,
       platforms: d.platforms,
       demo_appids: d.demo_appids,
@@ -144,7 +146,7 @@ export const steamDiscoverInput = z.object({
  * share these, so asking for the same tags twice does not send the burst again (Steam answers 429 to bursts).
  */
 async function tagSearch(id: number, kind: DiscoverKind, refresh = false) {
-  return (await cached(`steam:tagsearch:v1:${id}:${kind}`, 6 * HOUR, async () => ({ value: await searchByTags([id], kind, 50), source: "steam" }), { refresh })).value;
+  return (await cached(`steam:tagsearch:v2:${STEAM_CC}:${id}:${kind}`, 6 * HOUR, async () => ({ value: await searchByTags([id], kind, 50), source: "steam" }), { refresh })).value;
 }
 
 export async function steamDiscover(input: z.infer<typeof steamDiscoverInput>): Promise<Envelope> {
@@ -155,7 +157,7 @@ export async function steamDiscover(input: z.infer<typeof steamDiscoverInput>): 
     return id;
   });
   const res = await cached(
-    `steam:discover:v1:${[...ids].sort().join(",")}:${i.kind}`,
+    `steam:discover:v2:${STEAM_CC}:${[...ids].sort().join(",")}:${i.kind}`,
     6 * HOUR,
     async () => {
       const merged = new Map<number, SearchRow>();
@@ -176,7 +178,7 @@ export async function steamDiscover(input: z.infer<typeof steamDiscoverInput>): 
   if (i.max_price_usd !== undefined) rows = rows.filter((r) => r.price_cents === null || r.price_cents / 100 <= i.max_price_usd!);
   const out = rows.slice(0, i.limit).map((r) => ({ ...r, price_usd: usd(r.price_cents), youtube_videos_stored: youtubeCoverage(r.name.replace(/\s*demo\s*$/i, "")).videos }));
   return localEnvelope(
-    { tags: i.tags, kind: i.kind, shown: out.length, matched_on_steam: res.value.total, games: out, note: "From Steam's store search. Mac = Steam lists a Mac build. Prices in USD." },
+    { tags: i.tags, kind: i.kind, shown: out.length, matched_on_steam: res.value.total, games: out, note: `From Steam's store search. Mac = Steam lists a Mac build. Prices are the ${STEAM_CC} store price (what Mamunur pays).` },
     `${out.length} ${i.kind.replace("_", " ")} Steam games for ${i.tags.join(" / ")}${i.mac_only ? " (Mac only)" : ""}. ${out.filter((g) => g.platforms.mac).length} have a Mac build, ${out.filter((g) => g.youtube_videos_stored === 0).length} have no stored YouTube videos.`,
     "steam",
     { cached: res.cached, fetchedAt: res.fetchedAt },

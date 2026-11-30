@@ -3,7 +3,7 @@ import { htmlToText } from "../src/features/web.ts";
 import { ruleChecks } from "../src/features/steam.ts";
 import { assertPublicUrl, BlockedError, decodeEntities, isPrivateIp, parseRobots, robotsAllows } from "../src/providers/http.ts";
 import { parseItchRss } from "../src/providers/itch.ts";
-import { findPlaytest, parseSearchRows, playtestEndDate, searchUrl } from "../src/providers/steam.ts";
+import { findPlaytest, parseSearchRows, playtestEndDate, searchUrl, STEAM_CC } from "../src/providers/steam.ts";
 import { analyze, sentiment, themesIn } from "../src/scoring/sentiment.ts";
 
 const ROW = (o: { appid: number; href: number; title: string; mac?: boolean; price?: number; tip?: string }) =>
@@ -21,6 +21,9 @@ describe("Steam search rows", () => {
     expect(searchUrl([615955], "demos", 25)).toContain("category1=10");
     expect(searchUrl([560542], "coming_soon", 25)).toContain("filter=comingsoon");
     expect(searchUrl([560542], "new", 25)).toContain("category1=998");
+    // Prices come from Mamunur's own store region (Bangladesh by default), not the US store.
+    expect(searchUrl([560542], "new", 25)).toContain(`cc=${STEAM_CC}`);
+    expect(STEAM_CC).toBe((process.env.BRIMLO_STEAM_CC || "BD").toUpperCase());
   });
 });
 
@@ -98,7 +101,7 @@ describe("sentiment", () => {
 });
 
 describe("Brimlo rule checks", () => {
-  const base = { appid: 1, name: "X", type: "game", is_free: false, price_cents: 699, discount_percent: 0, price_text: "$6.99", platforms: { windows: true, mac: true, linux: false }, release: { coming_soon: false, date: new Date(Date.now() - 5 * 86400000).toDateString() }, demo_appids: [2], fullgame_appid: null, developers: [], publishers: [], genres: [], categories: [], short_description: "", header_image: "", website: null, recommendations: null, mac_requirements: null };
+  const base = { appid: 1, name: "X", type: "game", is_free: false, price_cents: 699, discount_percent: 0, price_text: "$6.99", currency: "USD", platforms: { windows: true, mac: true, linux: false }, release: { coming_soon: false, date: new Date(Date.now() - 5 * 86400000).toDateString() }, demo_appids: [2], fullgame_appid: null, developers: [], publishers: [], genres: [], categories: [], short_description: "", header_image: "", website: null, recommendations: null, mac_requirements: null };
   it("passes a fresh $6.99 game with a demo (only as the one GO game of the month)", () => {
     const c = ruleChecks(base);
     expect([c.runs.ok, c.budget.ok, c.demo.ok, c.fresh.ok]).toEqual([true, true, true, true]);
