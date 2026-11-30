@@ -24,6 +24,8 @@ Budget rule: max **$10–15/month** on games, on sale, only after [checklist.md]
 | Another Game About Digging a Hole | CrossOver | Medium | Tue 17 Nov | 📝 |
 | Supermarket Simulator | Mac | Very high (different audience) | Tue 24 Nov — **one video only** | 📝 |
 
+**Wave check, Sat 28 Nov 2026 8:55 PM Dhaka (3 searches, last 21 days, 304 units):** no owned game has a live YouTube wave. Rock Crusher: 0 long videos. Keep on Mining!: A1Grinds 121 views (1 day). Another Game About Digging a Hole: no video of it (the "digging" views went to DIG and Project Hole). → Owned games = "no wave" videos (~110 views, wave-timing study). Best chore fit if used: Rock Crusher, Keep on Mining!, Another Game About Digging a Hole. Weak fit: Supermarket Simulator (plain sim), Cast n Chill, Sandustry, Sorting Inc.
+
 "Big-channel coverage" is a rough guess. Check with `/pick-game` (brimlo tools + vidIQ) when it matters.
 
 ## Free sources (check every Monday)
@@ -39,15 +41,14 @@ Budget rule: max **$10–15/month** on games, on sale, only after [checklist.md]
 
 ## FOLLOW list (simple one-goal games in a proven live wave, for days with no GO game) — from 27 Nov 2026
 
-Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLemon, IdleAlex, Ridiculously Random, KitGain, Azrilich). Re-check in `/pick-game` before recording (FOLLOW needs 1+ English video ≥ 50K in the last 21 days, not cooling). Budget: ≤ $5 games (one GO game a month up to $10), $10–15 a month. Data: `research/data/channels/game-searches/` (checked Fri 27 Nov 2026).
+Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLemon, IdleAlex, Ridiculously Random, KitGain, Azrilich). Re-check in `/pick-game` before recording (FOLLOW needs 1+ English video ≥ 50K in the last 21 days, not cooling). Budget: ≤ $5 games (one GO game a month up to $10), $10–15 a month. Data: `research/data/channels/game-searches/` (checked Sat 28 Nov 2026, 8:35 PM Dhaka — `follow_scan`, 25 channels, 1,274 units; prices from the BD store).
 
 | Game | Price | Big videos (≥ 50K) in the last 21 days | Small channel win | Angle for Brimlo | Status |
 |---|---|---|---|---|---|
-| Punch The Walls | $2.99 | LuckyLemon 353K (16 Nov), Fox Clicks Again 416K (18 Nov), Azrilich 162K (26 Nov) | Fox Clicks Again (9.5K subs) 416K | "I Punched 100% of the Walls With My Bare Fists" | ✅ FOLLOW — buy? |
-| AMMO DUMP | $2.49 | IdleAlex 93K (16 Nov, near), ImCade 288K (18 Nov) | Idle Enns (220 subs) 5.2K (17 Nov) | "I Destroyed a 90 TRILLION HP Cube With One Pistol" | ✅ FOLLOW — buy? |
-| Hammer These Nails | $3.99 | GrayStillPlays 589K (16 Nov) | IdleRocky (1.6K subs) 21K (18 Nov) | 100% house | ✅ FOLLOW (GrayStillPlays 16 Nov is inside 21 days) — buy? |
-| Find The Clover | free demo | Azrilich 203K (19 Nov) | Rantster 2.1K (21 Nov) | "I Found the 1 in 1,000,000 Clover" | ✅ FOLLOW (free demo) |
-| SHRED A BILLION (full game) | $5.59 (20% off) | GrayStillPlays 336K (22 Nov), DangerouslyFunny 235K (25 Nov), Z1 115K, FonFon 110K | Fox Clicks Again 60K | full game 100% (we did the demo) | ❌ over $5 and not a GO game; ✅ if ≤ $5 on sale |
+| Punch The Walls | $1.99 | Fox Clicks Again 427K (18 Nov), LuckyLemon 365K (16 Nov), GrayStillPlays 238K (28 Nov), FungalBrainRot 107K (12 Nov) | Fox Clicks Again (9.5K subs) 427K · LuckyLemon (2.4K subs) 365K | "I Punched 100% of the Walls With My Bare Fists" | do the 10-minute test — buy $1.99? |
+| SHRED A BILLION (full game) | $3.43 (20% off) | GrayStillPlays 352K (22 Nov), DangerouslyFunny 246K (25 Nov), Idle cub 117K (26 Nov), Z1 Gaming 116K (19 Nov), LuckyLemon 68K (18 Nov), Fox Clicks Again 63K (23 Nov) | LuckyLemon (2.4K subs) 68K · Fox Clicks Again (9.5K subs) 63K | full game 100% (we did the demo): "I Shredded 100% of a BILLION Dollars With My Bare Hands" | ✅ FOLLOW — buy $3.43? (demo ran in CrossOver) |
+| Bamboo Ronin: The Last Cut | $3.43 (20% off) | DangerouslyFunny 402K (20 Nov), FonFon 126K (23 Nov) | LuckyLemon (2.4K subs) 11K in 3 days · Ash Swoon (3.8K subs) 7.3K | "I Cut 100% of a GIANT Bamboo Forest With One Old Sword" | do the 10-minute test — buy $3.43? (no demo) |
+| Hammer These Nails | $2.49 | GrayStillPlays 602K (16 Nov), DangerouslyFunny 494K (8 Nov) | FungalBrainRot (10.9K subs) 60K · LuckyLemon (2.4K subs) 15K | "I Hammered 100% of 10,000 Nails With One Tiny Hammer" | do the 10-minute test — buy $2.49? |
 
 ## Candidates (not owned)
 
@@ -63,6 +64,100 @@ Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLem
 | Needle In A Haystack Simulator | Huge Sep 2026 wave; full release "later this year" | ? | ? | Only on full release — the wave is over |
 | FEED THE AI | Big outlier, but already covered by Idle Cub and others | Windows only | Paid | Only with a fresh angle (100% run) |
 | My Fire Is Bigger Than Yours | 100% video got 174K | ? | Paid | Covered; fresh angle needed |
+
+### /pick-game, Sun 29 Nov 2026 10:10 PM Dhaka (16:10 UTC) — wave_scan (1,784 units) + 4 searches (408) + mana-watch (no change) + itch-watch + Chrome
+
+**Verdict: 🥈 FOLLOW — ⭐ BALL PICKER ($3.19 BD, Mac + Windows, no demo).** No GO game. (Move the Mountain: Mamunur found it too complex → not recorded.)
+- Ball Picker: wave live again — **Idle cub 80K in 23 h** (Chrome), Dead Squirrel 59K, sleeprilich 52K; first English outlier stenwick 19 Nov (~10 days, launch window passed). Players 208 → 268 (28 → 29 Nov). Pure chore (255,315 golf balls). Angle: every last ball, ending.
+- 2. SHRED A BILLION full game ($3.43): 9 English ≥ 50K in 21 days; Chrome: Z1 Gaming 75K (2 d), KingWoolz 21K (16 h), DangerouslyFunny 259K (4 d). We did the demo (#15) → 100% full game angle. Very crowded.
+- 3. Bamboo Ronin ($3.43): still FOLLOW (JP 12K in 30 h); no new English video in 48 h.
+- Watch: **Paint the Town** ($1.49, out 27 Nov, Mac + Win): GameEdged 43K (51 h), Krojak 23K (20 h), Haikrazon 19K; no ≥ 50K yet → becomes FOLLOW when GameEdged passes 50K (~8 h); newest small ones weak (75, 155 views). **The Longest Sword** ($2.39, out 26 Nov): The Roach Zone 6K (74 h), Azrilich posted 13:55 UTC today; KR 50K; no ≥ 30K English yet → re-check tomorrow.
+- Dropped: One More Lawn (comedy co-op mowing sim, big streamers since 2 Nov — fit), Fleshborn (combat roguelite, never FOLLOW), Every Last Grain / "Play" mana.gs (used), Desert Cleaner (3rd desert, LATE), Aerolicious (Sep wave), Sardoinky (gambling, not chore), Digbound / Patea Piedras (no English wave).
+
+### /pick-game, Sun 29 Nov 2026 ~1:30 PM Dhaka (07:30 UTC) — wave_scan (1,180 units) + video stats (3) + yt-dlp searches (0) + mana-watch (no change) + itch-watch
+
+**Verdict: ✅ GO — ⭐ Move the Mountain with a Spoon** (**paid $1.49** on itch, no free demo — corrected by Mamunur 29 Nov; https://barhe.itch.io/move-the-mountain-with-a-spoon; dev B.H = Lift a House with Balloons; sequel to Drain the Lake with a Spoon). Link from Mamunur.
+- Wave: first and only English gameplay video = **DangerouslyFunny (2.78M subs) "I Moved A Mountain 35 Meters Because I Can" 36.4K in ~4.5 h** (posted 29 Nov 03:00 UTC, 2:15:43). Dev trailer 30 views (17 Nov). No other video in a newest-first + relevance search (yt-dlp, all time). = exactly 1 big video ≤ 24 h → GO.
+- Fit: chore game 100%: move a 56.5M-litre mountain with a teaspoon → tablespoon, cup, bucket, wheelbarrow → diggers, belts, trucks, helpers; 140 gold nuggets + 13 lost things; timelapse at the end. Runs in Chrome (also Windows download). Not used. Full game ~2:15 to finish (DangerouslyFunny) → 10-minute test.
+- **Chosen by Mamunur (~1:40 PM). Bought $1.49 (Sun 29 Nov 2026; Windows .exe → CrossOver).** ⚠ Mamunur played it the same evening: **too complex and hard to play** (his words) → likely dropped. **Used:** recorded Sun 29 Nov (got to 2.09%), scheduled Mon 30 Nov 2026 2:00 AM, https://youtu.be/_m9HIn59lIw — [videos/2026-11-30-move-the-mountain.md](../videos/2026-11-30-move-the-mountain.md). Drain It All moved to Tue 1 Dec.
+- Others: "Game"/"Play" (mana.gs) = Big Ice / Every Last Grain (used). Lumens Call (deck builder, drop). Paint The Town, Desert Cleaner, SHRED A BILLION (LATE). Kick the Piñata (horror, crowded, weeks old). Sardoinky still FOLLOW (paid / demo). Quota at 89.5% (resets 2 PM Dhaka).
+
+### Every Last Grain on Mana (NOT the itch.io game we played), Sat 28 Nov 2026 10:00 PM Dhaka — 1 search, 72 h (102 units)
+
+- ⚠ Mistake at 8:50 PM: mana-watch listed "Every Last Grain" and I wrote it off as "already used". It is a **different game with the same name**: Mana's own browser game (https://mana.gs/game/every-last-grain), 1.6 trillion grains, start by hand, teaspoon → trowel → shovel + bucket → wheelbarrow → vacuum → machines → "desert eater"; sand melted into glass; treasure up to a whole temple; "something under the sand starts to move". Co-op up to 4. **Full game, 60–90 min to clear.** Our video #24 was the itch.io demo by Oliver Kuso (soup spoon, Lot Edge, The Last Guy).
+- Wave (Mana version): Malakye G 52K (64 h, first English video ~25 Nov 23:56 UTC) · Fwosty 16.7K (60 h) · Sonoket 187K full game + 283K Short (42 h) · **DangerouslyFunny 859K (37 h)** · ShadesOfNate 17.7K (27 h) · Beevr "I played 100%" 10K (49 h) · Krojak 4.2K · Slick Gaming (1.7K subs) 3K · Norse's Game Lounge (44 subs) 1K · BonsaiBroz 2K (12 h). Not cooling.
+- Verdict: 🥈 **FOLLOW** (launch window passed, ~64 h; huge live wave). Free, fits 100%, ending = clear the desert + the temple + what moves under the sand. Risk: our last desert video was 4 days ago → new angle and new title shape (the temple / the monster, "by hand"), never "With a Spoon" again.
+- **Chosen (Mamunur, Sat 28 Nov ~10 PM):** record tonight, publish Sun 29 Nov 2:30–4 AM Dhaka → [videos/2026-11-29-every-last-grain-mana.md](../videos/2026-11-29-every-last-grain-mana.md). Drain It All → Mon 30 Nov, PAYDIRT after.
+
+### One Billion Ducks check, Sat 28 Nov 2026 9:50 PM Dhaka — 1 search, all time (102 units)
+
+- Free demo (app 4642580) since ~Jun 2026; **full game "December 2026"** (no exact day yet). Windows → CrossOver. Hunt rare ducks with dogs, sell them, upgrade, reach one billion ducks.
+- The demo is old and fully covered: Idle cub 95K (Jun) + 133K (1 Nov), Blitz 276K (Jun), ImCade 339K (Jul), Real Civil Engineer 220K (Jul) + **375K (23 Nov, 5 days ago)**, GrayStillPlays 397K (Aug). Small English demo videos: 150, 151, 122 views. Many Roblox "Catch 1 Billion Ducks" videos share the name (name clash).
+- Verdict: technically FOLLOW (375K in 21 days), but **skip the demo now** (5 months old, every big channel played it, small channels get ~150). **Plan: record the FULL game on launch day** (GO moment, "100%" angle: reach one billion). Added to the Radar watch list; check the release date weekly.
+
+### /pick-game (free demo / free game), Sat 28 Nov 2026 8:50 PM Dhaka (14:50 UTC) — wave_scan 1,680 units + 3 searches 306 units ≈ 2,000. Chrome check ✅ PAYDIRT.
+
+- No textbook GO among free games. Mana: no change (Big Ice + Every Last Grain already used). itch.io: nothing with a wave. No live playtests.
+- ⭐ BEST: **PAYDIRT** (free demo, app 5380690; full game $2.95 BD, Mac + Windows). Smash ore off a conveyor, pour it into a plinko machine, pay off the company debt. English: Slick Gaming (1.7K subs) 9.4K in 6 days, NiFRiN 26K in 3 days ("100% completed"), LuckyLemon (2.4K) 8.3K in 26 h. **0 big videos (≥ 30K)**, no big channel yet. The first English outlier was 6 days ago → not a strict GO (> 48 h); early stage, wave still growing. Check that the demo is still on the store page.
+- **Drain It All demo** (app 5561170; full game 20 Jan 2027; Windows → CrossOver): drain a 10,000-ton dam starting with a paper cup (same idea as Drink the Ocean). English: 84, 45, 35 views. **German: Flotidus (9.8K subs) 20K in ~46 h** = early foreign signal, no English wave yet. Demo updated 28 Nov. **Korean: 샤커레또 (25K subs) 23K in 12 h** (28 Nov 03:00 UTC; normal for that channel, 0.8× median; link from Mamunur 9:00 PM). Two countries in 2 days → **moved to ⭐ BEST for tonight** (Sat 28 Nov, Mamunur + Claude): first English video in a perfect-fit game like Drink the Ocean. Still no English wave = a bet, not a strict GO. Added to the Radar watch list. **Planned:** [videos/2026-12-01-drain-it-all.md](../videos/2026-12-01-drain-it-all.md), publish **Tue 1 Dec** 2:30–4 AM Dhaka (moved for Mana Every Last Grain, then for Move the Mountain = GO; PAYDIRT after). Demo ends at 99% water (only 1% can be drained; Flotidus 2.5 h).
+- Watch (no wave, full-history searched): 10 Million Cubes demo (best 496), Garden Cleaner, Goblin Must Clean.
+- Dropped: Desktop Guild (RPG autobattler with menus, not released, no demo); "Game" on mana.gs = Every Last Grain/Big Ice (used); Sardoinky (FOLLOW, not GO).
+
+### The Longest Sword check, Sat 28 Nov 2026 8:40 PM Dhaka (14:40 UTC) — 1 search, all time (102 units)
+
+- $2.39 BD (20% off from $2.99), no demo, Windows → CrossOver test. Released Thu 26 Nov 2026. 4 reviews, 47 playing. 141 upgrades + prestige, sword grows to 240 m, ending = cut down the castle.
+- Fit: ✅ perfect chore game (destroy everything, numbers explode). Title A fits the house pattern.
+- Wave: **none yet** (watch). English videos: The Roach Zone (995 subs) 1.4K in 49 h, Ash Swoon (3.7K) 665 in 23 h, AchievementHuntersAnon 28, BirdieTheWise 1. No outlier, no big channel. Name clash with Deepest Sword in search.
+- Verdict: 👀 Watch. Re-check Sun 29 Nov ~8–10 AM Dhaka. If a big English video appears (≥ 30K in ≤ 24 h) → GO at once. Added to the Radar watch list (daily, free).
+
+### One More Lawn check, Sat 28 Nov 2026 8:35 PM Dhaka (14:35 UTC) — 1 search (102 units)
+
+- $4.29 BD (no discount), free demo (app 5422930), Windows → CrossOver test. 97% of 1,736 reviews, 715 playing. Released 12 Nov 2026.
+- 🥈 FOLLOW on paper, but the launch window passed long ago: the first English video was YumiLive 337K on 2 Nov (~26 days). Every big channel has played it: KeemSama 970K, Kubz Scouts 951K, special edd 622K + 327K, Drae 207K, Camodo 138K, Blitz 129K, Dead Squirrel 118K. Small channels still get views: Cavesta (19K subs) 103K, Nagzz (25K) 35K in 66 h, Jordan's Gaming Arc (574) 23K.
+- Weak fit: the views come from the funny AI radio songs and co-op chaos with friends, not from upgrades and big numbers. It is a level-based mowing sim (avg playtime 2.4 h). Brimlo plays solo and calm.
+- Verdict: not BEST. Bamboo Ronin stays ⭐ BEST. If Mamunur wants it anyway: free demo first, angle "I mowed 100% of the golf course".
+
+### /pick-game, Sat 28 Nov 2026 5:29 PM Dhaka (11:29 UTC) — wave_scan cached (0), Mana + itch no change, 2 searches (204 units), prices from the BD store (fixed today). Chrome check ✅ Bamboo Ronin.
+
+**Verdict: 🥈 FOLLOW — ⭐ Bamboo Ronin: The Last Cut ($3.43 BD). 2. Ball Picker ($3.19 BD). 3. Sardoinky ($2.99 BD / free demo).** No GO game (PAYDIRT, Desktop Guild, "Game" dropped as before). Watch (all-time search, no wave): Eat The House, Clear the Space: Black Hole Vacuum (itch). Chrome (5:30 PM): DangerouslyFunny 400K (8 d), FonFon "100%" 125K (4 d), GameEdged 15K, Krojak 16K, Ash Swoon 7.3K, LiamsiL Chill 2K.
+
+### Bamboo Ronin vs Ball Picker, Sat 28 Nov 2026 5:11 PM Dhaka (204 units)
+
+- **Bamboo Ronin: The Last Cut** — https://store.steampowered.com/app/5399320 — **$3.43 in the Bangladesh store** (20% off; US store $5.59 — the tool used US prices until 28 Nov), Windows only (CrossOver test), no demo, 76% (80 reviews), players 401 → 241 (24 → 28 Nov). Cut 36,000 bamboo + the master's grave ending = chore. English wave from 19 Nov (~9 d): DangerouslyFunny 401K (8 d), ImCade 194K (**19 h**), Azrilich 127K (6 d), FonFon "100%" 125K (5 d), mcveety 43K (2.6 d), GameEdged 35K + 16K, Krojak 16K. Small: Questor3 (104 subs) 4K, Ash Swoon (3.8K subs) 7.3K. FOLLOW, still hot. Gate: $3.43 fits the ≤ $5 rule ✅.
+- **Ball Picker** — newest English videos (last 72 h) are getting small numbers: Peep 3.9K, hanner VODs 5.4K, The Dead Gnome (2.4K subs) 9 views in 23 h, the rest < 120. The wave is slowing.
+- Recommendation: Bamboo Ronin (price fits). Ball Picker second.
+
+### /pick-game, Sat 28 Nov 2026 5:08 PM Dhaka (11:08 UTC) — re-run: wave_scan cached (0 units), mana-watch no change, itch-watch, Steam demos, 4 all-time searches (408 units)
+
+**Verdict: 🥈 FOLLOW — ⭐ Ball Picker still BEST (same data as the 4:15 PM pick; Chrome check from ~4:30 PM still holds). 2. Sardoinky.** No GO game. New names checked, all with no English wave (all-time search): Goblin Must Clean demo (one 82-view video, name clash with Goblin Cleanup), Consume Earth (itch, $5, no videos), Garden Cleaner demo (no videos), Grow a Beanstalk to the Moon (itch, $1.49, no videos) → Watch. PAYDIRT, Desktop Guild, "Game" (mana.gs) dropped again (same reasons as below).
+
+### /pick-game, Sat 28 Nov 2026 ~4:15 PM Dhaka (10:15 UTC) — wave_scan (1,275 units) + 2 searches (204) + Steam facts + mana-watch (no change) + itch-watch. Chrome check ✅ (Sardoinky).
+
+**Verdict: 🥈 FOLLOW — ⭐ Ball Picker (changed ~4:30 PM after Mamunur found its English videos in YouTube search; the scan had only seen one German video in 48 h and did no history check). 2. Sardoinky.** No real GO game (the tool's two GO picks failed the checks).
+
+| Game | Stage / numbers | Gate | Result |
+|---|---|---|---|
+| ⭐ BALL PICKER - Clean Up the Golf Yard — https://store.steampowered.com/app/5035380 | Out 17 Nov. First English outlier stenwick (5.5K subs) 39K (19 Nov, ~9 d). Dead Squirrel 58.9K (6.6 d), sleeprilich 51.9K (4.6 d), Grillmastah 14.5K + 12.7K, Krojak 8.8K, hanner VODs 5.4K (1.8 d), Peep "100%" 2.9K (2.4 d). Small wins: rolanbymyself (288 subs) 6.7K. Not cooling. Players 401 → 195 (21 → 28 Nov) | $4.79 (20% off), no demo; pick up 255,315 golf balls = pure chore; Mac + Windows; not used | FOLLOW, angle = every last ball with a tiny start tool (many "100%" videos already) |
+| 2. Sardoinky — https://store.steampowered.com/app/4778330 | First English video Skoottie 201K (20 Nov, ~7.5 d). Idle cub 230K (4.7 d), Skoottie "100%" 222K (29 h), Drae 113K (1 d), mcveety 67K (16 h). Small: ItsBenji (34 subs) 4.1K, fibsh (260 subs) 1.7K. Not cooling. | $4.99 full / free demo; open a giant number of sardine cans, collect every fish = collect chore; Windows → CrossOver test; not used | FOLLOW, angle = every fish + the company secret (ending) |
+| 3. Kick The Piñata! (from 12:45 AM pick, not recorded) | FOLLOW (BigGaming64 139K) | $3.39 or free demo; CrossOver test | Still FOLLOW |
+| PAYDIRT | Tool said GO, but first English video Slick Gaming 9.2K is ~6 d old; LuckyLemon 7.5K (21 h). No ≥ 30K video | $4.79, Mac + Win, demo | ❌ LATE (window passed, no ≥ 50K) — Watch |
+| Desktop Guild | AboboKnows 11.7K (41 h) | Not released, no demo; idle RPG guild (menus) | ❌ no public build + fit |
+| "Game" (mana.gs) | = Every Last Grain / Big Ice videos | used | ❌ |
+| Round and Round Inc. / SHRED A BILLION full | FOLLOW | demo did not run (8 Nov) / $5.59 | Dropped |
+| Pure Skill (asked by Mamunur) — https://store.steampowered.com/app/5501560 | Demo wave from 15 Nov (~13 d): ImCade 552K, Nerfed Reflexes 437K, Azrilich 235K, mcveety 188K, Dead Squirrel 49K (5.6 d); small: Mykey (851 subs) "100%" 22.7K | Free demo, full game not out; FPS "weak → OP" combat = GO only, never FOLLOW | ❌ fit (combat as FOLLOW) — Watch the full release: release day can be a GO |
+| Watch (no English wave): Just Weeding, Sea To Land, Bamboo Ronin (Japanese only); itch: Smeltory, Scrap & Debts, Canal Haul, Consume Earth | — | — | Re-check in ~6–12 h |
+
+### /pick-game, Sat 28 Nov 2026 ~12:45 AM Dhaka (Fri 27 Nov 18:45 UTC) — wave_scan (cached, 0 units) + Steam facts + mana-watch (no change) + itch-watch. Chrome check ✅ (Kick The Piñata).
+
+**Verdict: 🥈 FOLLOW — ⭐ Kick The Piñata! (full game, out Thu 26 Nov).** No GO game.
+
+| Game | Stage / numbers | Gate | Result |
+|---|---|---|---|
+| ⭐ Kick The Piñata! — https://store.steampowered.com/app/5102610 | Demo wave Sep–Oct (OTTER 447K, ImCade 321K, DangerouslyFunny 290K, STRINTT "100% demo" 181K). Full release wave: BigGaming64 139K (1 d), Nocom 7.7K (1 d), FungalBrainRot "100%" 5.9K (16 h), HostersToaster "100%" 779 (19 h), Idle cub 4.4K (1 h). Not cooling. | $3.39 (15% off) or free demo; smash piñatas = destroy chore + rebirth; Windows → CrossOver test; not used | FOLLOW, angle = full game ending (all tapes + last upgrade) |
+| 2. Round and Round Inc. | FOLLOW: Dex 104K (2 d), 5 English ≥ 50K in 21 d; small channels Just Hangle (24 subs) 7.1K, Davinci's Camp (8 subs) 4.9K | $4.99; demo did NOT open in CrossOver (8 Nov) — retest the free demo first (patches 1.3.x since) | Only if the demo runs |
+| No Asteroids / SHRED A BILLION full / Punch The Walls | FOLLOW/late | $6.39 + Mamunur no / $5.59 / cooling | Dropped |
+| Find The Clover | No Steam demo now (coming Q1 2027) | no public build | Watch |
+| itch: Eat The House, Ore Bomber, Shred to Read, Consume Earth ($5) | 0–2 d old, no English videos seen | — | Watch |
 
 ### /pick-game, Fri 27 Nov 2026 ~10:30 PM Dhaka (16:30 UTC) — wave_scan (cached, 0 units) + 2 searches (~200 units) + Steam demos/playtest + mana-watch (no change). No Chrome check (no GO game).
 

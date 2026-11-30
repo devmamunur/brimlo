@@ -16,7 +16,7 @@ argument-hint: "[optional: a game name to check, or 'next fest']"
 
 Get the time now (UTC + Dhaka).
 
-1. **`brimlo_wave_scan`** (no arguments; ≈ 1,250 units, 0 if cached). Besides 7 searches it reads the newest uploads of ~24 niche channels (**channel watch**), so a game is found even when no search matches its title. Read `verdict` + `verdict_text`, then the `shortlist` (each game: `verdict`, `verdict_reason`, `stage`, `big_videos`, `proven_videos_21d`, `cooling`, `english_wave_age_hours`). **Open `unknown_game_signals`** — a hit can hide in a title with no game name.
+1. **`brimlo_wave_scan`** (no arguments; ≈ 1,250 units, 0 if cached). Besides 7 searches it reads the newest uploads of ~24 niche channels (**channel watch**), so a game is found even when no search matches its title. Read `verdict` + `verdict_text`, then the `shortlist` (each game: `verdict`, `verdict_reason`, `stage`, `big_videos`, `proven_videos_21d`, `cooling`, `english_wave_age_hours`). **Open `unknown_game_signals`** — a hit can hide in a title with no game name. Read **all of `games`**, not only the shortlist: a game first seen only in German/Japanese videos is history-checked too (up to 5, `foreign_check`), and its English wave can be days old and proven (FOLLOW).
 2. **`python3 -I tools/mana-watch/check.py`** (free). A **new, playable Mana game that fits = GO right away**, no YouTube signal needed (Mana's record is the proof: KitGain was first on Drink the Ocean → 105K and Big Ice → 37K; Mamunur 17 Nov 2026).
 3. **`python3 -I tools/itch-watch/check.py`** (free): new games on itch.io's "new and popular" list (incremental / idle / clicker, ≤ 14 days, ≤ $5). A fitting one with an English YouTube video that has outlier views = GO; without videos = "Watch" (unlike Mana, itch.io has no track record yet).
 4. **FOLLOW list** in `games/backlog.md` (refreshed Sat, Mon + Wed 8:30 PM Dhaka by the scheduled task `follow-list-refresh`, tool `follow_scan`): re-check the top 2–3 with `brimlo_youtube_search` (hours 0) if no GO game was found.
@@ -46,6 +46,8 @@ Expect from FOLLOW: ~300–900 views now (Mycelarium 877, Kick Rocks 359), more 
 4. **Not used:** not in `videos/log.md`, unless it is the full game of a demo we played (rule 4). Also drop clear fakes (asset flip, broken).
 
 Everything else (reviews %, crowded, length, Mac native) is a note, not a drop.
+
+**Never write "no English wave" or "Watch" without a full-history search** (Ball Picker, 28 Nov 2026: the 48-h scan saw one German 63K video, I wrote "no English wave", but Dead Squirrel 59K + 8 more English videos were 2–9 days old — Mamunur found them in YouTube search). For every fitting game you put under Watch or drop for "no wave": its `history` from the scan must be filled, else run `brimlo_youtube_search` with the game name, `hours: 0`, `order: relevance` (~102 units). Short name → add a word from the Steam title ("Ball Picker golf") so name clashes don't hide it.
 
 ## Step 4 — Chrome check (⭐ BEST only, short)
 

@@ -56,7 +56,7 @@ From the wave-timing study (27 Nov 2026) and the fresh-game timing study (10 Nov
 | [Fox Clicks Again](https://www.youtube.com/@foxclicksagain) | 9,460 | "I Played 100% of…" 174K |
 | [Beevr](https://www.youtube.com/@beevr_gaming) | 11,400 | Channel watch (incremental waves) |
 | [Idle Enns](https://www.youtube.com/@idleenns) | 220 | AMMO DUMP 62K (9 days before IdleAlex) |
-
+| [IdleRocky](https://www.youtube.com/@IdleRocky) | 1,570 | **Added 28 Nov 2026 (Mamunur).** First video 31 Oct 2026: 0 → 1,570 subs in ~4 weeks, 25 long videos (~1 a day), ~62 min. Same games as us: Hammering 10,000 Nails 21K (24× median), Revolving Door 14K, Kick Rocks 7.5K, Shredding Paper 4.7K, Punch The Walls 4.8K. Mixed titles ("This Incremental Game About X is REALLY SATISFYING!" works best for him). Copies Azrilich title lines (fake art, flashlight lottery) and those flopped (22–122 views). Drink the Ocean 235 (late). |
 Bigger channels (ImCade, DangerouslyFunny, mcveety, Sonoket, Malakye G, GrayStillPlays, Floydsonson, Skoottie) are **not** tracked as competitors. They stay in the wave-scan channel watch (`WATCH_CHANNELS`) as wave signals only.
 
 ## Warning cases
