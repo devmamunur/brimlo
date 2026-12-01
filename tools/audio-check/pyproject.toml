@@ -1,0 +1,6 @@
+[project]
+name = "brimlo-audio-check"
+version = "0.1.0"
+description = "Audio quality check for Brimlo videos: 3 clips of 2 minutes, ffmpeg numbers + spectrograms (local) + OpenRouter AI ear"
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy>=1.26"]

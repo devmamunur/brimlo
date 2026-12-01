@@ -73,6 +73,7 @@ Mamunur often writes in plain English without a slash command. **Match his reque
 | "write script", "what should I say", "practice lines", "opening line" | `/script` |
 | a RAW recording (.mov in `obs/`) + "edit it", "edit in DaVinci", "cut the boring/silent parts", "what should I cut" — **before his hand edit** | `/edit-video` |
 | a video path (.mov/.mp4), "I recorded/edited", "make title and description", "make chapters", "read my video" — **after recording** | `/finish-video` |
+| "check my audio", "how does my voice sound", "sound quality", "is my mic OK", a viewer complains about the sound | run `tools/audio-check/run.sh` (README in `tools/audio-check/`), read `report.md` + `ai-listen.md` + spectrograms, give the top fixes |
 | "title ideas", "is this title good", "thumbnail idea/prompt", "A/B titles" (no recording to read) | `/titles` |
 | "make the hook", "fix the first seconds", "intro", "cold open" | `/hook` |
 | "I uploaded", "I scheduled", "video is live", "I changed the title", a YouTube link | `/publish` |
@@ -103,6 +104,7 @@ After a skill, keep the repo true (rule 1). Every title/description/script answe
 | Read a web page | `brimlo_web_fetch` (robots.txt) → `playwright` MCP for JavaScript pages | free |
 | Rough cut in DaVinci (cut list in voice silence → FCPXML → new timeline via Console) | `tools/edit/build_edit.py` (`prep` + `build`) — used by `/edit-video` | local |
 | Read a recording | `tools/transcribe/run.sh "<path>" --game "<game>" --name <video-file-name>` (~5 min per hour; run in background) → `tools/transcribe/out/<name>/` | local |
+| Audio quality (how the voice sounds, not words): 3 clips × 2 min → numbers + spectrograms (local) + AI ear (Gemini on OpenRouter, `OPENROUTER_API_KEY` in `.env`) | `tools/audio-check/run.sh "<video>" --name <video-file-name>` ([README](tools/audio-check/README.md)) → `tools/audio-check/out/<name>/report.md` + `ai-listen.md` | local + a few cents |
 | Subtitles cleanup | `tools/subtitles/` ([README](tools/subtitles/README.md)) | local |
 | Hook text image | `tools/hook/make_text.py` (used by `/hook`) | local |
 | Short from a long video (max 2:00, target 90–120 s, 15 Nov 2026) | `tools/shorts/` ([README](tools/shorts/README.md)): `words.py` (word times) + `make_short.py` (cut, 1.1×, 1080×1920, captions) — used by `/make-short` | local |
