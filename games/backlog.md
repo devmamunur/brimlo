@@ -65,6 +65,21 @@ Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLem
 | FEED THE AI | Big outlier, but already covered by Idle Cub and others | Windows only | Paid | Only with a fresh angle (100% run) |
 | My Fire Is Bigger Than Yours | 100% video got 174K | ? | Paid | Covered; fresh angle needed |
 
+### /pick-game, Tue 1 Dec 2026 11:55 PM Dhaka (17:55 UTC) — wave_scan cached (0 units) + Mana/itch no change + Chrome check (Paint The Town, Put Out The Sun)
+
+**Verdict: 🥈 FOLLOW — ⭐ Put Out The Sun free demo (app 5575420, demo 5667540; Windows → CrossOver 10-minute test).** No GO game.
+- Put Out The Sun (Chrome): FloppySims 63K in ~24 h (only big English video), Arian Play Games (147 subs) 1.5K in 4 d, Lumynestra 1.5K; Shorts 763 in 1 h. First English outlier ~24 h ago (just past the GO line). Early Access out Wed 2 Dec → recording the demo tonight = before the release-day wave. Fit risk: conveyors/turrets/automation on top of the chore.
+- 2. Paint The Town ($1.49): Chrome shows a crowded wave from ~8 d ago: Idle cub 98K (1 d), Sonoket 87K (1 d), GameEdged 51K (4 d), Krojak 39K (2 d), Haikrazon 31K (4 d). Newest small: Heaven 599 (5 h), Idle Gamer 188 (5 h), TempoTom 659, Beevr "100%" 513 (17 h). Launch window passed.
+
+### /pick-game, Tue 1 Dec 2026 11:45 PM Dhaka (17:45 UTC) — info only (Mamunur not recording tonight) · wave_scan (1,690 units) + Steam (0) + mana-watch (no change) + itch-watch (no change) · not browser-checked
+
+**Verdict: 😴 NO GO game. 🥈 FOLLOW only. Scan again before recording Wed 2 Dec.**
+- ⭐ FOLLOW: **Paint The Town** ($1.49 BD, Mac + Win, app 5569910): Idle cub 98.8K (25 h), Sonoket 87.8K (43 h), Walkrman 7.9K. Chore fit (paint 500,000 m²). First English outlier ~43 h ago (window almost passed). Angle: 100% / ending.
+- 2. **Drain It All** (free demo; full app 5538810 = same game, out 20 Jan 2027): re-wave, Surtr Plays 17K (27 h); Idle cub 201K earlier. Our recording #29 was not uploaded (2nd half audio cut by the old noise gate).
+- 3. **SHRED A BILLION full** ($3.43): 10 English ≥ 50K in 21 days; we did the demo (#15) → 100% full-game angle.
+- Watch for tomorrow: **Put Out The Sun** (app 5575420, Early Access **out Wed 2 Dec 2026**, demo now, Windows → CrossOver, co-op incremental "extinguish the Sun"): FloppySims 63K in 24 h (only 1 English video). Release day may start a new wave → re-check Wed. Note: has conveyors/turrets/automation → may be more complex than a pure chore game (10-minute test).
+- Dropped/late: Bamboo Ronin (English wave 12 days, no new English video), Wipe Them Out / Flesh Grinding / SCRAPSCRAP / OpenFront (old or small), Every Last Grain (used), Ball Picker (wave slowing), JP/KR-only names.
+
 ### /pick-game, Mon 30 Nov 2026 8:35 PM Dhaka (14:35 UTC) — wave_scan (1,792 units) + 2 searches (204) + mana-watch (no change) + itch-watch + Chrome
 
 **Verdict: ✅ GO — ⭐ DRAIN IT ALL (free demo, already planned as #29).** The English wave started: **Idle cub (206K subs) 201K in 21.6 h** (posted Sun 29 Nov ~17:00 UTC; Chrome confirmed). Only 1 big English video, ≤ 24 h old. Foreign: Korean 63K + 58K, German Flotidus 28K. New small English: Surtr Plays (31K subs) posted 30 Nov 14:30 UTC with almost our A title ("I Tried to Drain a 10,000 Ton Dam With a Paper Cup"), Ahtee PaPaNG 164 in 1 h. Publish Tue 1 Dec 2:30–4 AM Dhaka = ~28–29 h after the first English outlier. CrossOver 10-minute test still not done.
