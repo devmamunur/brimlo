@@ -49,13 +49,14 @@ Simple words only. Short lines. Say them slowly. Small mistakes are fine.
 
 ### The start: Reason → Goal → Go (0:00–0:15)
 
-*3 lines. Say them while you already play. Start the first action on line 2. Never "This is the game named…", never a tour. A new reason every video. Ideas: [../hooks-and-scripts.md](../hooks-and-scripts.md) → "Reason ideas". If no story fits, use the backup: goal + number.*
+*The fixed greeting, then 3 lines. Say them while you already play. Start the first action on line 2. The game name is said once, in the greeting. Never "This is the game named…", never a tour. A new reason every video. Ideas: [../hooks-and-scripts.md](../hooks-and-scripts.md) → "Reason ideas". If no story fits, use the backup: goal + number.*
 
 | Time | On screen | Say |
 |---|---|---|
-| 0:00 | [Start screen, me / my tiny tool] | **Line 1 — reason:** "[Silly thing that happened to me]." |
-| 0:04 | **[First action: click / dig / drink]** | **Line 2 — goal:** "So, [to do X], I have to [goal with a number]." |
-| 0:09 | [Still doing the action] | **Line 3 — journey + go:** "Right now I have [tiny tool]. [Big thing later]. Let's get [verb]-ing." |
+| 0:00 | [Start screen] | **Line 0 — greeting (always the same):** "Hello everyone, how are you today? Welcome back to another video. Today I'm gonna play [game name]." |
+| 0:05 | [Start screen, me / my tiny tool] | **Line 1 — reason:** "[Silly thing that happened to me]." |
+| 0:09 | **[First action: click / dig / drink]** | **Line 2 — goal:** "So, [to do X], I have to [goal with a number]." |
+| 0:14 | [Still doing the action] | **Line 3 — journey + go:** "Right now I have [tiny tool]. [Big thing later]. Let's get [verb]-ing." |
 
 ### First loop (0:15–1:30)
 
