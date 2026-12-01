@@ -41,14 +41,14 @@ Budget rule: max **$10–15/month** on games, on sale, only after [checklist.md]
 
 ## FOLLOW list (simple one-goal games in a proven live wave, for days with no GO game) — from 27 Nov 2026
 
-Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLemon, IdleAlex, Ridiculously Random, KitGain, Azrilich). Re-check in `/pick-game` before recording (FOLLOW needs 1+ English video ≥ 50K in the last 21 days, not cooling). Budget: ≤ $5 games (one GO game a month up to $10), $10–15 a month. Data: `research/data/channels/game-searches/` (checked Sat 28 Nov 2026, 8:35 PM Dhaka — `follow_scan`, 25 channels, 1,274 units; prices from the BD store).
+Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLemon, IdleAlex, Ridiculously Random, KitGain, Azrilich). Re-check in `/pick-game` before recording (FOLLOW needs 1+ English video ≥ 50K in the last 21 days, not cooling). Budget: ≤ $5 games (one GO game a month up to $10), $10–15 a month. Data: `research/data/channels/game-searches/` (checked Mon 30 Nov 2026, 8:35 PM Dhaka — `follow_scan`, 25 channels, 1,172 units; prices from the BD store).
 
 | Game | Price | Big videos (≥ 50K) in the last 21 days | Small channel win | Angle for Brimlo | Status |
 |---|---|---|---|---|---|
-| Punch The Walls | $1.99 | Fox Clicks Again 427K (18 Nov), LuckyLemon 365K (16 Nov), GrayStillPlays 238K (28 Nov), FungalBrainRot 107K (12 Nov) | Fox Clicks Again (9.5K subs) 427K · LuckyLemon (2.4K subs) 365K | "I Punched 100% of the Walls With My Bare Fists" | do the 10-minute test — buy $1.99? |
-| SHRED A BILLION (full game) | $3.43 (20% off) | GrayStillPlays 352K (22 Nov), DangerouslyFunny 246K (25 Nov), Idle cub 117K (26 Nov), Z1 Gaming 116K (19 Nov), LuckyLemon 68K (18 Nov), Fox Clicks Again 63K (23 Nov) | LuckyLemon (2.4K subs) 68K · Fox Clicks Again (9.5K subs) 63K | full game 100% (we did the demo): "I Shredded 100% of a BILLION Dollars With My Bare Hands" | ✅ FOLLOW — buy $3.43? (demo ran in CrossOver) |
-| Bamboo Ronin: The Last Cut | $3.43 (20% off) | DangerouslyFunny 402K (20 Nov), FonFon 126K (23 Nov) | LuckyLemon (2.4K subs) 11K in 3 days · Ash Swoon (3.8K subs) 7.3K | "I Cut 100% of a GIANT Bamboo Forest With One Old Sword" | do the 10-minute test — buy $3.43? (no demo) |
-| Hammer These Nails | $2.49 | GrayStillPlays 602K (16 Nov), DangerouslyFunny 494K (8 Nov) | FungalBrainRot (10.9K subs) 60K · LuckyLemon (2.4K subs) 15K | "I Hammered 100% of 10,000 Nails With One Tiny Hammer" | do the 10-minute test — buy $2.49? |
+| Punch The Walls | $1.99 | Fox Clicks Again 445K (18 Nov), GrayStillPlays 443K (27 Nov), LuckyLemon 382K (16 Nov), DangerouslyFunny 156K (30 Nov), FungalBrainRot 108K (12 Nov) | Fox Clicks Again (9.7K subs) 445K · LuckyLemon (2.5K subs) 382K | "I Punched 100% of a PRISON Into Dust With My Bare Fists" | do the 10-minute test — buy $1.99? (Mac + Windows build) |
+| SHRED A BILLION (full game) | $3.43 (20% off) | GrayStillPlays 376K (22 Nov), DangerouslyFunny 272K (25 Nov), Idle cub 132K (26 Nov), FonFon 118K (19 Nov), LuckyLemon 71K (18 Nov), Fox Clicks Again 69K (23 Nov) | LuckyLemon (2.5K subs) 71K · Fox Clicks Again (9.7K subs) 69K | full game 100% (we did the demo, #15): "I Shredded 100% of a BILLION Dollars With My Bare Hands" | ✅ FOLLOW — buy $3.43? (demo ran in CrossOver) |
+| Bamboo Ronin: The Last Cut | $3.43 (20% off) | DangerouslyFunny 413K (20 Nov), FonFon 146K (23 Nov) | LuckyLemon (2.5K subs) 15K · Ash Swoon 7.4K | "I Cut 100% of a GIANT Bamboo Forest With One Old Sword" | do the 10-minute test — buy $3.43? (no demo) |
+| Hammer These Nails | $2.49 | GrayStillPlays 624K (16 Nov) (DangerouslyFunny 509K and Idle cub 471K are now older than 21 days) | LuckyLemon (2.5K subs) 16K | "I Hammered 100% of 10,000 Nails With One Tiny Hammer" | do the 10-minute test — buy $2.49? |
 
 ## Candidates (not owned)
 
@@ -64,6 +64,12 @@ Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLem
 | Needle In A Haystack Simulator | Huge Sep 2026 wave; full release "later this year" | ? | ? | Only on full release — the wave is over |
 | FEED THE AI | Big outlier, but already covered by Idle Cub and others | Windows only | Paid | Only with a fresh angle (100% run) |
 | My Fire Is Bigger Than Yours | 100% video got 174K | ? | Paid | Covered; fresh angle needed |
+
+### /pick-game, Mon 30 Nov 2026 8:35 PM Dhaka (14:35 UTC) — wave_scan (1,792 units) + 2 searches (204) + mana-watch (no change) + itch-watch + Chrome
+
+**Verdict: ✅ GO — ⭐ DRAIN IT ALL (free demo, already planned as #29).** The English wave started: **Idle cub (206K subs) 201K in 21.6 h** (posted Sun 29 Nov ~17:00 UTC; Chrome confirmed). Only 1 big English video, ≤ 24 h old. Foreign: Korean 63K + 58K, German Flotidus 28K. New small English: Surtr Plays (31K subs) posted 30 Nov 14:30 UTC with almost our A title ("I Tried to Drain a 10,000 Ton Dam With a Paper Cup"), Ahtee PaPaNG 164 in 1 h. Publish Tue 1 Dec 2:30–4 AM Dhaka = ~28–29 h after the first English outlier. CrossOver 10-minute test still not done.
+- 2. 🥈 FOLLOW: **Paint the Town** ($1.49 BD, out 27 Nov, Mac + Windows, 95% of 68 reviews, 317 players): Sonoket 52.5K (16 h), Krojak 36K (42 h), Nerfed Reflexes 26K (24 h). Paint a whole gray city, brush → paint cannon. Launch window passed (~71 h).
+- Dropped: Oreloop (LATE: Idle Gamer 42K 24 d ago, Rusty Champaign 47K 10 d ago, no English ≥ 50K), Zero Mass (space sandbox, not a chore; Splattercat only), Every Last Grain (used), Golfcremental + GUNBOAT8 (LATE, combat/other), Heroll / Fleshborn / Sardoinky (used or combat), One More Lawn (dropped 28 Nov).
 
 ### /pick-game, Sun 29 Nov 2026 10:10 PM Dhaka (16:10 UTC) — wave_scan (1,784 units) + 4 searches (408) + mana-watch (no change) + itch-watch + Chrome
 

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Status | 📝 planned — record Mon 30 Nov 2026 evening (moved from Sat 28 Nov: Mana Every Last Grain went first; then from Sun 29 Nov: Move the Mountain = GO) |
+| Status | ✂️ recorded Mon 30 Nov 2026 (2 parts: 2:27:04 + 19:35, joined = 2:46:39 raw; demo complete at 2:41) · edit in DaVinci Tue 1 Dec ~2 AM: use timeline "drain-it-all - edit v2" 77:42, 276 clips, check 0 problems (v1 78:04 had 9 broken joins, fixed in v2); ~47 big cuts (silent money loops, wrong pipe/filter/wire tries — kept the final working try) + 206 retake cuts, every cut in real voice silence; 39 yellow markers to check by hand |
 | Upload | **Tue 1 Dec 2026, 2:30–4:00 AM Dhaka** (= Mon 30 Nov 3:30–5 PM ET), as soon as it is ready. **Re-check the English videos before recording** (if a big English channel posted it, use the "full demo end" angle) |
 | Upload speed | 🧪 **EXPERIMENT — not a strict GO** (checked Sat 28 Nov 2026, 9:00 PM Dhaka). No English wave yet: the English videos have 84, 45 and 35 views. Strong foreign signals: **German Flotidus (9.8K subs) 20K in ~46 h** (26 Nov 17:00 UTC) · **Korean 샤커레또 (25K subs) 23K in 12 h** (28 Nov 03:00 UTC). 0 big English videos. If the English wave comes, we are the first real English video. Mamunur's choice: "if it does not get views, I will understand what does not work". |
 | Game | Drain It All — https://store.steampowered.com/app/5538810/ (demo app 5561170). Developer: Flygogo Games. Full game: 20 Jan 2027 |
@@ -104,7 +104,7 @@ AVOID (negative prompt): photorealism, 3D render, realistic skin, realistic hand
 
 Simple words. Short lines. Say them slowly. Small mistakes are fine.
 
-**Story:** My girlfriend wants a swimming pool. I can't buy one. So I bought a dam. It came with one paper cup.
+**Story:** People are tired of dirty water. So I made a promise: clean water for everyone. I will clean this whole dam myself. With one paper cup. (Mamunur's own idea, 30 Nov 2026; no girlfriend joke in this video.)
 
 ### Before you press record
 
@@ -118,15 +118,16 @@ Simple words. Short lines. Say them slowly. Small mistakes are fine.
 
 | Time | On screen | Say |
 |---|---|---|
-| 0:00 | Cup in hand, the big lake | "My girlfriend wants a swimming pool. I can't buy one. So I bought a dam." |
-| 0:04 | **First scoop** | "So now I have to empty it. Ten thousand tons of water." |
-| 0:09 | Walk to the sell stand | "Right now I have one paper cup. One day I'll have big pumps. Let's get draining." |
+| 0:00 | Cup in hand, the big lake | "So, you know how everybody complains about dirty water? Yeah. I decided to fix it. Myself." |
+| 0:05 | **First scoop** | "I'm going to clean this whole dam, so everyone gets clean water. Big plan, right? Only one problem. All I have is this paper cup." |
+| 0:12 | Walk to the sell stand | "But one day I'll have big pumps. Let's get draining." |
 
 ### Big moments
 
 - First sell: "One cent. Only forty million cups to go."
 - Bottle (before 1:30): "A bottle. One liter, not one cup. Buying it."
 - Hand pump: "A hand pump. My arms are very happy right now."
+- First filter (pays off the start): "Look at this. Clean water. I told you guys I would do it."
 - **Running joke — the rain** (new; last ones: "last guy", "Wake up, Sun", "Child's play"):
   - First rain: "No. No, no. It's raining. Into my dam. Thank you, sky."
   - Every next rain: "Not the rain again." (4–5 times, not more)
