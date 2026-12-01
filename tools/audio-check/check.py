@@ -49,11 +49,23 @@ def probe(path):
 
 
 def read_audio(path, track, start, dur, sr=SR):
-    """Mono float32 samples of one audio track."""
+    """Mono float32 samples of one audio track: the AVERAGE of its channels.
+    (ffmpeg's "-ac 1" adds about +3 dB when both channels are the same, as in every DaVinci export,
+    which gave false "Clipping" and levels 3 dB too high. Fixed 1 Dec 2026.)"""
     r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", path,
-                        "-map", f"0:a:{track}", "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                        "-map", f"0:a:{track}", "-ar", str(sr), "-f", "f32le", "-"],
                        capture_output=True, check=True)
-    return np.frombuffer(r.stdout, dtype=np.float32).copy()
+    x = np.frombuffer(r.stdout, dtype=np.float32)
+    ch = channels(path, track)
+    if ch > 1:
+        x = x[: len(x) // ch * ch].reshape(-1, ch).mean(axis=1)
+    return x.copy()
+
+
+def channels(path, track):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", f"a:{track}", "-show_entries", "stream=channels",
+                          "-of", "csv=p=0", path], capture_output=True, text=True, check=True).stdout.strip()
+    return int(out.splitlines()[0]) if out else 1
 
 
 def ebur128(path, track, start, dur):
@@ -287,8 +299,10 @@ def find_key():
 
 
 def clip_mp3(path, track, start, dur):
+    ch = channels(path, track)
+    mix = ["-af", "pan=mono|c0=" + "+".join(f"{1 / ch:.4f}*c{i}" for i in range(ch))] if ch > 1 else []
     r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", path,
-                        "-map", f"0:a:{track}", "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "128k",
+                        "-map", f"0:a:{track}", *mix, "-ac", "1", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "128k",
                         "-f", "mp3", "-"], capture_output=True, check=True)
     return base64.b64encode(r.stdout).decode()
 

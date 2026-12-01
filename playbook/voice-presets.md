@@ -10,58 +10,70 @@ Signal flow: **OBS (record) → Resolve A1 track (voice presets) → Bus 1 (mast
 
 **Before recording (OBS):**
 1. Turn on **Do Not Disturb** (Control Center → Focus). Close Telegram, WhatsApp, browser. (OBS records *all* Mac sound on the Game track.)
-2. Sit one hand (10–15 cm) from the mic.
-3. Record 20 seconds, talk normally, play it back. Voice bar mostly **yellow** (about -12 to -6 dB), never **red**.
+2. Sit one hand (10–15 cm) from the mic. Turn the mic a little to the side and talk past it (stops "p" pops).
+3. Record 20 seconds, talk normally, play it back. Voice bar mostly **yellow**, never **red**.
 
-**In Resolve (Fairlight page):**
-1. Top menu **Fairlight → Presets Library…**
-2. Filter by **Global Track Presets** → click **Brimlo Voice B Warm** → click **Audio 1** (white border) → **Apply**.
+**In Resolve — order for every video:** normalize **first**, on the timeline you will really edit, **then** cut. (Cut pieces keep the gain. With `/edit-video`, normalize on the new rough-cut timeline, because a newly built timeline starts without it.)
+
+1. **Edit page** (Normalize Audio Levels is only on the Edit page, not Fairlight). Select **only the voice on A1**: **Option-click** the A1 clip, or turn off **Linked Selection** (chain icon in the Edit toolbar, Cmd+Shift+L) and turn it back on after. Only the A1 clip(s) should have the red outline — not the video, not A2 (game). Right-click → **Normalize Audio Levels**. The presets were tuned for a -20 LUFS voice. Fill the window like this:
+
+   | Field in the window | Set to | Why |
+   |---|---|---|
+   | Normalization Mode | **ITU-R BS.1770-4** | Loudness the way ears hear it (LUFS). Other choices: Sample Peak Program, True Peak, EBU R128 — don't use them here. |
+   | Target Level | **0.0** dBTP (default is -2.0) | This is a peak limit. At -2.0 the short clicks/"p" peaks can stop Resolve before the voice reaches -20. The A Clear limiter catches the peaks later. |
+   | Target Loudness | **-20** LKFS (default is -23) | LKFS = LUFS (same thing). This is the "-20 LUFS". |
+   | Set Level | **Relative** | All selected pieces get the same gain, so the volume stays even between cuts. "Independent" changes each piece on its own — don't use it. |
+
+   Then **Normalize**. Check: click one voice clip → Inspector → **Volume** should go up about **+10 to +13 dB** (raw OBS voice is about -33 LUFS, measured 1 Dec 2026). Only about +3 dB = the peak limit stopped it → check Target Level is 0.0. (Not yet checked if Resolve really uses Target Level as a cap in this mode — confirm on the next video.)
+2. **Fairlight page** → top menu **Fairlight → Presets Library…** → filter **Global Track Presets** → click **Brimlo Studio A Clear** ⭐ → click **Audio 1** (white border) → **Apply**.
 3. Filter by **Global Bus Presets** → click **Brimlo Master** → click **Bus 1** → **Apply**.
 4. Check track **A2** (game) is **not muted** (the **M** button must be grey).
-5. Deliver page → render preset **Brimlo YouTube** → check video settings → render.
+5. Now edit and cut (Edit page).
+6. Deliver page → render preset **Brimlo YouTube** → check video settings → Audio tab → **Normalize Audio ✓, Standard = YouTube** (it jumps back to "Sample Peak Program" when you untick and tick it) → render.
 
-Note: when the Presets Library opens, the first item (e.g. "Dialog - Basic") is only *highlighted*. Nothing changes until you click **Apply**.
-
-Do **not** turn on Leveler / Pitch / EQ in the Inspector for the clip. Everything lives on the A1 track. Turning them on for the clip would process your voice twice.
+Do **not** turn on Leveler / Pitch / EQ in the Inspector for the clip. Everything lives on the A1 track.
 
 ---
 
-## 2. All saved presets in Resolve
+## 2. All saved presets in Resolve (new set: Tue 1 Dec 2026)
 
 | Preset | Type (where) | Use |
 |---|---|---|
-| **Brimlo Voice A Natural** | Global Track Preset (Presets Library) | Voice, smoother, no pitch change |
-| **Brimlo Voice B Warm** ⭐ | Global Track Preset | **Recommended.** Warmer, calmer, a little lower |
-| **Brimlo Voice C Deep** | Global Track Preset | Deepest. Only if B still sounds young |
-| **Brimlo Master** | Global Bus Preset (Presets Library) | Whole Bus 1 setup = master limiter |
+| **Brimlo Studio A Clear** ⭐ | Global Track Preset | **Recommended.** Clean, close, natural YouTube voice. Every video. |
+| **Brimlo Studio B Radio** | Global Track Preset | Warmer, thicker "radio host" voice, stronger compression. Only if A sounds thin. |
+| **Brimlo Studio C Bright** | Global Track Preset | Brightest. Only for very loud games where the voice gets lost. |
+| **Brimlo Master** | Global Bus Preset | Whole Bus 1 setup = master limiter |
 | **Brimlo YouTube** | Render preset (Deliver page) | Export with YouTube loudness |
-| **Brimlo YouTube Shorts** | Render preset (Deliver page) | Same as Brimlo YouTube but **1080×1920** for Shorts (made 13 Nov 2026: QuickTime H.265, Linear PCM, Normalize Audio on) |
+| **Brimlo YouTube Shorts** | Render preset (Deliver page) | Same as Brimlo YouTube but **1080×1920** |
 
-All 3 voice presets were applied one by one and checked on 24 Oct 2026: leveler, pitch, EQ and compressor all load correctly.
+The old presets (Brimlo Voice A Natural / B Warm / C Deep, 24 Oct 2026) were **deleted on 1 Dec 2026**. They cut the highs and lowered the pitch, which made an already dull voice duller. The new set has **no pitch change** and **no AI Dialogue Leveler**.
+How they were chosen: [research/reports/2026-12-01-audio-check](../research/reports/2026-12-01-audio-check/README.md) (tested with the audio-check tool before building).
 
 ---
 
-## 3. What is inside the voice presets (A1 track)
+## 3. What is inside the presets (A1 track)
 
-Order on the track: **Dialogue Leveler → Pitch effect → Compressor/Limiter → EQ**.
+Order on the track: **EQ → Dynamics → Effects (De-Esser)** (mixer "Order" = EQ DY FX).
 
-**Same in all 3 presets:**
-- **AI Dialogue Leveler** (Track FX "Dial Lev", yellow = on): Mode "Optimize moderate levels", Reduce loud ✓, Lift soft ✓, Reduce background ✗ (OBS already removes noise), Output Gain 2.0.
-- **Compressor:** threshold -30 dB, ratio 2.7:1, knee 64, attack 10 ms, release ~150 ms, make-up +3.9 dB.
-- **Limiter:** -3 dB.
+**Same in all 3:**
+- Expander: threshold **-45 dB**, range ~10 dB, ratio **1:2.0**, attack 1.4 ms, release **200 ms** (softens breaths between words).
+- Limiter: **-1.5 dB**.
+- De-Esser (Fairlight FX → Restoration): **6.5 kHz**, reaction Medium.
 
-**Different per preset:**
+**A Clear only (added 1 Dec 2026 after the export test): Fairlight FX → Dynamics → Limiter** in effect slot 2 (after the De-Esser): input level **+9.5 dB**, ceiling **-1.5 dBTP**, release **50 ms**. Why: the built-in Dynamics limiter is too slow for short clicks and "p" pops. They reached 0 dBFS while the voice was at -22 LUFS, so Deliver's YouTube normalization could not lift the file (it never goes past -1 dBTP) and exports came out at -20 to -24 LUFS. With this limiter: export **-14.3 LUFS, -1.2 dBTP**, AI ear "Good", natural voice 9/10. B Radio and C Bright do **not** have it yet.
 
-| | A Natural | B Warm ⭐ | C Deep |
+| | A Clear ⭐ | B Radio | C Bright |
 |---|---|---|---|
-| Pitch | 0 / 0 cents | 0 / **-50 cents** | **-1 semitone** / 0 |
-| Band 1 high-pass | 80 Hz | 80 Hz | 75 Hz |
-| Band 2 low shelf (warmth) | 180 Hz, +1.5 dB | 150 Hz, +3 dB | 120 Hz, +3.5 dB |
-| Band 3 mud cut | 350 Hz, -2 dB | 350 Hz, -2.5 dB | 300 Hz, -2 dB |
-| Band 4 sharpness cut | 4 kHz, -1 dB | 4 kHz, -2 dB | 4 kHz, -2 dB |
-| Band 5 high shelf (soft top) | 10 kHz, -1 dB | 8 kHz, -1.5 dB | 7 kHz, -2.5 dB |
+| Band 1 high-pass (24 dB/oct) | **90 Hz** | 75 Hz | 100 Hz |
+| Band 2 | bell 250 Hz **-3 dB**, Q 1.2 | low shelf 120 Hz **+2 dB**, Q 0.8 | bell 200 Hz -2 dB, Q 1.0 |
+| Band 3 | **off** | bell 300 Hz -2.5 dB, Q 1.2 | bell 400 Hz -2 dB, Q 1.4 |
+| Band 4 | bell **3.5 kHz +3 dB**, Q 0.9 | bell 2.5 kHz +2 dB, Q 1.0 | bell 4.5 kHz +4 dB, Q 0.8 |
+| Band 5 (high shelf) | **10 kHz +2.5 dB** | 7 kHz +2 dB | 8 kHz +3.5 dB |
+| Compressor | -26 dB, **3:1**, knee 30, attack 5 ms, release 80 ms | -28 dB, **4:1**, attack 3 ms, release 60 ms | -24 dB, **2.5:1**, attack 8 ms, release 100 ms |
+| Make-up | +2 dB | +3 dB | 0 dB |
+| De-Esser amount | 50 % | 40 % | 60 % |
 
-Q: Band 2 and 5 = 0.8 (gentle shelf), Band 3 and 4 = 1.0.
+Test copies in the project "New Project 8" (timelines Test A Clear / Test B Radio / Test C Bright, voice clip on `/Volumes/WD Black/Videos/da-vinci/audio-test/`).
 
 ---
 
@@ -96,12 +108,13 @@ Q: Band 2 and 5 = 0.8 (gentle shelf), Band 3 and 4 = 1.0.
 | Format | Hybrid MOV |
 | Video encoder | Apple VT **HEVC** Hardware, CBR **10000 Kbps**, keyframe 2 s, 60 fps (set Mon 26 Oct 2026, not tested yet). Old setting if the test fails: Apple VT H.264 Hardware, CBR 12000 Kbps. See [recording-and-editing.md](recording-and-editing.md). |
 | Recording audio tracks | **1 + 2** on. Names: 1 = **Voice**, 2 = **Game** |
+| Recording audio encoder | **FFmpeg PCM (24-bit)**, lossless (set 1 Dec 2026; was CoreAudio AAC 160 kbps). ~2 GB more per hour (guess). |
 | Video | 1920×1080 canvas and output, 60 fps |
 | Audio | 48 kHz, stereo. Global audio devices disabled (sources used instead) |
 | Advanced | NV12, Rec.709, Limited (standard) |
-| Mic "Audio Input Capture" (FIFINE AmpliGame AM8, USB) | Track 1 only, **Mono**, fader -5 dB |
+| Mic "Audio Input Capture" (FIFINE AmpliGame AM8, USB) | Track 1 only, **Mono**, fader **0 dB** (was -5 until 1 Dec 2026) |
 | Mic filters | Noise Suppression (**RNNoise**) → **Noise Gate** → **Limiter -3 dB** (release 60 ms) |
-| Noise Gate (set + tested Tue 17 Nov 2026) | Close **-41 dB** · Open **-31 dB** · Attack 25 ms · Hold **250 ms** · Release 150 ms. Test: mouth breaths fully silent; normal and soft talk pass; a real whisper is cut (fine, don't whisper on camera). Normal voice peaks about -23 to -30 dB. Breaths come through → raise both by 3 dB. Soft words cut → lower both by 3 dB. OBS default (-26/-32) cut soft words, so don't use it. |
+| Noise Gate (changed Tue 1 Dec 2026) | Close **-52 dB** · Open **-44 dB** · Attack **5 ms** · Hold 250 ms · Release **250 ms**. The old -41/-31 opened at the normal talking level and cut word starts and soft endings (audio check, 1 Dec). Breaths come through → raise both by 3 dB. |
 | Mic gain knob (AM8) | About **50%**, mouth 4–6 inches from the top foam end, mic tilted a little to the side |
 | Old recordings (before the gate) | Resolve → Fairlight → Mixer → A1 **Dynamics** → Expander/Gate on, Gate mode, threshold about **-40 dB** |
 | Game "macOS Audio Capture" | Desktop Audio Capture (all Mac sound), Track 2 only, fader -10 dB, no filters |
@@ -135,9 +148,9 @@ EQ and pitch change **tone**, not **accent**. The biggest free wins:
 
 ## 8. Open items
 
-- [ ] Listen to B Warm for 1–2 minutes (settings were checked, but not by ear).
-- [ ] Test if the AI Dialogue Leveler changes the sound in the free version.
-- [ ] Mic level test (20 s recording).
+- [ ] Mamunur listens to A / B / C in "New Project 8" and picks the winner (my pick: **A Clear**).
+- [ ] After the first real video with A: run `tools/audio-check/run.sh` on the final export (mode final).
+- [x] "Mamun-Voice" track preset deleted (1 Dec 2026, Mamunur asked). Resolve now has only the 3 Brimlo Studio presets.
 - [ ] Optional: make a "Brimlo Template" project so nothing needs to be applied per video.
 
 **Winner preset:** _______________  (date: __________)
