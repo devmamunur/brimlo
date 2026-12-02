@@ -50,7 +50,7 @@ Full details: [channel/profile.md](channel/profile.md), [channel/strategy.md](ch
 | `games/backlog.md` · `checklist.md` | Owned/free/candidate games with run status · score a game before recording |
 | `playbook/titles.md` | **Title recipe by game type** + Brimlo title system P1–P7 + A/B/C title set + hand swaps |
 | `playbook/thumbnails.md` | **Thumbnail house style v4 (premium paint, 30 Nov 2026) + text style v3 (Canva) + master prompt** (`thumbnail-examples/` = references; the v4 reference is `2026-11-30-move-the-mountain-premium-v4.webp`) |
-| `playbook/hooks-and-scripts.md` · `phrase-bank.md` | **Start = Reason → Goal → Go**, the upgrade loop, subscribe timing, ending, simple words (from the [5-minute study](research/reports/2026-11-19-first-5-minutes/README.md), 50 videos, 19 Nov 2026) · simple sentences for live commentary |
+| `playbook/hooks-and-scripts.md` · `phrase-bank.md` · `phrase-bank-practice.md` | **Start = Reason → Goal → Go**, the upgrade loop, subscribe timing, ending, simple words (from the [5-minute study](research/reports/2026-11-19-first-5-minutes/README.md), 50 videos, 19 Nov 2026) · simple sentences for live commentary · full sentences to practice out loud (greeting, 3 per phrase, 3 practice videos) |
 | `playbook/script-card/` | **Script card format**: `template.md` (fill for every video) + `examples/` (approved cards, shape only) |
 | `playbook/upload-checklist.md` | Description format, chapters, tags, settings, after-publish steps |
 | `playbook/recording-and-editing.md` · `voice-presets.md` · `learn-davinci.md` | OBS, Resolve edit, audio presets, DaVinci learning list |
@@ -105,6 +105,7 @@ After a skill, keep the repo true (rule 1). Every title/description/script answe
 | Rough cut in DaVinci (cut list in voice silence → FCPXML → new timeline via Console) | `tools/edit/build_edit.py` (`prep` + `build`) — used by `/edit-video` | local |
 | Read a recording | `tools/transcribe/run.sh "<path>" --game "<game>" --name <video-file-name>` (~5 min per hour; run in background) → `tools/transcribe/out/<name>/` | local |
 | Audio quality (how the voice sounds, not words): 3 clips × 2 min → numbers + spectrograms (local) + AI ear (Gemini on OpenRouter, `OPENROUTER_API_KEY` in `.env`) | `tools/audio-check/run.sh "<video>" --name <video-file-name>` ([README](tools/audio-check/README.md)) → `tools/audio-check/out/<name>/report.md` + `ai-listen.md` | local + a few cents |
+| English practice audiobooks (A = each line slow + normal + normal with pauses, B = once), casual American voice | `tools/practice-audio/make.py build` ([README](tools/practice-audio/README.md)) from `tools/practice-audio/script.md` (spoken version of `playbook/phrase-bank-practice.md`) → `tools/practice-audio/out/` | ElevenLabs v4 on OpenRouter, ~$1.20 full, cached |
 | Subtitles cleanup | `tools/subtitles/` ([README](tools/subtitles/README.md)) | local |
 | Hook text image | `tools/hook/make_text.py` (used by `/hook`) | local |
 | Short from a long video (max 2:00, target 90–120 s, 15 Nov 2026) | `tools/shorts/` ([README](tools/shorts/README.md)): `words.py` (word times) + `make_short.py` (cut, 1.1×, 1080×1920, captions) — used by `/make-short` | local |

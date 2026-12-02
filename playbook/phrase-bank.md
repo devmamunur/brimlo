@@ -226,3 +226,7 @@ Say them slowly, as if they are normal. Use one or two in each video.
 - My favorite part? [X].
 - If you like calm games where something small gets really big, you'll like this one.
 - Thanks for watching. See you next time.
+
+## Practice book
+
+Full sentences to read out loud, 3 times each, with your greeting and 3 full practice videos: [phrase-bank-practice.md](phrase-bank-practice.md).

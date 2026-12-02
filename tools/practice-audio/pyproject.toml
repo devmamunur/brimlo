@@ -1,0 +1,6 @@
+[project]
+name = "brimlo-practice-audio"
+version = "0.1.0"
+description = "English practice audiobooks (OpenRouter TTS) + caption video (faster-whisper word times)"
+requires-python = ">=3.10,<3.13"
+dependencies = ["faster-whisper>=1.0"]

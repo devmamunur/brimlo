@@ -13,3 +13,5 @@ tools/mana-watch/out/
 tools/itch-watch/out/
 tools/audio-check/out/
 tools/audio-check/.venv/
+tools/practice-audio/out/
+tools/practice-audio/.venv/

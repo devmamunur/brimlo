@@ -12,7 +12,7 @@ You talk live. A script is **not** something to read word for word. It is a **ca
 
 | Part | Time | What happens |
 |---|---|---|
-| **Start: Greeting → Reason → Goal → Go** | 0:00–0:18 | The fixed greeting with the game name (~5 s), then 3 lines written before recording (below). The first action starts while you say line 2. |
+| **Start: Greeting → Reason → Goal → Go** | 0:00–0:18 | The fixed greeting with the game name (~3 s), then 3 lines written before recording (below). The first action starts while you say line 2. |
 | **First loop** | 0:15–1:30 | Do the main action → say the first number → buy the **first upgrade before 1:30** → test it. |
 | **The loop** | 1:30 → end | do → number → choose upgrade + why → buy → test → before/after → remind the goal. A short reaction every 20–30 s. |
 | **Subscribe line** | after the first big upgrade (~5–10 min) | **Never in the first 5 min** (only 2 of 50 niche videos do it). One short line tied to the story: "Want to see how big I get? Subscribe and stay with me." No upload-plan sentence. |
@@ -23,15 +23,15 @@ You talk live. A script is **not** something to read word for word. It is a **ca
 
 ## The start: Reason → Goal → Go (most important rule)
 
-**Line 0 — the fixed greeting (Mamunur, 2 Dec 2026; game name added the same day).** Every video starts with the same words, said the same way:
+**Line 0 — the fixed greeting (Mamunur, 2 Dec 2026; game name added the same day; changed to the natural American "Hey everyone, good to see you again" the same day).** Every video starts with the same words, said the same way:
 
-> **"Hello everyone, how are you today? Welcome back to another video. Today I'm gonna play [game name]."**
+> **"Hey everyone, good to see you again. Today I'm gonna play [game name]."**
 
-Keep it exactly like this (his choice; do not change or remix it). Say it in ~5 seconds, warm and fast, then go **straight** into Line 1 (the story) with no pause. The game name is said only here, once (Mamunur, 2 Dec 2026). Never add a store page read or a tour after it.
+Keep it exactly like this (his choice; do not change or remix it). Say it in ~3 seconds, warm and fast, then go **straight** into Line 1 (the story) with no pause. The game name is said only here, once (Mamunur, 2 Dec 2026). Never add a store page read or a tour after it.
 
 **Approved full start (Mamunur, 2 Dec 2026: "just perfect").** Copy this shape every video; change only the game, the joke and the tiny tool:
 
-> "Hello everyone, how are you today? Welcome back to another video. Today I'm gonna play Put the Sun.
+> "Hey everyone, good to see you again. Today I'm gonna play Put the Sun.
 > My girlfriend says it's too hot to go on a date… so I'm cooling down the whole sun. With one bucket. Let's go."
 
 Shape: greeting + game name → one-line joke (reason) → "so I'm [doing the giant chore]" → "With [tiny tool]. Let's go."

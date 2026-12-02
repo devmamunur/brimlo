@@ -53,7 +53,7 @@ Simple words only. Short lines. Say them slowly. Small mistakes are fine.
 
 | Time | On screen | Say |
 |---|---|---|
-| 0:00 | [Start screen] | **Line 0 — greeting (always the same):** "Hello everyone, how are you today? Welcome back to another video. Today I'm gonna play [game name]." |
+| 0:00 | [Start screen] | **Line 0 — greeting (always the same):** "Hey everyone, good to see you again. Today I'm gonna play [game name]." |
 | 0:05 | [Start screen, me / my tiny tool] | **Line 1 — reason:** "[Silly thing that happened to me]." |
 | 0:09 | **[First action: click / dig / drink]** | **Line 2 — goal:** "So, [to do X], I have to [goal with a number]." |
 | 0:14 | [Still doing the action] | **Line 3 — journey + go:** "Right now I have [tiny tool]. [Big thing later]. Let's get [verb]-ing." |
