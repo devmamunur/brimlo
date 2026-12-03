@@ -154,3 +154,9 @@ EQ and pitch change **tone**, not **accent**. The biggest free wins:
 - [ ] Optional: make a "Brimlo Template" project so nothing needs to be applied per video.
 
 **Winner preset:** _______________  (date: __________)
+
+## Where the presets live (backup before a Resolve update)
+
+- Fairlight presets (Brimlo Studio A/B/C, Brimlo Master, Brimlo Voice Calm, Brimlo Master Safety): `~/Library/Preferences/Blackmagic Design/DaVinci Resolve/Fairlight/Presets/`
+- Projects + the "Brimlo YouTube" render preset: `~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Resolve Project Library/`
+- Before any Resolve update, copy **both** folders. Last backup: `~/Documents/Resolve-backup-2026-12-03/` (before the 21.1.1 → 21.2.1 update, Thu 3 Dec 2026; all presets were kept).
