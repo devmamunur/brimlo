@@ -67,6 +67,30 @@ Filled every Sunday in `/weekly-review` from the five tracked channels (LuckyLem
 | FEED THE AI | Big outlier, but already covered by Idle Cub and others | Windows only | Paid | Only with a fresh angle (100% run) |
 | My Fire Is Bigger Than Yours | 100% video got 174K | ? | Paid | Covered; fresh angle needed |
 
+### /pick-game, Wed 9 Dec 2026 1:45 PM Dhaka (07:45 UTC) — wave_scan (1,809 units) + 2 searches (204) + Steam (0) + mana-watch (no change) + itch-watch + Chrome check (Goblin Must Clean)
+
+**Verdict: 🥈 FOLLOW — ⭐ Goblin Must Clean full game ($3.32, 10% off; full release Sun 6 Dec; free demo 5551490 too; Windows → CrossOver).** Wash 500,000 plates with one sponge → magic/skull helpers. Pure chore game. Wave proven + live: Odd Jobs George "100%" 75K (demo, 8 d), GameEdged 42K (2.9 d), Der Cozy Unc 21K (10 d), Satya Plays 18K (6 d), Zhain no-commentary full 14K (4 d); yesterday AnxiGames (2.2K subs) 1.6K in 23 h (not cooling); JP 27K + 23K and Arabic 27K in 1 day. First English outlier ~10–11 days ago → the launch window has passed. Angle: **full game, all 500,000 plates** (the big English 100% videos did the 25,000 demo). Full run is long (AnxiGames 2:48, Zhain 4:29) → speed up to ~60 min. Publish Thu 10 Dec 2:30–4 AM Dhaka.
+- **Update ~2 PM:** Mamunur already played the Goblin Must Clean demo today → Goblin out for tonight; full game only later as its own "100% full release" video. ⭐ BEST moves to Unharvest.
+- 2. 🥈 Unharvest ($3.43, full launch 7 Dec): FOLLOW by the tool (DangerouslyFunny 246K, Idle cub 99K, Skoottie 100% 36K in 4.5 h + 102K earlier, Sonoket 32K), but ~20 English videos in 16 h and small channels get 2–407 views on day 1 → very crowded, "100%" angle already taken. Backup only.
+- Dropped: Flake It (GO wave, Idle Gamer 8.6K in 20 h, but not released, no demo, no playtest → can't play; re-check), One More Pop (not out until 16 Dec, no demo; Idle cub 139K → GO/FOLLOW candidate on 16 Dec), Lost Bitcoin (old wave, ~3 weeks, no ≥ 50K), SCRAPSCRAP (automation fit), A Game About Digging A Hole Together (co-op; LATE), ANANTA / OpenFront / Beyond The Blight / Grandpa Loves Trains (not our fit or old).
+- Watch: Flake It (release date), One More Pop (Wed 16 Dec 2026). itch new: Tear It Down, Shred Everything, Geode Smash Tycoon, Trim Reaper (no wave checked).
+
+### /pick-game, Mon 7 Dec 2026 5:10 PM Dhaka (11:10 UTC) — wave_scan (1,705 units) + 3 searches (304) + Steam (0) + mana-watch (NEW: Hairy Guy) + itch-watch + browser check (Hairy Guy)
+
+**Verdict: ✅ GO — ⭐ Hairy Guy (new Mana game, free browser, playable, first seen 7 Dec 11:09 UTC).** A sleeping giant with a billion hairs; you start with tweezers → scissors, razor, scythe, helpers, a machine; toes to face; he wakes at the last hair. Pure chore game = house pattern. YouTube (API, 2 searches, all time) + browser search: 0 videos. Publish Tue 8 Dec 2:30–4 AM Dhaka.
+- 2. Too Many Roaches demo (Steam 5504380, full game listed 7 Dec 2026): first English outlier Idle Gamer 19.8K (47.5 h ago), Odd Jobs George "100%" 17.4K in 13 h. No ≥ 30K video, but by tonight's window it is ~57 h → the launch window has passed; not FOLLOW yet (no ≥ 50K). Backup only; re-check when the full game launches.
+- FOLLOW options (not needed): SCRAPSCRAP (fit: automation, 8 big videos), Every Last Grain + Drain It All (used), A Game About Shredding Everything (Blitz 83K, 4.8 d), Lost Bitcoin (re-wave, FungalBrainRot 22K).
+- Dropped: Horde Of Distraction (Diablo combat, never FOLLOW), Solitary Offline MMORPG (LATE, menus), Pokemon Mystery Dungeon Online (not our fit), Japanese 全部汲み出せ = Drain It All (used).
+- Watch: itch "Empty the Fjord", "Shed Happens", "Deforestation", "Click through Earth DEMO" (no wave checked).
+
+### /pick-game, Fri 4 Dec 2026 12:50 PM Dhaka (06:50 UTC) — wave_scan (1,682 units) + 2 searches (204) + Steam (0) + itch-watch (no change) + mana-watch (failed: mana.gs timed out) + Chrome check (Mailed It)
+
+**Verdict: ✅ GO — ⭐ Mailed It! free demo (demo app 5364530, Mac + Windows; full game 30 Mar 2027).** Demo out Thu 3 Dec. Sort mail by hand at a night-shift post office, then build fans/conveyors/sorters until machines do it all (physics incremental).
+- Chrome (newest first): Nerfed Reflexes 2.7K in 15 h, Haikrazon 5.1K in 13 h, theLemonMod no-commentary 0 (4 h). No big video yet. First English outlier ~15 h ago → publish Sat 5 Dec 2:30–4 AM Dhaka = ~29–30 h after. Signal is real but small (outlier ~1.4).
+- 2. 🥈 FOLLOW: Quadrillion Carrots full game ($3.13, out Thu 3 Dec, 4.7K players). ImCade 245K, DangerouslyFunny 244K, Idle cub 132K, Skoottie "100%" 17K (2.5 h), Olexa 16K. Allowed: full game of our demo (#4). Crowded; angle = full game to the real end.
+- Dropped: YGO Duel Origins (card/deck game, fit), SuperReap (wave old: Idle cub 288K was Sep; full-release videos 3–1.5K = no live proven wave), Colonials (combat auto-battler, never FOLLOW), Put Out The Sun + Drain It All (used), SCRAPSCRAP (LATE, no ≥ 50K), Way Too Many Fish / Just Weeding / No Blink Allowed (LATE or old).
+- Watch: itch "Empty the ocean", "Pencil Curls" (no YouTube wave checked).
+
 ### /pick-game, Wed 2 Dec 2026 9:15 PM Dhaka (15:15 UTC) — wave_scan 1,784 + 2 searches 204 ≈ 2,000 units · Mana/itch no change · Chrome ✅ SCRAPSCRAP
 
 **Verdict: 🥈 FOLLOW — ⭐ SCRAPSCRAP ($3.67 BD, app 5279840, full release Tue 1 Dec, Windows → CrossOver 10-minute test, no demo).** Clean all of humanity's trash as a little robot = pure chore fit. 4,099 players now, 96% positive.

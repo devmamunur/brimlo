@@ -15,3 +15,5 @@ tools/audio-check/out/
 tools/audio-check/.venv/
 tools/practice-audio/out/
 tools/practice-audio/.venv/
+tools/audiobook-video/out/
+/*.mp3
