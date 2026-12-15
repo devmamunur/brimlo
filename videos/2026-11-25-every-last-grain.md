@@ -340,3 +340,7 @@ Check dates: 7 days = Tue 1 Dec 2026 · 28 days = Tue 22 Dec 2026.
 | Watch hours | | |
 
 **Lessons:** 
+
+## Results — weekly review Tue 15 Dec 2026
+
+7-day views 2,350 (2,396 by day 21). 28 d: 11,585 impressions, CTR **6.3%** (best of the period), 23.4 h, avg ~0:35 (watch h ÷ views), 1 sub. Near-hit (~2.5x the new median ~950). Great click, but Home viewers left fast. Source: Studio Advanced mode (17 Nov – 14 Dec) + daily public-view snapshots.

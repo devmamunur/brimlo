@@ -34,11 +34,18 @@ Keep it exactly like this (his choice; do not change or remix it). Say it in ~3 
 > "Hey everyone, good to see you again. Today I'm gonna play Put the Sun.
 > My girlfriend says it's too hot to go on a date… so I'm cooling down the whole sun. With one bucket. Let's go."
 
-Shape: greeting + game name → one-line joke (reason) → "so I'm [doing the giant chore]" → "With [tiny tool]. Let's go."
+Shape: greeting + game name → one-line joke (reason **with a funny excuse**, see the "why?" check below) → "so I'm [doing the giant chore]" → "With [tiny tool]. Let's go."
 
 Check: Studio retention at 0:30 and 2:00 on the first 3 videos with it, compared with the 3 before.
 
 How our niche starts now (19 Nov 2026): FonFon, mcveety and Azrilich use it in 15 of 15 videos. In our niche, videos that start this way have a median of ~147K views. Videos that start with "we're playing a game called…" have ~26K. (Bigger channels use this start, so it is not the only reason, but it's clear what works.)
+
+**The "why?" check — always a funny excuse (Mamunur, 3 Dec 2026).** The joke line must explain **why I do the giant chore**. Read it after the line before it: if a friend would ask "Wait, why?", add a short, silly excuse that links the reason to the chore. Most of all when the game gives a rule or a warning ("don't drain the lake", "never open the door"): never just break it with no excuse.
+
+> ✗ "My grandpa left me his lake, and one rule: don't drain it… so I'm draining the whole lake." (Why? Makes no sense.)
+> ✓ "My grandpa left me his lake, and one rule: don't drain it. But I just dropped my phone in it… so I'm draining the whole lake. With one bucket. Let's go."
+
+Good excuses are small, silly and everyday (a lost phone, a hungry girlfriend, a bet with my friend, my boss, the rent), are said in one short line, and can come back later as a tiny payoff ("Is it my phone? …No."). Never a long story.
 
 **Line 1 — The reason.** Something silly happened to *me*. Short and a bit funny. It doesn't need to be true.
 **Line 2 — "So…" + the goal with a number.** Start the first action while you say it.

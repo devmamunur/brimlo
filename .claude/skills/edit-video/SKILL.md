@@ -1,6 +1,6 @@
 ---
 name: edit-video
-description: Rough-cut a RAW Brimlo recording in DaVinci Resolve — transcribe it, review it (what to keep, what to cut, voice-over or not), then build the cut (hook retakes, repeated sentences, long pauses, boring/confusing parts, silent end) and load it into Resolve as a new timeline through the Console. Use when Mamunur sends a raw OBS recording (.mov in /Volumes/WD Black/Videos/obs) and says "edit it", "edit this video in DaVinci", "cut the boring parts", "remove silent parts", "make the rough cut", "check my recording, what should I cut", "/edit-video". After his hand edit and export, use /finish-video for titles and description.
+description: Rough-cut a RAW Brimlo recording in DaVinci Resolve — transcribe it, review it (what to keep, what to cut, voice-over or not), then build the cut (hook retakes, repeated sentences, long pauses, boring/confusing parts, silent end) and load it into Resolve as a new timeline through the Console. Use when Mamunur sends a raw OBS recording (.mov in ~/Movies/OBS on the internal SSD; older ones in /Volumes/WD Black/Videos/obs) and says "edit it", "edit this video in DaVinci", "cut the boring parts", "remove silent parts", "make the rough cut", "check my recording, what should I cut", "/edit-video". After his hand edit and export, use /finish-video for titles and description.
 argument-hint: "[path to the raw OBS recording] [game name]"
 ---
 

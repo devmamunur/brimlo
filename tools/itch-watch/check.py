@@ -32,6 +32,27 @@ OUT = Path(__file__).resolve().parent / "out"
 STATE = OUT / "known.json"
 UA = "Mozilla/5.0 (brimlo-itch-watch)"
 
+# Giant-goal names (Mamunur, 15 Dec 2026): a huge number, "every last", "too many", "100%" in the name.
+# Same rule as tools/research/packages/core/src/scoring/bigGoal.ts. A priority boost, never a GO by itself.
+BIG_GOAL = [
+    (re.compile(r"\b(thousand|million|billion|trillion|quadrillion|quintillion|sextillion|septillion|octillion|zillion|gazillion|bajillion|googol)\w*", re.I), "giant number word"),
+    (re.compile(r"\b\d{1,3}(?:[,.]\d{3})+\b|\b\d{4,}\b"), "giant number"),
+    (re.compile(r"\b\d+\s*[kmb]\b", re.I), "giant number"),
+    (re.compile(r"\bevery\s+(last|single)\b", re.I), "every last"),
+    (re.compile(r"\b(way\s+)?too\s+many\b", re.I), "too many"),
+    (re.compile(r"\bso\s+many\b", re.I), "so many"),
+    (re.compile(r"\b100\s*%"), "100%"),
+    (re.compile(r"\b(infinite|endless)\b", re.I), "endless amount"),
+]
+
+
+def big_goal(name: str) -> str | None:
+    n = re.sub(r"\b(19|20)\d{2}\b", " ", re.sub(r"\bsteam\s+app\s+\d+\b", " ", name or "", flags=re.I))
+    for rx, why in BIG_GOAL:
+        if rx.search(n):
+            return why
+    return None
+
 
 def get(url: str) -> str:
     # curl, because python.org Python on this Mac has no SSL certificates
@@ -86,6 +107,7 @@ def scan() -> dict:
                 "age_days": round((now - published).total_seconds() / 86400, 1),
                 "tags": [],
                 "best_rank": rank,
+                "big_goal": big_goal(field(item, "plainTitle") or field(item, "title")),
                 "about": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", field(item, "description")))[:200],
             })
             g["tags"].append(tag)
@@ -99,7 +121,7 @@ def main() -> None:
     old = json.loads(STATE.read_text()) if STATE.exists() else None
     seen = set((old or {}).get("seen", []))
     new = [g for url, g in games.items() if url not in seen] if old is not None else []
-    new.sort(key=lambda g: (g["best_rank"], g["age_days"]))
+    new.sort(key=lambda g: (not g.get("big_goal"), g["best_rank"], g["age_days"]))
     OUT.mkdir(exist_ok=True)
     STATE.write_text(json.dumps({"checked": now, "seen": sorted(seen | set(games)), "games": games}, indent=2))
 
@@ -111,11 +133,14 @@ def main() -> None:
     elif new:
         print(f"CHANGE ({now}): {len(new)} new game(s) on itch.io new-and-popular (incremental / idle / clicker, ≤ {MAX_AGE_DAYS} days, ≤ ${MAX_PRICE:.0f}):")
         for g in new:
-            print(f"  NEW: {g['name']}  {g['url']}  price={g['price']} browser={'yes' if g['browser'] else 'no'} age={g['age_days']} d rank={g['best_rank']} tags={','.join(g['tags'])}")
+            print(f"  NEW: {'🔢 ' if g.get('big_goal') else ''}{g['name']}  {g['url']}  price={g['price']} browser={'yes' if g['browser'] else 'no'} age={g['age_days']} d rank={g['best_rank']} tags={','.join(g['tags'])}")
     else:
         print(f"NO CHANGE ({now})")
-    for g in sorted(games.values(), key=lambda g: g["best_rank"]):
-        print(f"  - {g['name'][:40]:<40} {g['price']:<6} {'browser' if g['browser'] else 'download':<8} {g['age_days']:>4} d  rank {g['best_rank']}")
+    big = [g for g in games.values() if g.get("big_goal")]
+    if big:
+        print(f"🔢 Giant-goal names ({len(big)}), listed first — search each on YouTube (hours 0) and re-check every ~6 h:")
+    for g in sorted(games.values(), key=lambda g: (not g.get("big_goal"), g["best_rank"])):
+        print(f"  {'🔢' if g.get('big_goal') else '- '} {g['name'][:40]:<40} {g['price']:<6} {'browser' if g['browser'] else 'download':<8} {g['age_days']:>4} d  rank {g['best_rank']}")
 
 
 if __name__ == "__main__":

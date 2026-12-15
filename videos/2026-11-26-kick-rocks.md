@@ -415,3 +415,7 @@ Kick Rocks, Kick Rocks demo, Kick Rocks gameplay, kicking rocks game, rock kicki
 **First check, Thu 26 Nov 2026 ~10:48 AM Dhaka (~7 h after publish, Studio):** 603 impressions · CTR 2.8% · 27 views · avg view 0:21 (typical 1:20) · 0 likes. Traffic: Suggested 89% (from random big videos: soda/Mentos, fake paintings, Rocket League), Browse 7%, Search 4%. Notifications: 0. Reading: too early to judge, and YouTube tests it on a wrong, wide audience. Thumbnail at small size reads as a yellow emoji ball, not a rock. Decide on Sun 29 Nov: thumbnail first, then title B.
 
 **Lessons:**
+
+## Results — weekly review Tue 15 Dec 2026
+
+7-day views 947. 28 d: 11,086 impressions, CTR 3.0%, 14.1 h, avg ~0:53, 3 subs. Source: Studio Advanced mode (17 Nov – 14 Dec) + daily public-view snapshots.

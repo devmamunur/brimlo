@@ -28,6 +28,53 @@ Decision for next week:
 
 <!-- Reviews go below, newest first -->
 
+## Week 8–10 · Wed 25 Nov – Mon 14 Dec 2026 (3 weeks, done Tue 15 Dec 2026)
+
+Sources: YouTube Studio Advanced mode (17 Nov – 14 Dec, read in Chrome), Studio Earn tab (data as of 10 Dec), Brimlo Radar `brimlo_channel_analytics` (API, to 14 Dec), daily public-view snapshots (to 15 Dec), `channel_dump` of the five tracked channels (15 Dec).
+
+Channel (28 days, Studio): **18,532 views** · **548.8 watch hours** · **+17 subs** · 129,886 impressions · CTR **4.0%** · avg ~1:47 (watch hours ÷ views)
+Channel (last 7 API days, 8–14 Dec): 2,086 views (721 engaged) · 73.6 h · +4 subs. The newest two videos (Untangle, Scrap the Giant) are mostly not in the API yet: 48-hour views in Studio = 3,049.
+Total subs **24** (was 11 on 26 Nov) · qualified watch hours **588** (Studio Earn, 10 Dec) · 365-day API hours 678
+Videos in these 3 weeks: **11 long** (~3.7 a week; goal 6–7). This week (8–14 Dec): 4 (Goblin Must Clean, Unharvest, Untangle The Internet, Scrap the Giant). Drain It All was recorded and edited (77:42) but never published.
+
+| Video | ~7-day views | Impressions (28 d) | CTR | Avg view* | Subs | Note |
+|---|---|---|---|---|---|---|
+| Put Out The Sun ⭐ | 2,450 | 19,453 | 3.7% | 1:40 | 3 | FOLLOW, best of the 3 weeks; 1,700 views on day 1 then flat |
+| Every Last Grain (itch) ⭐ | 2,350 | 11,585 | 6.3% | 0:35 | 1 | best CTR, but Home viewers left very fast |
+| Untangle The Internet (day 2) | 1,800 | 8,129 | 4.5% | 1:27 | 1 | game name in [brackets] test; 28% at ~2:08 |
+| Every Last Grain (Mana) | 1,477 | 16,854 | 3.1% | **3:14** | 3 | longest watch (85.7 h, 2nd most hours on the channel) |
+| Scrap the Giant (day 1) | 1,351 | 7,730 | 4.0% | 0:45 | 0 | "ONLY 2%" text thumbnail |
+| Goblin Must Clean (day 6) | 1,155 | 9,496 | 3.0% | 1:15 | 3 | KitGain's Goblin video: 336 |
+| Kick Rocks | 947 | 11,086 | 3.0% | 0:53 | 3 | |
+| Heroll: IF | 565 | 4,922 | 2.3% | 0:53 | 0 | weak → OP combat game, not chore |
+| Unharvest (day 4) | 383 | 5,164 | **2.2%** | 1:14 | 1 | Azrilich's Unharvest = 230K; ours did not get clicked |
+| Move the Mountain | 321 | 1,789 | 2.7% | 1:24 | 1 | GO, but YouTube barely showed it |
+| Mailed It! | 81 | 1,225 | 2.7% | 3:50 | 0 | GO with no real wave; title swap did not help |
+
+*Avg view = Studio watch hours ÷ views. Views now count from the first frame, so this looks lower than the old Studio "avg view duration".
+Retention (API): Goblin 27% at ~1:25, 12% at ~3:30 · Put Out The Sun 21% at ~1:51, 10% at ~4:38 · Untangle 28% at ~2:08, 15% at ~5:20 (small sample). **Still ~75% gone by 2 minutes.**
+
+Traffic, 28 days (Studio): **Browse 12,007 views (65%) but only 126.5 h (23%), ~38 s per view, CTR 4.0%** · **Suggested 3,100 views but 301.7 h (55% of all watch time), ~5:50 per view, CTR 3.2%** · Search 2,749 views, 42.3 h, CTR 9.1% · Direct 226 views, 42.4 h.
+
+Best video & why: **Put Out The Sun** — a FOLLOW game with a live wave (FloppySims 123K), a clear chore joke, 19.5K impressions. Close second: **Every Last Grain (Mana)** — fewer views but the most watch time of the 3 weeks (85.7 h): long, calm 100% run that Suggested viewers stayed with.
+Worst video & why: **Mailed It!** (81 views) — the wave was thin and the first title did not show a giant job. **Unharvest** is the big miss: the game's wave was huge (Azrilich 230K) but our CTR was 2.2% — a packaging problem, not a game problem.
+Pattern 1 (sure, now ~30 videos): **wave = views.** The 7-day median went from ~180 to ~950 since we only play wave games.
+Pattern 2 (new, fairly sure): **Browse brings views, Suggested brings hours.** Home viewers stay ~38 s; Suggested viewers stay ~6 min. Videos placed next to the big channels' videos of the same game (Every Last Grain Mana, Drink the Ocean) earn the hours.
+Pattern 3 (sure): views come in a 2–3 day burst, then almost stop (Put Out The Sun: 2,408 by day 3, 2,481 by day 12).
+YPP pace: 548.8 h in 28 days = **~137 h/week** (need ~154). Close, but the last API week was only 73.6 h. 588 qualified hours = 7.4% of 8,000.
+Subs: 17 from 18.5K views (~0.9 per 1,000) — still very low.
+Thumbnail text test: **text did not win** (text videos avg 3.1% CTR vs no-text median 3.9%; weak proof). Now optional (`playbook/thumbnails.md`).
+Niche + volume: 9 of 11 videos were chore games (Heroll + Untangle are not pure chore). Toward 30 chore videos: ~16 since 27 Nov (guess from the log). Game budget December: Unharvest $3.43 (SCRAPSCRAP not bought) → ~$3.43 of $10–15.
+Five tracked channels this week (8–14 Dec): **LuckyLemon** 3,130 subs, 5 videos, best AMMO DUMP 7.0K — and replays of older wave games still get 2.7–5.8K (Drink the Ocean 5.3K, Quadrillion Carrots 5.8K, Every Last Grain 2.7K). **IdleAlex** 1,620 subs, 7 videos, best The Longest Sword 5.8K, 10 Million Pixels 5.1K. **Ridiculously Random** 1,800 subs, 2 videos (drifting to Terraria), best 759. **KitGain** 407 subs, 1 video (Goblin Must Clean 336). **Azrilich** 111K subs, 7 videos, Unharvest 230K, Rice And Shine 87K, Quadrillion Carrots 64K. FOLLOW list task: not checked this time (?).
+Hours worked: ? · Energy (1–5): ?
+
+Decision for next week:
+1. **Swap Unharvest to title B now** ("I'm Allergic to Wheat, So I Killed Every Field"): 2.2% on 5.2K impressions, the wave is still huge. (Not done yet — waiting for Mamunur's OK.)
+2. **Fill the gap to 6–7 a week with finished work first:** Drain It All is edited (77:42) and sits unpublished. Its wave is old, so expect few views, but it is ~free watch time. Publish it on a rest night.
+3. **Aim for Suggested, not only Browse:** play the 100% run of the game the big channels just played (FOLLOW), and in the first 2 minutes show the giant goal + first upgrade fast. Watch "Ret. ~2 min" every review (now 21–28%; target 30%+).
+4. **Watch for Quadrillion Carrots (full game):** Azrilich 64K + LuckyLemon 5.8K this week = live FOLLOW wave. We played only the old demo (60 views). Check it in tonight's `/pick-game`.
+
+
 ## Week 6–7 · Wed 11 – Tue 24 Nov 2026 (full audit, done Thu 26 Nov 2026)
 
 Sources: YouTube Studio Advanced mode (28 Oct – 24 Nov), Studio Earn tab (data as of 20 Nov), vidIQ / YouTube Analytics API (to 22 Nov), daily public-view snapshots (brimlo tool, to 25 Nov).

@@ -1,0 +1,6491 @@
+1
+00:00:00,000 --> 00:00:03,004
+Hey everyone good to see you again. I
+
+2
+00:00:03,004 --> 00:00:06,008
+was on a video call with my ex-girlfriend
+
+3
+00:00:06,008 --> 00:00:09,012
+and then the line cut. I try again
+
+4
+00:00:09,012 --> 00:00:12,016
+but the whole internet is down. So I
+
+5
+00:00:12,016 --> 00:00:15,021
+have to plug in every cable by my
+
+6
+00:00:15,021 --> 00:00:18,025
+hand. Here is the one cable. Let's pick
+
+7
+00:00:18,025 --> 00:00:21,029
+this up and this one is Amazon cable.
+
+8
+00:00:21,029 --> 00:00:24,033
+MB22. I need to plug it with MB22.
+
+9
+00:00:24,033 --> 00:00:27,037
+For that I need to find which rack
+
+10
+00:00:27,037 --> 00:00:28,539
+is started with M.
+
+11
+00:00:30,000 --> 00:00:33,939
+here so this one could be m y
+
+12
+00:00:33,939 --> 00:00:38,000
+mb line up so i imagine all be
+
+13
+00:00:38,000 --> 00:00:40,359
+connected for that ma this one
+
+14
+00:00:40,359 --> 00:00:42,759
+so i need to find mb yeah this
+
+15
+00:00:42,759 --> 00:00:45,960
+one is md oh this one is mb
+
+16
+00:00:45,960 --> 00:00:47,780
+i just found it and i need to
+
+17
+00:00:48,579 --> 00:00:51,939
+connect this cable with mb22 what is the
+
+18
+00:00:51,939 --> 00:00:55,520
+22 and here it is plugin and i
+
+19
+00:00:55,520 --> 00:00:56,659
+need to find the other
+
+20
+00:00:56,659 --> 00:00:59,479
+part of this cable i think this one
+
+21
+00:00:59,479 --> 00:01:02,759
+this one is mc38 it will be connected
+
+22
+00:01:02,759 --> 00:01:03,840
+with ebra
+
+23
+00:01:06,260 --> 00:01:11,719
+and where should i added mc38 what is
+
+24
+00:01:11,719 --> 00:01:16,180
+the mc38 oh is it the mc is
+
+25
+00:01:16,180 --> 00:01:17,060
+is it broken
+
+26
+00:01:18,920 --> 00:01:22,599
+oh my god this rack is broken i
+
+27
+00:01:22,599 --> 00:01:25,459
+can't connect with that first i need to
+
+28
+00:01:25,459 --> 00:01:26,400
+fix this for
+
+29
+00:01:26,659 --> 00:01:29,959
+fixing this one maybe I could buy some
+
+30
+00:01:29,959 --> 00:01:31,359
+tools from here.
+
+31
+00:01:31,620 --> 00:01:33,680
+Where is my shop area?
+
+32
+00:01:34,780 --> 00:01:38,719
+Oh from here I can shop and oh
+
+33
+00:01:38,719 --> 00:01:41,799
+my god I have zero Mbps I need
+
+34
+00:01:41,799 --> 00:01:42,579
+internet.
+
+35
+00:01:43,510 --> 00:01:44,599
+Let's take one more.
+
+36
+00:01:44,859 --> 00:01:45,180
+Sv2.
+
+37
+00:01:46,540 --> 00:01:47,799
+Where is the S?
+
+38
+00:01:49,659 --> 00:01:53,260
+Oh, here is the S. I hope there
+
+39
+00:01:53,260 --> 00:01:55,959
+should be some good quality.
+
+40
+00:01:57,500 --> 00:02:00,400
+yeah those record perfect should be is be
+
+41
+00:02:00,400 --> 00:02:06,019
+right is b2 let's put it here oh
+
+42
+00:02:06,019 --> 00:02:06,620
+this is not
+
+43
+00:02:06,620 --> 00:02:10,080
+SP okay is this one is be two
+
+44
+00:02:10,080 --> 00:02:13,759
+and plug perfect and where is the other
+
+45
+00:02:13,759 --> 00:02:14,900
+end oh my god it's too
+
+46
+00:02:14,900 --> 00:02:17,919
+far and maybe I will not get it
+
+47
+00:02:17,919 --> 00:02:20,319
+and I can I can I see the
+
+48
+00:02:20,319 --> 00:02:22,479
+other part of this no oh my
+
+49
+00:02:22,479 --> 00:02:26,460
+but this this is too hard first let's
+
+50
+00:02:26,460 --> 00:02:28,800
+pull it i think i should pull it
+
+51
+00:02:28,800 --> 00:02:31,819
+pull it go a little bit
+
+52
+00:02:31,819 --> 00:02:34,099
+further so i can find the other part
+
+53
+00:02:34,099 --> 00:02:36,599
+of this cover okay i should i should
+
+54
+00:02:36,599 --> 00:02:39,219
+get it now sp2 right
+
+55
+00:02:41,300 --> 00:02:44,159
+most of the rack are broken so i
+
+56
+00:02:44,159 --> 00:02:47,139
+need to fix this rack also and i
+
+57
+00:02:47,139 --> 00:02:49,680
+get i i found the other end
+
+58
+00:02:49,680 --> 00:02:53,759
+now this one is a c23 i should
+
+59
+00:02:53,759 --> 00:02:55,960
+get it now s e23 yeah
+
+60
+00:02:58,240 --> 00:03:01,599
+nice oh fast rack is connected and internet
+
+61
+00:03:01,599 --> 00:03:07,240
+is going live and currently uh 123 kbps
+
+62
+00:03:07,240 --> 00:03:07,580
+is free
+
+63
+00:03:07,580 --> 00:03:13,800
+no problem let's pick another one sb32 oh
+
+64
+00:03:13,800 --> 00:03:15,699
+i am here also no problem i can
+
+65
+00:03:15,699 --> 00:03:17,199
+do one more connection
+
+66
+00:03:17,199 --> 00:03:22,740
+is b32 where is the 32 okay this
+
+67
+00:03:22,740 --> 00:03:26,300
+one perfect plug here and i need to
+
+68
+00:03:26,300 --> 00:03:29,039
+find the other but not this one
+
+69
+00:03:29,039 --> 00:03:33,300
+buddy here it is and this one perfect
+
+70
+00:03:33,300 --> 00:03:36,580
+i get it sd2 this one is git
+
+71
+00:03:36,580 --> 00:03:40,400
+slap okay sd
+
+72
+00:03:43,759 --> 00:03:46,039
+connected oh my god i just connected to
+
+73
+00:03:46,039 --> 00:03:48,840
+cable and i have more than 5 mb
+
+74
+00:03:48,840 --> 00:03:52,099
+and net split are 140 kbps
+
+75
+00:03:52,860 --> 00:03:54,939
+so what is my upgrade area i have
+
+76
+00:03:54,939 --> 00:03:57,800
+money now here is mb is the money
+
+77
+00:03:57,800 --> 00:03:59,860
+so i can upgrade or
+
+78
+00:03:59,860 --> 00:04:03,360
+or get item using the MB or internet
+
+79
+00:04:03,360 --> 00:04:08,659
+data. So come here and what I will
+
+80
+00:04:08,659 --> 00:04:10,300
+do, let's increase
+
+81
+00:04:10,300 --> 00:04:13,680
+the grip first then okay, let's find a
+
+82
+00:04:13,680 --> 00:04:16,480
+tool that can be helped. Yeah, this wrench
+
+83
+00:04:16,480 --> 00:04:16,860
+fixes
+
+84
+00:04:16,860 --> 00:04:19,720
+broken racks. Yeah, I was looking for this.
+
+85
+00:04:19,959 --> 00:04:23,319
+Take this one also port lighting lights up
+
+86
+00:04:23,319 --> 00:04:24,860
+the port for the plug in your hand.
+
+87
+00:04:24,980 --> 00:04:27,300
+Ah, I need this if the port lights
+
+88
+00:04:27,300 --> 00:04:28,019
+up, it will be
+
+89
+00:04:29,860 --> 00:04:32,959
+have also 9 MB. So I will take
+
+90
+00:04:32,959 --> 00:04:35,720
+this grip also. knots are easier to undo.
+
+91
+00:04:35,939 --> 00:04:36,620
+Maybe there are
+
+92
+00:04:36,620 --> 00:04:39,639
+some notes in there. Okay, I will check
+
+93
+00:04:39,639 --> 00:04:41,180
+it later. I don't need this. I don't
+
+94
+00:04:41,180 --> 00:04:41,680
+have enough
+
+95
+00:04:42,240 --> 00:04:44,980
+money. I will save the money for buying
+
+96
+00:04:44,980 --> 00:04:48,879
+other things. And here what it is a
+
+97
+00:04:48,879 --> 00:04:50,939
+Oh, I already
+
+98
+00:04:50,939 --> 00:04:52,980
+get enough. Oh my god, I need this
+
+99
+00:04:52,980 --> 00:04:56,439
+update. I just find one I need to
+
+100
+00:04:56,439 --> 00:04:57,759
+go back. And what
+
+101
+00:04:57,759 --> 00:05:01,240
+is the knob maybe this one no sir
+
+102
+00:05:01,240 --> 00:05:03,199
+easier to undo okay i will take this
+
+103
+00:05:03,199 --> 00:05:04,939
+update and walking speed
+
+104
+00:05:04,939 --> 00:05:07,259
+i guess i need to faster move one
+
+105
+00:05:07,259 --> 00:05:08,879
+b two mb i have 10 mb right
+
+106
+00:05:08,879 --> 00:05:10,839
+so make to take one more grip
+
+107
+00:05:10,839 --> 00:05:16,000
+perfect now let's go so can i can
+
+108
+00:05:16,000 --> 00:05:19,319
+i fix this let's take two okay oh
+
+109
+00:05:19,319 --> 00:05:20,939
+my god i just missed one
+
+110
+00:05:21,680 --> 00:05:25,899
+okay one more perfect okay it's undone so
+
+111
+00:05:25,899 --> 00:05:29,579
+now i can take this you blue cable
+
+112
+00:05:29,579 --> 00:05:31,459
+from here take it
+
+113
+00:05:31,459 --> 00:05:36,090
+oa24 is banking.com okay i am going to
+
+114
+00:05:36,090 --> 00:05:40,721
+make a live a website i think it's
+
+115
+00:05:40,721 --> 00:05:41,300
+banking.com
+
+116
+00:05:41,300 --> 00:05:45,480
+oh yeah but oa24 right this is way
+
+117
+00:05:45,480 --> 00:05:47,939
+oh it's lighting now oh now now it
+
+118
+00:05:47,939 --> 00:05:49,259
+will be easy to find
+
+119
+00:05:50,939 --> 00:05:53,420
+it take the other part and it will
+
+120
+00:05:53,420 --> 00:05:56,720
+be go od 20 this one is here
+
+121
+00:05:56,720 --> 00:05:58,779
+bnb yeah okay perfect
+
+122
+00:05:59,420 --> 00:06:02,279
+nice two are connected also i have this
+
+123
+00:06:02,279 --> 00:06:05,459
+using this i can fix this rack
+
+124
+00:06:07,019 --> 00:06:10,019
+so one line is connected with the server
+
+125
+00:06:10,019 --> 00:06:13,839
+another server is connected let's ping it and
+
+126
+00:06:13,839 --> 00:06:14,800
+it's back
+
+127
+00:06:14,800 --> 00:06:18,300
+to online perfect oh some more rack are
+
+128
+00:06:18,300 --> 00:06:20,800
+also broken i think i should fix all
+
+129
+00:06:20,800 --> 00:06:21,459
+those fast
+
+130
+00:06:22,199 --> 00:06:25,860
+let's take this one also repair oh i
+
+131
+00:06:25,860 --> 00:06:28,660
+need to select the crossover for this and
+
+132
+00:06:28,660 --> 00:06:29,879
+done this one
+
+133
+00:06:29,879 --> 00:06:32,160
+is the server to swiss for that i
+
+134
+00:06:32,160 --> 00:06:35,160
+need what i need this one okay ping
+
+135
+00:06:35,160 --> 00:06:38,180
+yeah this server is live also
+
+136
+00:06:38,180 --> 00:06:42,600
+and here is one more are broken this
+
+137
+00:06:42,600 --> 00:06:47,860
+line perfect ping it's only online okay let's
+
+138
+00:06:47,860 --> 00:06:49,379
+go back those all
+
+139
+00:06:49,379 --> 00:06:52,819
+record perfect i think here uh here okay
+
+140
+00:06:52,819 --> 00:06:54,779
+one more here i just found i need
+
+141
+00:06:54,779 --> 00:06:55,699
+to fix this also
+
+142
+00:06:55,699 --> 00:06:59,420
+this one also fixed ping it's online now
+
+143
+00:06:59,420 --> 00:07:00,360
+let's go back
+
+144
+00:07:02,319 --> 00:07:05,240
+is there any more rack that are broken
+
+145
+00:07:05,240 --> 00:07:09,720
+yeah this one need fiber okay fiber connection
+
+146
+00:07:09,720 --> 00:07:10,060
+done
+
+147
+00:07:10,060 --> 00:07:15,180
+so is need straight ping and this one
+
+148
+00:07:15,180 --> 00:07:15,980
+is online
+
+149
+00:07:18,439 --> 00:07:23,339
+nice any more broken rack here no no
+
+150
+00:07:23,339 --> 00:07:27,139
+more broken rack i fix all those broken
+
+151
+00:07:27,139 --> 00:07:28,420
+racks now one more
+
+152
+00:07:30,360 --> 00:07:33,079
+this also fix this one need fiber connection
+
+153
+00:07:33,079 --> 00:07:38,120
+done ping nice now now now let's collect
+
+154
+00:07:38,120 --> 00:07:38,879
+some more
+
+155
+00:07:38,879 --> 00:07:42,500
+cable and connect with the racks this one
+
+156
+00:07:42,500 --> 00:07:47,180
+is unter or uber it's winter oe 32
+
+157
+00:07:47,180 --> 00:07:48,879
+right okay i can i will
+
+158
+00:07:48,879 --> 00:07:53,959
+find it out here we touch to oe
+
+159
+00:07:53,959 --> 00:07:56,839
+o b o e yeah i get it
+
+160
+00:07:56,839 --> 00:08:01,300
+let's plug it here and what is the
+
+161
+00:08:01,300 --> 00:08:01,899
+other part
+
+162
+00:08:01,899 --> 00:08:06,040
+here here o a nine where is the
+
+163
+00:08:06,040 --> 00:08:09,120
+way okay it will be go here perfect
+
+164
+00:08:09,120 --> 00:08:11,939
+and is it connected properly no
+
+165
+00:08:11,939 --> 00:08:14,920
+maybe i did it wrong okay it would
+
+166
+00:08:14,920 --> 00:08:17,160
+be good 20 yes i did a wrong
+
+167
+00:08:17,160 --> 00:08:20,300
+connection okay no problem i just
+
+168
+00:08:20,300 --> 00:08:23,240
+fixed it 50 mb i have now and
+
+169
+00:08:23,240 --> 00:08:27,220
+spread are 195 kbps a linear rate is
+
+170
+00:08:27,220 --> 00:08:29,100
+ready to buy oh i i need to
+
+171
+00:08:29,100 --> 00:08:29,379
+buy
+
+172
+00:08:29,379 --> 00:08:32,402
+something here is a to-do list in top
+
+173
+00:08:32,402 --> 00:08:35,424
+left corner so linear range where is the
+
+174
+00:08:35,424 --> 00:08:36,179
+linear range
+
+175
+00:08:36,179 --> 00:08:40,720
+okay not this one okay linear rate yeah
+
+176
+00:08:40,720 --> 00:08:43,860
+i found the linear rate every cable send
+
+177
+00:08:43,860 --> 00:08:44,779
+more data yeah
+
+178
+00:08:44,779 --> 00:08:47,779
+okay if it send more data then i
+
+179
+00:08:47,779 --> 00:08:49,940
+will get more money i should take this
+
+180
+00:08:49,940 --> 00:08:52,299
+one also and i have 25
+
+181
+00:08:52,299 --> 00:08:57,299
+what can i do buy uh knot spray
+
+182
+00:08:57,299 --> 00:09:00,700
+uh what it can do help you to
+
+183
+00:09:00,700 --> 00:09:03,519
+spot knots cable scenario i will take
+
+184
+00:09:03,519 --> 00:09:10,240
+this jump let's take jump also once fix
+
+185
+00:09:10,240 --> 00:09:12,759
+broken racks and panels i think i should
+
+186
+00:09:12,759 --> 00:09:13,539
+update this
+
+187
+00:09:13,539 --> 00:09:16,539
+okay why is this special washer for maybe
+
+188
+00:09:16,539 --> 00:09:20,200
+to clean the dust yeah maybe i i
+
+189
+00:09:20,200 --> 00:09:21,000
+will clean the
+
+190
+00:09:21,000 --> 00:09:23,679
+dust using this if there are any uh
+
+191
+00:09:23,679 --> 00:09:26,460
+walking speed okay moving faster will be helpful
+
+192
+00:09:26,460 --> 00:09:26,700
+but
+
+193
+00:09:26,700 --> 00:09:28,399
+i don't have enough money for this let's
+
+194
+00:09:28,399 --> 00:09:31,419
+go okay i need to pick some more
+
+195
+00:09:31,419 --> 00:09:31,879
+cables
+
+196
+00:09:33,519 --> 00:09:35,740
+well which one should i pick i should
+
+197
+00:09:35,740 --> 00:09:40,299
+pick from here take this and go here
+
+198
+00:09:40,299 --> 00:09:40,820
+to
+
+199
+00:09:40,820 --> 00:09:44,240
+okay not here let's go here so i
+
+200
+00:09:44,240 --> 00:09:46,879
+can see the full cable okay can you
+
+201
+00:09:46,879 --> 00:09:47,399
+see this
+
+202
+00:09:47,399 --> 00:09:51,840
+okay this one is de 32 oh how
+
+203
+00:09:51,840 --> 00:09:56,559
+is d uh s3 is i2 l s2
+
+204
+00:09:56,559 --> 00:09:59,919
+is e2 h oh i i will get
+
+205
+00:09:59,919 --> 00:10:00,220
+it
+
+206
+00:10:01,059 --> 00:10:06,259
+in s2 yeah this would be here somewhere
+
+207
+00:10:06,259 --> 00:10:09,080
+else yeah i see the d this one
+
+208
+00:10:09,080 --> 00:10:11,200
+is the guardian okay
+
+209
+00:10:11,200 --> 00:10:15,120
+the guardian is it a new portal de
+
+210
+00:10:15,120 --> 00:10:19,440
+32 okay this one okay it's on glowing
+
+211
+00:10:19,440 --> 00:10:21,320
+here let's put it here
+
+212
+00:10:21,320 --> 00:10:23,139
+and what is the other part i should
+
+213
+00:10:23,139 --> 00:10:28,240
+get it oh here here it is no
+
+214
+00:10:28,240 --> 00:10:29,820
+no not this one oh my god
+
+215
+00:10:30,220 --> 00:10:32,700
+lose it no it should be that okay
+
+216
+00:10:32,700 --> 00:10:35,399
+i get it dc 22 new york times
+
+217
+00:10:35,399 --> 00:10:36,980
+so i need to connect this with new
+
+218
+00:10:36,980 --> 00:10:40,440
+work time then people can watch the news
+
+219
+00:10:40,440 --> 00:10:44,559
+or read the newspaper yeah perfect this one
+
+220
+00:10:44,559 --> 00:10:45,200
+is connected
+
+221
+00:10:45,200 --> 00:10:48,919
+new work times and five cable connected total
+
+222
+00:10:48,919 --> 00:10:52,080
+and i have 22 mbb so let's go
+
+223
+00:10:52,080 --> 00:10:53,639
+and buy something
+
+224
+00:10:53,639 --> 00:10:55,759
+those area oh my god i see those
+
+225
+00:10:55,759 --> 00:10:58,159
+area too dirty maybe i need to clean
+
+226
+00:10:58,159 --> 00:11:00,320
+those using the pressure
+
+227
+00:11:00,320 --> 00:11:06,320
+washer i think and what did i get
+
+228
+00:11:06,320 --> 00:11:08,399
+here this one is the pressure washer so
+
+229
+00:11:08,399 --> 00:11:09,899
+clean this up first i
+
+230
+00:11:09,899 --> 00:11:11,919
+think then net is i will get more
+
+231
+00:11:11,919 --> 00:11:15,059
+net data speed i think yeah let's clean
+
+232
+00:11:15,059 --> 00:11:17,179
+all so i get more data
+
+233
+00:11:17,179 --> 00:11:21,548
+spread faster and I can call back my
+
+234
+00:11:21,548 --> 00:11:22,639
+ex-girlfriend again
+
+235
+00:11:31,820 --> 00:11:34,639
+there's some more fuel left is there any
+
+236
+00:11:34,639 --> 00:11:38,159
+dust here yeah let's clean this area
+
+237
+00:11:38,159 --> 00:11:43,779
+also clean yeah this is perfectly clean and
+
+238
+00:11:43,779 --> 00:11:45,639
+some more hair also
+
+239
+00:11:59,360 --> 00:12:00,399
+nice
+
+240
+00:12:16,480 --> 00:12:18,379
+Here's some more fuel dust.
+
+241
+00:12:52,779 --> 00:12:55,919
+Okay this area is perfectly cleaned I think
+
+242
+00:12:55,919 --> 00:12:58,059
+no dust here so I will go for
+
+243
+00:12:58,059 --> 00:12:58,539
+the another
+
+244
+00:12:58,539 --> 00:13:02,000
+area here I found some more dust that
+
+245
+00:13:02,000 --> 00:13:03,879
+I need to clean so my data center
+
+246
+00:13:03,879 --> 00:13:05,740
+get faster and
+
+247
+00:13:05,740 --> 00:13:10,879
+produce more MB and increase the speed also
+
+248
+00:13:10,879 --> 00:13:14,019
+kbps currently is 695 kbps
+
+249
+00:13:35,919 --> 00:13:40,220
+any dust behind this yeah I found some
+
+250
+00:13:40,220 --> 00:13:40,580
+here
+
+251
+00:14:10,919 --> 00:14:13,580
+okay this area is fully clean now so
+
+252
+00:14:13,580 --> 00:14:16,740
+let's go for another okay this one maybe
+
+253
+00:14:16,740 --> 00:14:17,139
+i already
+
+254
+00:14:17,139 --> 00:14:19,460
+clean no i need to clean this up
+
+255
+00:15:12,480 --> 00:15:15,500
+So I just cleaned the whole area I
+
+256
+00:15:15,500 --> 00:15:19,559
+think using this pressure gun I hope
+
+257
+00:15:19,639 --> 00:15:21,580
+so so i will just put it here
+
+258
+00:15:21,580 --> 00:15:24,679
+i don't need it for now and what
+
+259
+00:15:24,679 --> 00:15:26,460
+i will do i will go for some
+
+260
+00:15:26,460 --> 00:15:29,519
+more upgrade from here let's open this and
+
+261
+00:15:29,519 --> 00:15:32,639
+what it can do carry more flag i
+
+262
+00:15:32,639 --> 00:15:34,340
+think i can carry some
+
+263
+00:15:34,340 --> 00:15:37,360
+more i will take this and grip let's
+
+264
+00:15:37,360 --> 00:15:39,799
+buy some more grip and is there any
+
+265
+00:15:39,799 --> 00:15:41,460
+automation tool that i
+
+266
+00:15:42,039 --> 00:15:45,100
+can be helpful for me let's pick this
+
+267
+00:15:45,100 --> 00:15:47,200
+and show the server you need i think
+
+268
+00:15:47,200 --> 00:15:48,019
+i should take this
+
+269
+00:15:49,639 --> 00:15:52,700
+The server also pressure speed I will upgrade
+
+270
+00:15:52,700 --> 00:15:53,139
+it later.
+
+271
+00:15:54,419 --> 00:15:56,779
+And what is the water mission.
+
+272
+00:15:57,200 --> 00:16:00,580
+Those are all the tools and port lighting.
+
+273
+00:16:01,500 --> 00:16:03,559
+I should take one more upgrade also pressure
+
+274
+00:16:03,559 --> 00:16:03,860
+washer.
+
+275
+00:16:04,200 --> 00:16:07,019
+I have money for this and line rate.
+
+276
+00:16:07,399 --> 00:16:09,580
+Now if we cable send more data yes
+
+277
+00:16:09,580 --> 00:16:15,100
+more update this full tower and rose pay
+
+278
+00:16:15,100 --> 00:16:15,440
+more.
+
+279
+00:16:15,860 --> 00:16:16,539
+Okay.
+
+280
+00:16:16,720 --> 00:16:17,899
+I will take this.
+
+281
+00:16:19,639 --> 00:16:22,899
+i see a cooler option here okay what
+
+282
+00:16:22,899 --> 00:16:23,559
+is the cooler
+
+283
+00:16:26,720 --> 00:16:29,820
+oh automation i oh my god i need
+
+284
+00:16:29,820 --> 00:16:35,240
+this automation but it's too expensive now 474
+
+285
+00:16:35,240 --> 00:16:36,799
+mb i don't have
+
+286
+00:16:36,799 --> 00:16:39,980
+those much money so i need to flag
+
+287
+00:16:39,980 --> 00:16:44,519
+some more cables cable hook what is this
+
+288
+00:16:44,519 --> 00:16:45,720
+it is cable and
+
+289
+00:16:45,720 --> 00:16:48,080
+ports from further away i think i should
+
+290
+00:16:48,080 --> 00:16:50,860
+take this i have mba enough uh walking
+
+291
+00:16:50,860 --> 00:16:51,580
+face i should
+
+292
+00:16:51,580 --> 00:16:56,440
+move faster um fewer knots of the heave
+
+293
+00:16:56,440 --> 00:16:58,080
+i think i should take this one also
+
+294
+00:16:58,080 --> 00:16:59,500
+steady hand update one
+
+295
+00:16:59,500 --> 00:17:03,539
+more speed also cable hook one okay i
+
+296
+00:17:03,539 --> 00:17:06,819
+don't have money so cable hook about two
+
+297
+00:17:06,819 --> 00:17:07,940
+minute no problem
+
+298
+00:17:07,940 --> 00:17:11,259
+first before that take one more cable from
+
+299
+00:17:11,259 --> 00:17:17,099
+here it says steve stui id35 oh oh
+
+300
+00:17:17,099 --> 00:17:18,220
+my god the rack is
+
+301
+00:17:18,220 --> 00:17:21,519
+now glowing this upgrade is good so but
+
+302
+00:17:21,519 --> 00:17:22,859
+i need to go a little bit further
+
+303
+00:17:22,859 --> 00:17:24,559
+so i can see the other end
+
+304
+00:17:24,559 --> 00:17:27,980
+of this cable so let's go a little
+
+305
+00:17:27,980 --> 00:17:32,039
+bit more can i see the yeah i
+
+306
+00:17:32,039 --> 00:17:33,599
+see that this part also can i take
+
+307
+00:17:33,599 --> 00:17:36,680
+oh i can take those both path at
+
+308
+00:17:36,680 --> 00:17:40,420
+once yes this this one is good okay
+
+309
+00:17:40,420 --> 00:17:41,000
+let's go
+
+310
+00:17:44,400 --> 00:17:48,400
+from here ib is 26 okay and you
+
+311
+00:17:48,400 --> 00:17:51,099
+will go here buddy let's connect and this
+
+312
+00:17:51,099 --> 00:17:52,119
+one is id 35
+
+313
+00:17:52,119 --> 00:17:56,420
+but it's yeah here perfect connected and in
+
+314
+00:17:56,420 --> 00:18:00,599
+80 speed art 784 kbps now okay i'll
+
+315
+00:18:00,599 --> 00:18:01,559
+take some more
+
+316
+00:18:01,559 --> 00:18:04,920
+cable from here this one okay let's go
+
+317
+00:18:04,920 --> 00:18:10,240
+a little bit far can i see yeah
+
+318
+00:18:10,240 --> 00:18:11,859
+i can see the other part
+
+319
+00:18:11,859 --> 00:18:14,660
+now pick this one also but i need
+
+320
+00:18:14,660 --> 00:18:19,500
+to go md25 temon do okay why is
+
+321
+00:18:19,500 --> 00:18:21,119
+the md25 oh the rack is
+
+322
+00:18:21,119 --> 00:18:23,500
+glowing now it's getting easy to find oh
+
+323
+00:18:23,500 --> 00:18:25,059
+my god i just need to connect this
+
+324
+00:18:25,059 --> 00:18:26,660
+one maybe i forget it or
+
+325
+00:18:27,400 --> 00:18:30,160
+somehow okay no problem i will do it
+
+326
+00:18:30,160 --> 00:18:34,839
+first let's connect this and m831 yes you
+
+327
+00:18:34,839 --> 00:18:35,440
+will go here
+
+328
+00:18:35,440 --> 00:18:39,940
+and i need to pick this okay what
+
+329
+00:18:39,940 --> 00:18:42,660
+is the other end uh it should be
+
+330
+00:18:42,660 --> 00:18:45,059
+oh it already connected oh mc
+
+331
+00:18:45,059 --> 00:18:49,700
+this is ebra where is the mc 38
+
+332
+00:18:49,700 --> 00:18:53,319
+oh this rack is broken so i need
+
+333
+00:18:53,319 --> 00:18:56,359
+to fix it first okay let's make
+
+334
+00:18:56,660 --> 00:19:00,460
+online need fiber take the fiber perfect this
+
+335
+00:19:00,460 --> 00:19:05,000
+one need straight take this and ping perfect
+
+336
+00:19:05,000 --> 00:19:05,420
+it's
+
+337
+00:19:05,420 --> 00:19:07,420
+online now so now i can connect it
+
+338
+00:19:07,420 --> 00:19:10,599
+take the cable it will be go 38
+
+339
+00:19:10,599 --> 00:19:17,420
+perfect nice and i have 122 mb
+
+340
+00:19:17,859 --> 00:19:19,799
+so for the automation i need more than
+
+341
+00:19:19,799 --> 00:19:22,460
+400 okay can i can i take this
+
+342
+00:19:22,460 --> 00:19:24,660
+no okay those cables are
+
+343
+00:19:26,660 --> 00:19:30,279
+Facebook oh it's not actually Facebook it's fake
+
+344
+00:19:30,279 --> 00:19:33,660
+book okay okay this is untangled I need
+
+345
+00:19:33,660 --> 00:19:34,279
+to do this
+
+346
+00:19:34,279 --> 00:19:39,539
+oh my god one two perfect and can
+
+347
+00:19:39,539 --> 00:19:40,960
+I pick the other end I think I
+
+348
+00:19:40,960 --> 00:19:42,140
+should take this one also
+
+349
+00:19:42,140 --> 00:19:45,099
+so it will be easy to add where
+
+350
+00:19:45,099 --> 00:19:47,420
+is my rack which rack should I use
+
+351
+00:19:47,420 --> 00:19:52,980
+it's it it's it 8025 what is 8025
+
+352
+00:19:52,980 --> 00:19:58,440
+oh i found it here 8025 we will
+
+353
+00:19:58,440 --> 00:20:01,059
+be go here buddy and the next part
+
+354
+00:20:01,059 --> 00:20:03,059
+will be go pick book yeah
+
+355
+00:20:03,759 --> 00:20:07,319
+the Fakebook is connected the internet is
+
+356
+00:20:07,319 --> 00:20:11,960
+stored you everybody now you can chat using
+
+357
+00:20:11,960 --> 00:20:12,500
+Fakebook
+
+358
+00:20:13,400 --> 00:20:15,700
+so I'll go but I need to I
+
+359
+00:20:15,700 --> 00:20:23,279
+need to I need to somehow restore connection
+
+360
+00:20:23,279 --> 00:20:23,859
+for
+
+361
+00:20:26,019 --> 00:20:28,299
+I need to come out and restore connection
+
+362
+00:20:28,299 --> 00:20:31,599
+for snapchat or whatsapp otherwise I can't do
+
+363
+00:20:31,599 --> 00:20:31,740
+a
+
+364
+00:20:31,740 --> 00:20:34,114
+video with my ex-girlfriend I think I need
+
+365
+00:20:34,114 --> 00:20:36,489
+to find it this one is telegram yeah
+
+366
+00:20:36,489 --> 00:20:37,380
+I just found
+
+367
+00:20:37,380 --> 00:20:42,960
+telegram bc32 okay you will go here buddy
+
+368
+00:20:42,960 --> 00:20:46,880
+and what is the other part here it
+
+369
+00:20:46,880 --> 00:20:52,579
+is and bb22 okay bb22
+
+370
+00:20:55,460 --> 00:20:59,319
+it'll be go here now connected properly and
+
+371
+00:20:59,319 --> 00:21:01,579
+take one more cable from here but i
+
+372
+00:21:01,579 --> 00:21:01,859
+need to
+
+373
+00:21:01,859 --> 00:21:05,619
+Find the other part. Yeah, I need to
+
+374
+00:21:05,619 --> 00:21:07,720
+untangle it fast one
+
+375
+00:21:08,779 --> 00:21:10,619
+Who oh my god, it's done
+
+376
+00:21:11,940 --> 00:21:14,420
+Where is the head this one could be
+
+377
+00:21:14,420 --> 00:21:16,619
+a I just get it. Yeah, is it
+
+378
+00:21:16,619 --> 00:21:17,619
+the perfect one? Yes
+
+379
+00:21:17,619 --> 00:21:21,039
+This one is a gradient color. Oh, Jiminy
+
+380
+00:21:21,039 --> 00:21:24,059
+are this seven. I just find the AI
+
+381
+00:21:24,059 --> 00:21:24,440
+here
+
+382
+00:21:25,519 --> 00:21:28,339
+Jiminy, but the name is not correct here
+
+383
+00:21:28,339 --> 00:21:31,500
+so no problem i hope so it's gmini
+
+384
+00:21:31,500 --> 00:21:33,839
+and what is the rack yeah i found
+
+385
+00:21:33,839 --> 00:21:36,839
+it i have 232 mb now
+
+386
+00:21:37,599 --> 00:21:40,640
+let's put it here and this one will
+
+387
+00:21:40,640 --> 00:21:41,980
+be connected with the cloud
+
+388
+00:21:41,980 --> 00:21:45,200
+yes gmini is online now you can chat
+
+389
+00:21:45,200 --> 00:21:46,140
+with ai bot now
+
+390
+00:21:49,839 --> 00:21:52,720
+connect cables yes i will connect cables no
+
+391
+00:21:52,720 --> 00:21:55,339
+problem with that this one will be not
+
+392
+00:21:55,339 --> 00:21:55,940
+available
+
+393
+00:21:55,940 --> 00:21:58,920
+take this one a lotion oh my god
+
+394
+00:21:58,920 --> 00:22:04,400
+it's actually notion i think pt25 where is
+
+395
+00:22:04,400 --> 00:22:05,359
+the pt25
+
+396
+00:22:07,440 --> 00:22:10,079
+not here maybe the other side
+
+397
+00:22:15,019 --> 00:22:18,519
+first let's come here where is the okay
+
+398
+00:22:18,519 --> 00:22:19,960
+i need to go a little bit far
+
+399
+00:22:22,279 --> 00:22:25,259
+can i can i see the okay maybe
+
+400
+00:22:25,259 --> 00:22:29,319
+is this where is the other part yeah
+
+401
+00:22:29,319 --> 00:22:29,880
+let's
+
+402
+00:22:30,900 --> 00:22:33,819
+pick it also it will be easy and
+
+403
+00:22:33,819 --> 00:22:37,579
+i found the ea36 rack yes this one
+
+404
+00:22:40,240 --> 00:22:43,680
+put it here this one will be connected
+
+405
+00:22:43,680 --> 00:22:44,440
+with the lotion
+
+406
+00:22:46,319 --> 00:22:50,403
+yes done and now it is 3d is
+
+407
+00:22:50,403 --> 00:22:54,487
+1.46 mbps oh my god i am just
+
+408
+00:22:54,487 --> 00:22:57,039
+restored how much i restore
+
+409
+00:22:57,039 --> 00:23:00,599
+actually zero percent still not even one percent
+
+410
+00:23:00,599 --> 00:23:03,380
+i was working really hard okay let's see
+
+411
+00:23:03,380 --> 00:23:04,400
+and let's
+
+412
+00:23:04,400 --> 00:23:06,859
+see and do some more good upgrade here
+
+413
+00:23:06,859 --> 00:23:09,900
+those uh i will do some okay less
+
+414
+00:23:09,900 --> 00:23:11,500
+expensive upgrade for now
+
+415
+00:23:11,500 --> 00:23:14,880
+walking pace I can do it and place
+
+416
+00:23:14,880 --> 00:23:18,519
+for not okay not this one 195 right
+
+417
+00:23:18,519 --> 00:23:21,500
+boat
+
+418
+00:23:21,500 --> 00:23:23,480
+lighting oh my god this one is expensive
+
+419
+00:23:23,480 --> 00:23:27,299
+and this one is fuller right down oh
+
+420
+00:23:27,299 --> 00:23:27,440
+my
+
+421
+00:23:27,440 --> 00:23:29,839
+god I think I should need this I
+
+422
+00:23:29,839 --> 00:23:31,539
+need to pull down the rack if this
+
+423
+00:23:31,539 --> 00:23:32,240
+drag are
+
+424
+00:23:32,240 --> 00:23:35,099
+getting hot then the net connection will be
+
+425
+00:23:35,099 --> 00:23:39,319
+slow so I should add a rack here
+
+426
+00:23:39,319 --> 00:23:39,480
+I
+
+427
+00:23:39,480 --> 00:23:40,819
+think oh my god for that I need
+
+428
+00:23:40,819 --> 00:23:44,180
+to pick that I just forget it I
+
+429
+00:23:44,180 --> 00:23:45,740
+need to pick it from the delivery
+
+430
+00:23:45,740 --> 00:23:49,660
+point and let's use one rack here first
+
+431
+00:23:49,660 --> 00:23:57,579
+okay rotate how can I rotate this not
+
+432
+00:23:57,579 --> 00:23:58,039
+here buddy
+
+433
+00:23:58,039 --> 00:24:00,980
+you will you will rotate here like that
+
+434
+00:24:00,980 --> 00:24:05,940
+maybe I can use it like that so
+
+435
+00:24:05,940 --> 00:24:06,839
+it will cool down
+
+436
+00:24:06,839 --> 00:24:10,579
+on the full area is it okay yeah
+
+437
+00:24:10,579 --> 00:24:13,140
+I think so I should I should I
+
+438
+00:24:13,140 --> 00:24:14,099
+should put it little bit
+
+439
+00:24:14,099 --> 00:24:18,700
+more here okay now it will be okay
+
+440
+00:24:18,700 --> 00:24:21,960
+also this one is power unit I think
+
+441
+00:24:21,960 --> 00:24:22,980
+power in it I should
+
+442
+00:24:22,980 --> 00:24:26,339
+add it here so this cooler can cool
+
+443
+00:24:26,339 --> 00:24:30,599
+down the power unit also take this put
+
+444
+00:24:30,599 --> 00:24:32,420
+it here take
+
+445
+00:24:32,420 --> 00:24:36,759
+this cable put it here it's connected now
+
+446
+00:24:36,759 --> 00:24:39,599
+so this cooler will cool down all those
+
+447
+00:24:39,599 --> 00:24:40,839
+and those are some
+
+448
+00:24:40,839 --> 00:24:44,740
+broken can i fix this broken wall of
+
+449
+00:24:44,740 --> 00:24:47,039
+wire no i i can't do this now
+
+450
+00:24:47,039 --> 00:24:50,299
+so let's go back and pick one
+
+451
+00:24:50,299 --> 00:24:54,839
+more cable this one is zinc td24 oh
+
+452
+00:24:54,839 --> 00:24:58,720
+where is the td24 okay before go to
+
+453
+00:24:58,720 --> 00:25:01,259
+the td24 what i will do
+
+454
+00:25:03,440 --> 00:25:09,559
+to untangle this first one two perfect untangle
+
+455
+00:25:09,559 --> 00:25:09,980
+done
+
+456
+00:25:12,740 --> 00:25:14,920
+okay maybe i should get the other part
+
+457
+00:25:14,920 --> 00:25:17,660
+now oh my god it's still not enough
+
+458
+00:25:17,660 --> 00:25:19,599
+but okay let's find here
+
+459
+00:25:19,599 --> 00:25:26,240
+let's go now it should now i should
+
+460
+00:25:26,240 --> 00:25:30,099
+find it yeah it's still not oh i
+
+461
+00:25:30,099 --> 00:25:31,920
+get it i get it but not not
+
+462
+00:25:32,420 --> 00:25:36,180
+this one not you oh I can I
+
+463
+00:25:36,180 --> 00:25:38,859
+can take this why can't I let's take
+
+464
+00:25:38,859 --> 00:25:39,859
+ah perfect
+
+465
+00:25:41,420 --> 00:25:44,940
+and the other part is here take this
+
+466
+00:25:44,940 --> 00:25:48,660
+I get two of them TD 24 is
+
+467
+00:25:48,660 --> 00:25:50,000
+here yeah
+
+468
+00:25:50,859 --> 00:25:53,200
+connected 24 and this one will be go
+
+469
+00:25:53,200 --> 00:25:57,779
+to the M's X what is actually I
+
+470
+00:25:57,779 --> 00:25:58,259
+don't know
+
+471
+00:25:59,680 --> 00:26:03,220
+and is there more cables that are I
+
+472
+00:26:03,220 --> 00:26:11,299
+need to add okay not this one
+
+473
+00:26:15,680 --> 00:26:18,680
+okay I have 325 I think I should
+
+474
+00:26:18,680 --> 00:26:20,279
+do some more upgrade but before that I
+
+475
+00:26:20,279 --> 00:26:21,099
+get one more
+
+476
+00:26:21,099 --> 00:26:23,940
+cable here i can easily add it this
+
+477
+00:26:23,940 --> 00:26:28,019
+one is 80 27 and take this one
+
+478
+00:26:28,019 --> 00:26:31,079
+so ab9 right
+
+479
+00:26:31,740 --> 00:26:34,339
+what is the a should be beside this
+
+480
+00:26:34,339 --> 00:26:34,819
+pillar
+
+481
+00:26:37,619 --> 00:26:39,180
+yes i found it
+
+482
+00:26:43,039 --> 00:26:44,900
+nice perfectly connected
+
+483
+00:26:47,140 --> 00:26:50,340
+where should i put it here perfect this
+
+484
+00:26:50,340 --> 00:26:53,539
+one also online so now my net speed
+
+485
+00:26:53,539 --> 00:26:54,740
+is 1.67 mbps
+
+486
+00:26:55,440 --> 00:26:57,799
+i should do some more upgrades
+
+487
+00:27:06,359 --> 00:27:09,799
+let's see what we have and okay more
+
+488
+00:27:09,799 --> 00:27:14,099
+cooler racks so i i should buy some
+
+489
+00:27:14,099 --> 00:27:14,400
+more
+
+490
+00:27:14,900 --> 00:27:18,660
+rack color barbie put that this is seems
+
+491
+00:27:18,660 --> 00:27:22,700
+interesting hip rack pull several cable at once
+
+492
+00:27:22,700 --> 00:27:23,119
+so
+
+493
+00:27:23,119 --> 00:27:25,660
+i think it will be help me to
+
+494
+00:27:25,660 --> 00:27:28,720
+pull cable from the file let's take this
+
+495
+00:27:28,720 --> 00:27:31,400
+and okay perfect i just take
+
+496
+00:27:31,400 --> 00:27:36,119
+this one okay let's see what it can
+
+497
+00:27:36,119 --> 00:27:41,519
+do use it here oh my god so
+
+498
+00:27:41,519 --> 00:27:43,640
+now it will be easy to take
+
+499
+00:27:45,220 --> 00:27:49,460
+let's get some more cable from all of
+
+500
+00:27:49,460 --> 00:27:50,119
+the sides
+
+501
+00:27:55,119 --> 00:28:00,460
+perfect yeah now i can easily take the
+
+502
+00:28:00,460 --> 00:28:04,920
+cable okay this part this part also ac
+
+503
+00:28:04,920 --> 00:28:05,519
+30 right
+
+504
+00:28:06,119 --> 00:28:09,880
+okay a is near this nail here yeah
+
+505
+00:28:09,880 --> 00:28:13,640
+i found it is tick tock or tick
+
+506
+00:28:13,640 --> 00:28:15,720
+tock okay let's connect the
+
+507
+00:28:15,720 --> 00:28:19,039
+tick tock first here and other one will
+
+508
+00:28:19,039 --> 00:28:22,759
+be connected with his big book yeah it
+
+509
+00:28:22,759 --> 00:28:24,579
+perfect
+
+510
+00:28:24,579 --> 00:28:28,880
+is connected and let's go take one more
+
+511
+00:28:28,880 --> 00:28:34,519
+here okay i should okay let's see and
+
+512
+00:28:34,519 --> 00:28:35,400
+i don't want
+
+513
+00:28:35,519 --> 00:28:38,759
+to pick it I just want to okay
+
+514
+00:28:38,759 --> 00:28:43,299
+get some more cable from this cable file
+
+515
+00:28:43,299 --> 00:28:44,339
+also so I can easily
+
+516
+00:28:44,339 --> 00:28:48,440
+pick ah here is one here let's untangle
+
+517
+00:28:48,440 --> 00:28:52,440
+this first okay I just miss one second
+
+518
+00:28:52,440 --> 00:28:53,180
+time I will
+
+519
+00:28:53,180 --> 00:28:56,160
+not going to miss okay let's pick this
+
+520
+00:28:56,160 --> 00:28:58,480
+one this one also this one is set
+
+521
+00:28:58,480 --> 00:29:00,680
+gpt r824 so
+
+522
+00:29:00,680 --> 00:29:04,400
+ChatGPT also down okay don't worry guys
+
+523
+00:29:04,400 --> 00:29:07,079
+i will make it live so you can
+
+524
+00:29:07,079 --> 00:29:09,900
+chat with ai any help
+
+525
+00:29:11,240 --> 00:29:12,779
+okay this one
+
+526
+00:29:14,920 --> 00:29:17,599
+put it here and this one will be
+
+527
+00:29:17,599 --> 00:29:20,759
+go jimini the ChatGPT is connected with
+
+528
+00:29:20,759 --> 00:29:22,539
+jimini what the heck
+
+529
+00:29:23,279 --> 00:29:24,880
+they are going oh no not this one
+
+530
+00:29:24,880 --> 00:29:27,940
+oh my this okay okay maybe i picked
+
+531
+00:29:27,940 --> 00:29:30,000
+the wrong cable okay put it
+
+532
+00:29:31,519 --> 00:29:34,119
+I should pick this one this one is
+
+533
+00:29:34,119 --> 00:29:35,799
+my god this one is ChatGPT it
+
+534
+00:29:35,799 --> 00:29:36,559
+should be connected
+
+535
+00:29:36,559 --> 00:29:39,539
+with this cable is okay I don't pick
+
+536
+00:29:39,539 --> 00:29:43,079
+the wrong one put it here but it's
+
+537
+00:29:43,079 --> 00:29:44,240
+not working somehow
+
+538
+00:29:44,240 --> 00:29:46,500
+why it's not working did I put it
+
+539
+00:29:46,500 --> 00:29:49,220
+in the wrong oh yes this is what
+
+540
+00:29:49,220 --> 00:29:51,339
+happened okay now perfect
+
+541
+00:29:51,339 --> 00:29:54,380
+ChatGPT is connected with the gmini now
+
+542
+00:29:54,380 --> 00:29:55,519
+you can chat with the both
+
+543
+00:29:58,220 --> 00:30:02,180
+and 275 i need to connect some more
+
+544
+00:30:04,039 --> 00:30:07,599
+let's take this cable also this part also
+
+545
+00:30:07,599 --> 00:30:11,720
+apple music yes time to make it online
+
+546
+00:30:11,720 --> 00:30:13,259
+apple music so
+
+547
+00:30:13,259 --> 00:30:17,599
+I can listen song and enjoy our life
+
+548
+00:30:17,599 --> 00:30:25,000
+Apple music what is the Apple music what
+
+549
+00:30:25,000 --> 00:30:28,119
+is the wreck okay why it's not glowing
+
+550
+00:30:28,119 --> 00:30:30,559
+it should be glow oh I found the
+
+551
+00:30:30,559 --> 00:30:31,039
+a line
+
+552
+00:30:31,039 --> 00:30:33,480
+up here it should be near here yes
+
+553
+00:30:33,480 --> 00:30:39,660
+I get it okay a 18 will go
+
+554
+00:30:39,660 --> 00:30:41,619
+here plug it
+
+555
+00:30:43,259 --> 00:30:48,099
+it with oh my god it's Spotify Apple
+
+556
+00:30:48,099 --> 00:30:50,099
+music is connected with the Spotify
+
+557
+00:30:50,099 --> 00:30:56,640
+server somehow Apple using Spotify song maybe okay
+
+558
+00:30:56,640 --> 00:30:58,099
+let's take this one this one
+
+559
+00:30:58,099 --> 00:31:01,140
+also YouTube live now I need to go
+
+560
+00:31:01,140 --> 00:31:03,920
+to make it live YouTube live so I
+
+561
+00:31:03,920 --> 00:31:04,359
+can do
+
+562
+00:31:04,359 --> 00:31:09,788
+live gaming also yes put it here and
+
+563
+00:31:09,788 --> 00:31:13,859
+it's live now 1.87 mbps spread
+
+564
+00:31:16,460 --> 00:31:19,180
+connect cable okay done let's take one more
+
+565
+00:31:19,180 --> 00:31:21,220
+from here i think i need to buy
+
+566
+00:31:21,220 --> 00:31:23,180
+some more air cooler so
+
+567
+00:31:23,180 --> 00:31:25,619
+all right get cooled i only buy one
+
+568
+00:31:25,619 --> 00:31:28,079
+till now i should buy some more but
+
+569
+00:31:28,079 --> 00:31:29,339
+i don't have enough money
+
+570
+00:31:29,339 --> 00:31:32,200
+for this so i need to do some
+
+571
+00:31:32,200 --> 00:31:36,319
+more work here connect here this one will
+
+572
+00:31:36,319 --> 00:31:37,779
+be connected here
+
+573
+00:31:37,779 --> 00:31:42,039
+perfect it's online now 435 oh i i
+
+574
+00:31:42,039 --> 00:31:44,759
+can buy the automation now i can buy
+
+575
+00:31:44,759 --> 00:31:46,259
+this i have enough money
+
+576
+00:31:46,259 --> 00:31:48,740
+just before that let's connect one more server
+
+577
+00:31:48,740 --> 00:31:51,319
+rack so i get some more money no
+
+578
+00:31:51,319 --> 00:31:52,519
+problem i am
+
+579
+00:31:52,519 --> 00:31:57,319
+little bit greedy for money it's okay everyone
+
+580
+00:31:57,319 --> 00:32:01,339
+is greedy at some point less or more
+
+581
+00:32:01,339 --> 00:32:03,380
+let's
+
+582
+00:32:04,160 --> 00:32:07,940
+pick this one okay put it here okay
+
+583
+00:32:07,940 --> 00:32:09,819
+this one jeans is live i have now
+
+584
+00:32:09,819 --> 00:32:10,799
+more than 400
+
+585
+00:32:12,039 --> 00:32:15,140
+mbps let's go for the automation guys
+
+586
+00:32:17,240 --> 00:32:19,960
+i heard the upgrade john oh i found
+
+587
+00:32:19,960 --> 00:32:23,480
+it here 2 mbps now speed is increased
+
+588
+00:32:24,720 --> 00:32:27,779
+let's okay this one is the shop and
+
+589
+00:32:27,779 --> 00:32:32,059
+where is the automation yeah automation automation yeah
+
+590
+00:32:32,059 --> 00:32:32,519
+i get
+
+591
+00:32:32,519 --> 00:32:35,980
+it 474 mb let's take this one go
+
+592
+00:32:35,980 --> 00:32:37,980
+back i want to use this fast i
+
+593
+00:32:37,980 --> 00:32:41,440
+want to check this okay where i
+
+594
+00:32:41,440 --> 00:32:44,299
+put it i think i should put it
+
+595
+00:32:44,299 --> 00:32:49,779
+here for now oh this is good so
+
+596
+00:32:49,779 --> 00:32:53,059
+i can i can take the cable from
+
+597
+00:32:53,059 --> 00:32:55,920
+here put it here and the cable will
+
+598
+00:32:55,920 --> 00:32:58,420
+come from the top and we will adjust
+
+599
+00:32:58,420 --> 00:33:00,339
+with the rack i think i
+
+600
+00:33:00,339 --> 00:33:02,579
+hope so it will work like that i
+
+601
+00:33:02,579 --> 00:33:05,200
+actually don't know how it will work let's
+
+602
+00:33:05,200 --> 00:33:07,559
+put one here hit the
+
+603
+00:33:07,559 --> 00:33:09,259
+Okay, I need to feed it here so
+
+604
+00:33:09,259 --> 00:33:12,359
+I can give three one is gone.
+
+605
+00:33:13,299 --> 00:33:15,000
+Let's add another one.
+
+606
+00:33:15,740 --> 00:33:17,460
+Let's pick another one.
+
+607
+00:33:17,660 --> 00:33:19,599
+Okay, I add three I can add maybe
+
+608
+00:33:19,599 --> 00:33:20,839
+more than yes.
+
+609
+00:33:21,579 --> 00:33:23,259
+Okay, I can add more than three.
+
+610
+00:33:23,440 --> 00:33:26,799
+So what it did it send the cable
+
+611
+00:33:26,799 --> 00:33:28,680
+right where the cable is going.
+
+612
+00:33:29,880 --> 00:33:32,059
+Oh, the cable is here.
+
+613
+00:33:32,400 --> 00:33:34,160
+Okay, but before that I want to see
+
+614
+00:33:34,160 --> 00:33:34,940
+where it's going.
+
+615
+00:33:38,079 --> 00:33:41,000
+okay that is the cable let's come here
+
+616
+00:33:41,000 --> 00:33:41,980
+oh
+
+617
+00:33:44,279 --> 00:33:48,619
+where did it go did i lost the
+
+618
+00:33:48,619 --> 00:33:51,980
+cable oh my god lots of cable in
+
+619
+00:33:51,980 --> 00:33:54,339
+here maybe here
+
+620
+00:33:57,099 --> 00:34:00,920
+yes one cable is connected here oh i
+
+621
+00:34:00,920 --> 00:34:03,599
+just found one cable is connected here and
+
+622
+00:34:03,599 --> 00:34:04,440
+this is the
+
+623
+00:34:04,940 --> 00:34:08,840
+other part is coming oh this automation machine
+
+624
+00:34:08,840 --> 00:34:11,199
+can connect one part of the cable
+
+625
+00:34:11,199 --> 00:34:14,300
+with one rack and other part i need
+
+626
+00:34:14,300 --> 00:34:17,039
+to connect manually ah now i understand how
+
+627
+00:34:17,039 --> 00:34:17,559
+it worked
+
+628
+00:34:18,980 --> 00:34:21,619
+let's add it here and this one is
+
+629
+00:34:21,619 --> 00:34:23,440
+properly connected so i need to fix
+
+630
+00:34:23,440 --> 00:34:27,260
+other three okay oh my god the connection
+
+631
+00:34:27,260 --> 00:34:29,659
+can be also loose so i need to
+
+632
+00:34:29,659 --> 00:34:30,880
+fix it sometimes
+
+633
+00:34:30,880 --> 00:34:34,320
+games. Yes, there are one more cable, it
+
+634
+00:34:34,320 --> 00:34:36,900
+will be go to the GitHub or GitHub.
+
+635
+00:34:37,440 --> 00:34:38,239
+Okay, let's
+
+636
+00:34:38,239 --> 00:34:42,420
+use it here. Okay, this connection is stored.
+
+637
+00:34:42,699 --> 00:34:45,460
+I think I should add a air cooler
+
+638
+00:34:45,460 --> 00:34:46,099
+here also.
+
+639
+00:34:49,139 --> 00:34:52,940
+yeah this one will be go oh
+
+640
+00:34:56,420 --> 00:35:00,960
+here e te 16 right perfect and i
+
+641
+00:35:00,960 --> 00:35:03,239
+found some dust here also behind this yeah
+
+642
+00:35:03,239 --> 00:35:04,500
+lots of dust i think i
+
+643
+00:35:04,500 --> 00:35:07,780
+should clean this otherwise the net speed will
+
+644
+00:35:07,780 --> 00:35:08,579
+be slowed down
+
+645
+00:35:14,460 --> 00:35:17,960
+yeah here here should be my pressure gun
+
+646
+00:35:17,960 --> 00:35:21,360
+water pressure gun okay let's pick this
+
+647
+00:35:21,360 --> 00:35:25,340
+and clean the area fast and i don't
+
+648
+00:35:25,340 --> 00:35:27,440
+want the native space go slow
+
+649
+00:35:43,420 --> 00:35:47,699
+perfect nice this area is clean and is
+
+650
+00:35:47,699 --> 00:35:51,000
+there any more dust here nearby no let's
+
+651
+00:35:51,000 --> 00:35:51,699
+find it
+
+652
+00:35:51,699 --> 00:35:55,719
+out here i think there are no dust
+
+653
+00:35:55,719 --> 00:35:58,260
+some some here okay little bit dust here
+
+654
+00:35:58,260 --> 00:35:58,619
+also
+
+655
+00:36:26,519 --> 00:36:29,320
+oxone licorice
+
+656
+00:36:29,320 --> 00:36:31,900
+this cut
+
+657
+00:36:56,219 --> 00:36:59,639
+okay perfect i clean up the dust and
+
+658
+00:36:59,639 --> 00:37:02,760
+now oh my god i just complete one
+
+659
+00:37:02,760 --> 00:37:04,059
+percent one percent of
+
+660
+00:37:04,059 --> 00:37:06,679
+the internet is restored let's go for the
+
+661
+00:37:06,679 --> 00:37:10,219
+upgrade i have one gb where is the
+
+662
+00:37:10,219 --> 00:37:12,320
+fan i think i will add
+
+663
+00:37:12,320 --> 00:37:16,840
+this yes let's take this and cool down
+
+664
+00:37:16,840 --> 00:37:19,500
+the rack first okay did i add one
+
+665
+00:37:19,500 --> 00:37:23,179
+here no i don't add any
+
+666
+00:37:23,179 --> 00:37:26,719
+of here but did i connect some cables
+
+667
+00:37:26,719 --> 00:37:29,380
+here one cable only or not this i
+
+668
+00:37:29,380 --> 00:37:30,360
+will find the
+
+669
+00:37:31,500 --> 00:37:35,519
+area where i collected where i connected lots
+
+670
+00:37:35,519 --> 00:37:39,539
+of cables yes here is a here should
+
+671
+00:37:39,539 --> 00:37:40,360
+i add one
+
+672
+00:37:42,320 --> 00:37:44,920
+Okay, is it is it will be cover
+
+673
+00:37:44,920 --> 00:37:45,860
+whole area?
+
+674
+00:37:46,119 --> 00:37:48,440
+Yes, I think it will be okay and
+
+675
+00:37:48,440 --> 00:37:49,639
+take this one also.
+
+676
+00:37:50,239 --> 00:37:51,760
+I should put it here.
+
+677
+00:37:57,280 --> 00:37:59,340
+Okay, take the cable.
+
+678
+00:38:00,679 --> 00:38:01,619
+Connect here.
+
+679
+00:38:03,119 --> 00:38:03,699
+Perfect.
+
+680
+00:38:04,659 --> 00:38:06,840
+Also, take the cable.
+
+681
+00:38:08,179 --> 00:38:09,039
+Connect here.
+
+682
+00:38:09,179 --> 00:38:10,320
+Okay, why can I connect it?
+
+683
+00:38:13,179 --> 00:38:15,559
+perfectly connected and this rack will be cooled
+
+684
+00:38:15,559 --> 00:38:18,039
+and i will get more data speed
+
+685
+00:38:19,159 --> 00:38:22,039
+uh lots of more rack area here i
+
+686
+00:38:22,039 --> 00:38:23,800
+need to put on everything but what is
+
+687
+00:38:23,800 --> 00:38:25,340
+my automation area okay
+
+688
+00:38:26,059 --> 00:38:28,539
+i need to put some cable in it
+
+689
+00:38:28,539 --> 00:38:32,519
+before that okay i can do it let's
+
+690
+00:38:32,519 --> 00:38:34,199
+pick this one you will go here
+
+691
+00:38:34,199 --> 00:38:39,599
+buddy uh one more also and one more
+
+692
+00:38:39,599 --> 00:38:43,920
+also go here yes perfect
+
+693
+00:38:47,260 --> 00:38:50,539
+can i now fix this i was trying
+
+694
+00:38:50,539 --> 00:38:52,500
+to fix this before oh now now it's
+
+695
+00:38:52,500 --> 00:38:53,940
+work i can fix this cable
+
+696
+00:38:56,679 --> 00:39:01,300
+one two three ah this wall is fixed
+
+697
+00:39:01,300 --> 00:39:04,260
+and here one more fix this one also
+
+698
+00:39:04,260 --> 00:39:05,179
+this one
+
+699
+00:39:05,179 --> 00:39:08,980
+three yeah this two area is fixed and
+
+700
+00:39:08,980 --> 00:39:12,059
+is there any other broken and this is
+
+701
+00:39:12,059 --> 00:39:13,920
+connected perfect
+
+702
+00:39:18,579 --> 00:39:22,599
+no oh what is this oh is it
+
+703
+00:39:22,599 --> 00:39:25,440
+a robot yeah maybe this robot can help
+
+704
+00:39:25,440 --> 00:39:26,320
+me to connect the
+
+705
+00:39:27,239 --> 00:39:30,139
+internet cable okay let's fix this robot first
+
+706
+00:39:30,139 --> 00:39:32,639
+it will be really a great help if
+
+707
+00:39:32,639 --> 00:39:33,500
+he if he can
+
+708
+00:39:33,500 --> 00:39:37,659
+fix the cable for me let's go and
+
+709
+00:39:37,659 --> 00:39:42,219
+oh is it your courier oh how 100
+
+710
+00:39:42,219 --> 00:39:45,179
+starts so this robot is going
+
+711
+00:39:46,130 --> 00:39:48,960
+okay did do you can you can you
+
+712
+00:39:48,960 --> 00:39:52,300
+keep this cable please please please buddy do
+
+713
+00:39:52,300 --> 00:39:53,739
+it for me oh my god
+
+714
+00:39:54,519 --> 00:39:58,179
+where are you going okay let him go
+
+715
+00:39:58,179 --> 00:40:01,139
+i need to connect those first this one
+
+716
+00:40:01,139 --> 00:40:02,360
+is fan one tv
+
+717
+00:40:03,500 --> 00:40:07,380
+fast TV connection connected one more cable here
+
+718
+00:40:07,380 --> 00:40:11,679
+this one is TD 12. Okay, put it
+
+719
+00:40:11,679 --> 00:40:11,940
+here.
+
+720
+00:40:12,280 --> 00:40:17,300
+Okay, those are restored and anymore. Oh, oh,
+
+721
+00:40:17,880 --> 00:40:20,739
+he take a cable. He take a cable
+
+722
+00:40:20,739 --> 00:40:21,179
+and what
+
+723
+00:40:21,179 --> 00:40:23,900
+he will do. Oh, he connect to one
+
+724
+00:40:23,900 --> 00:40:27,159
+hair. Can you connect one hair also? Let's
+
+725
+00:40:27,159 --> 00:40:27,579
+do it buddy.
+
+726
+00:40:27,579 --> 00:40:30,619
+oh my god he's his connect his first
+
+727
+00:40:30,619 --> 00:40:32,960
+cable i think it's a good help um
+
+728
+00:40:32,960 --> 00:40:34,539
+but although he's
+
+729
+00:40:34,539 --> 00:40:36,760
+little bit slow but it's okay for me
+
+730
+00:40:36,760 --> 00:40:39,539
+it's better than nothing but take one more
+
+731
+00:40:39,539 --> 00:40:41,039
+cable one here i
+
+732
+00:40:41,039 --> 00:40:43,260
+need to go to google docs so it's
+
+733
+00:40:43,260 --> 00:40:48,559
+time to make google docs online pb14 oh
+
+734
+00:40:48,559 --> 00:40:49,639
+i get it here okay
+
+735
+00:40:49,639 --> 00:40:52,000
+before that okay let's put it here i
+
+736
+00:40:52,000 --> 00:40:54,579
+need to do the automation work also
+
+737
+00:40:55,800 --> 00:41:00,699
+this is micro salt okay let's untag this
+
+738
+00:41:00,699 --> 00:41:01,179
+first
+
+739
+00:41:03,400 --> 00:41:07,820
+untangle complete and okay can i increase the
+
+740
+00:41:07,820 --> 00:41:10,179
+capacity it can only hold three
+
+741
+00:41:12,239 --> 00:41:15,260
+maybe from the upload i will find something
+
+742
+00:41:17,880 --> 00:41:22,719
+take one perfect and also i will what
+
+743
+00:41:22,719 --> 00:41:27,039
+i will do i will okay get some
+
+744
+00:41:27,039 --> 00:41:28,119
+more cables
+
+745
+00:41:35,699 --> 00:41:36,340
+perfect
+
+746
+00:41:38,679 --> 00:41:42,840
+from here also i should get some more
+
+747
+00:41:42,840 --> 00:41:47,079
+oil of cable perfect
+
+748
+00:41:49,760 --> 00:41:52,920
+yes it's okay now uh i can buy
+
+749
+00:41:52,920 --> 00:41:55,219
+more automation maybe i have lots of money
+
+750
+00:41:55,219 --> 00:41:56,960
+if i have two automation
+
+751
+00:41:58,119 --> 00:42:02,087
+put six at a time i think okay
+
+752
+00:42:02,087 --> 00:42:06,056
+let's try my god the price are also
+
+753
+00:42:06,056 --> 00:42:08,039
+increased 1.25 gb now
+
+754
+00:42:08,039 --> 00:42:10,199
+but no problem i will take this
+
+755
+00:42:12,219 --> 00:42:15,840
+okay here it is pick this one and
+
+756
+00:42:15,840 --> 00:42:18,239
+where should i put it i think i
+
+757
+00:42:18,239 --> 00:42:19,179
+should put it here
+
+758
+00:42:21,039 --> 00:42:26,019
+oh did i get it yeah three number
+
+759
+00:42:26,019 --> 00:42:29,900
+three i'll put it here and using this
+
+760
+00:42:29,900 --> 00:42:31,699
+first get some more cable
+
+761
+00:42:39,559 --> 00:42:41,280
+yes from here also
+
+762
+00:43:03,039 --> 00:43:06,219
+now i have lots of cable oh my
+
+763
+00:43:06,219 --> 00:43:08,880
+god i can put five right one okay
+
+764
+00:43:08,880 --> 00:43:10,219
+untangle this first
+
+765
+00:43:12,860 --> 00:43:18,239
+one okay done and one more one two
+
+766
+00:43:18,239 --> 00:43:22,659
+complete any more cable yeah perfect now take
+
+767
+00:43:22,659 --> 00:43:23,219
+one more
+
+768
+00:43:23,219 --> 00:43:26,460
+add it here one more cable add it
+
+769
+00:43:26,460 --> 00:43:30,800
+here one more cable add it here one
+
+770
+00:43:30,800 --> 00:43:32,519
+more can i pick one more
+
+771
+00:43:32,519 --> 00:43:37,760
+yes can i add yeah let's pick not
+
+772
+00:43:37,760 --> 00:43:42,840
+you buddy take this add it here take
+
+773
+00:43:42,840 --> 00:43:43,500
+this
+
+774
+00:43:44,440 --> 00:43:47,260
+five add it here yes perfect now all
+
+775
+00:43:47,260 --> 00:43:50,320
+are added here and can i add this
+
+776
+00:43:50,320 --> 00:43:55,099
+yes i can go be here one
+
+777
+00:43:55,099 --> 00:44:05,480
+two three four and five yes perfect now
+
+778
+00:44:05,480 --> 00:44:08,920
+all the cable are on that way yes
+
+779
+00:44:08,920 --> 00:44:10,460
+now i need to go to
+
+780
+00:44:10,460 --> 00:44:14,860
+google okay google are also down and i
+
+781
+00:44:14,860 --> 00:44:17,760
+need to so make online the google also
+
+782
+00:44:17,760 --> 00:44:20,579
+cd32 so cd32
+
+783
+00:44:20,579 --> 00:44:25,500
+to should be here yes i found it
+
+784
+00:44:25,500 --> 00:44:29,460
+let's make the google online one will go
+
+785
+00:44:29,460 --> 00:44:30,699
+here google will be
+
+786
+00:44:30,699 --> 00:44:34,219
+connect to the g fail it will go
+
+787
+00:44:34,219 --> 00:44:40,039
+here and the automation are currently added lots
+
+788
+00:44:40,039 --> 00:44:40,760
+of more
+
+789
+00:44:40,760 --> 00:44:43,320
+cable to those racks i need to be
+
+790
+00:44:43,320 --> 00:44:45,639
+just do 50 of work rest of 50
+
+791
+00:44:45,639 --> 00:44:48,039
+work i need to do manually myself
+
+792
+00:44:48,679 --> 00:44:51,019
+and okay a loose connection here maybe yeah
+
+793
+00:44:51,019 --> 00:44:53,920
+i just found a loose connection take this
+
+794
+00:44:53,920 --> 00:44:55,179
+cable okay
+
+795
+00:44:55,940 --> 00:45:00,599
+add it here one more cable here pick
+
+796
+00:45:00,599 --> 00:45:06,500
+it up sa4 sa4 sa4 where is sa4
+
+797
+00:45:06,500 --> 00:45:10,219
+uh heritage go here okay all
+
+798
+00:45:10,219 --> 00:45:11,940
+all the all the cable are connected here
+
+799
+00:45:11,940 --> 00:45:14,019
+is there any cooler for this i think
+
+800
+00:45:14,019 --> 00:45:15,139
+i should add one more
+
+801
+00:45:15,139 --> 00:45:19,019
+cooler here also here are lots of few
+
+802
+00:45:19,019 --> 00:45:21,159
+more cable i need to connect this one
+
+803
+00:45:21,159 --> 00:45:22,980
+will be oh google drive
+
+804
+00:45:22,980 --> 00:45:26,679
+is disconnected and the rack also destroyed my
+
+805
+00:45:26,679 --> 00:45:29,159
+god this is very important fix this fast
+
+806
+00:45:29,159 --> 00:45:30,320
+google drive
+
+807
+00:45:31,280 --> 00:45:37,079
+take this ping yeah google drive is now
+
+808
+00:45:37,079 --> 00:45:41,320
+live so take this and connect here
+
+809
+00:45:43,199 --> 00:45:47,440
+perfect this one will be lotion lotion will
+
+810
+00:45:47,440 --> 00:45:50,519
+be go here pd 20 perfect
+
+811
+00:45:52,179 --> 00:45:56,079
+more cables here also let's take this one
+
+812
+00:45:56,079 --> 00:46:00,940
+asf youtube tv okay where is the other
+
+813
+00:46:00,940 --> 00:46:01,340
+part okay
+
+814
+00:46:01,340 --> 00:46:03,199
+i will take it later first take this
+
+815
+00:46:03,199 --> 00:46:07,860
+one hp right but why why don't
+
+816
+00:46:09,440 --> 00:46:13,639
+okay let's put it here no problem oh
+
+817
+00:46:13,639 --> 00:46:15,780
+this one is a different cable from other
+
+818
+00:46:15,780 --> 00:46:16,340
+where okay
+
+819
+00:46:16,340 --> 00:46:19,460
+no problem take this one and the rack
+
+820
+00:46:19,460 --> 00:46:22,460
+is flowing now ebay is live you can
+
+821
+00:46:22,460 --> 00:46:23,539
+do online shopping guys
+
+822
+00:46:23,539 --> 00:46:28,119
+go and shop okay where is the head
+
+823
+00:46:28,119 --> 00:46:32,239
+of this cable oh maybe this one uh
+
+824
+00:46:32,239 --> 00:46:34,159
+paypal paypal where is the
+
+825
+00:46:34,159 --> 00:46:40,340
+people yeah this one is nb35 let's connect
+
+826
+00:46:40,340 --> 00:46:42,820
+it with nb35 this one is properly connected
+
+827
+00:46:42,820 --> 00:46:45,679
+this one let's take this apple pay yeah
+
+828
+00:46:45,679 --> 00:46:48,440
+now apple pay and ebay both are live
+
+829
+00:46:48,440 --> 00:46:49,239
+so you can
+
+830
+00:46:49,239 --> 00:46:53,079
+use the apple pay for the payment what
+
+831
+00:46:53,079 --> 00:46:56,000
+is the other part of this why can't
+
+832
+00:46:56,000 --> 00:46:57,019
+i see this one
+
+833
+00:47:00,280 --> 00:47:03,079
+right i think i should clean this up
+
+834
+00:47:03,079 --> 00:47:08,260
+first spain hb 27 right uh where is
+
+835
+00:47:08,260 --> 00:47:09,619
+hb 27
+
+836
+00:47:11,900 --> 00:47:13,800
+oh i i found it
+
+837
+00:47:15,820 --> 00:47:23,119
+here it is okay HP 27 perfect it
+
+838
+00:47:23,119 --> 00:47:27,400
+will be go with YouTube TV okay now
+
+839
+00:47:27,400 --> 00:47:29,460
+it's okay and lots
+
+840
+00:47:29,460 --> 00:47:34,559
+of more cable here primo TV okay Amazon
+
+841
+00:47:34,559 --> 00:47:38,820
+Prime also live take this one Apple music
+
+842
+00:47:38,820 --> 00:47:40,780
+connect
+
+843
+00:47:40,780 --> 00:47:45,059
+to that all the cable from this pack
+
+844
+00:47:45,059 --> 00:47:53,280
+is connected also take this minecraft minecraft server
+
+845
+00:47:53,280 --> 00:47:59,059
+is live now what is this cable or
+
+846
+00:47:59,059 --> 00:48:03,300
+okay it's just here what is the head
+
+847
+00:48:03,300 --> 00:48:05,260
+I don't I find
+
+848
+00:48:05,260 --> 00:48:09,000
+it here no problem this one is one
+
+849
+00:48:09,000 --> 00:48:14,059
+drive okay one drive also need to be
+
+850
+00:48:14,059 --> 00:48:14,960
+connected but before
+
+851
+00:48:14,960 --> 00:48:16,639
+that let's put it here i don't want
+
+852
+00:48:16,639 --> 00:48:18,480
+to use it for now but i can
+
+853
+00:48:18,480 --> 00:48:20,099
+throw it in the automation
+
+854
+00:48:22,820 --> 00:48:24,059
+just go here buddy
+
+855
+00:48:27,019 --> 00:48:30,179
+oh one rack is broken here i just
+
+856
+00:48:30,179 --> 00:48:33,420
+found this one okay connection is loose let's
+
+857
+00:48:33,420 --> 00:48:34,199
+fix the connection
+
+858
+00:48:35,260 --> 00:48:40,076
+and i have 4.4 gb and 8.43 mbps
+
+859
+00:48:40,076 --> 00:48:44,893
+the internet speed are getting faster now how
+
+860
+00:48:44,893 --> 00:48:46,699
+much i just
+
+861
+00:48:46,699 --> 00:48:50,835
+did oh i did two percent two percent
+
+862
+00:48:50,835 --> 00:48:54,971
+of the internet is restored 4.2 gb so
+
+863
+00:48:54,971 --> 00:48:57,039
+i think i should
+
+864
+00:48:57,039 --> 00:49:00,619
+take some one more okay i will take
+
+865
+00:49:00,619 --> 00:49:04,179
+one more this but i think i should
+
+866
+00:49:04,179 --> 00:49:05,460
+buy the cooler also
+
+867
+00:49:05,460 --> 00:49:08,619
+okay i have cooler and one more this
+
+868
+00:49:08,619 --> 00:49:10,800
+take this one first then i will also
+
+869
+00:49:10,800 --> 00:49:12,139
+add one more cooler
+
+870
+00:49:12,139 --> 00:49:15,480
+i actually i need some more cooler for
+
+871
+00:49:15,480 --> 00:49:16,500
+all of the tracks
+
+872
+00:49:18,800 --> 00:49:24,019
+okay i should add one here nice now
+
+873
+00:49:24,019 --> 00:49:25,360
+how much it can hold five
+
+874
+00:49:26,920 --> 00:49:29,519
+okay let's let's give give it a five
+
+875
+00:49:29,519 --> 00:49:34,619
+wire first so get out here
+
+876
+00:49:36,159 --> 00:49:37,340
+you also
+
+877
+00:49:39,300 --> 00:49:42,159
+you also some more okay it will be
+
+878
+00:49:42,159 --> 00:49:44,699
+okay for now let's go back take this
+
+879
+00:49:44,699 --> 00:49:46,099
+one put it here
+
+880
+00:49:46,500 --> 00:49:48,980
+this one also put it here oh i
+
+881
+00:49:48,980 --> 00:49:50,340
+need to untangle this first
+
+882
+00:49:51,780 --> 00:49:55,159
+one two complete you go here
+
+883
+00:49:57,159 --> 00:50:00,800
+this one take this red one also
+
+884
+00:50:06,400 --> 00:50:09,400
+can i take more okay it's five enough
+
+885
+00:50:09,400 --> 00:50:11,860
+for now and what i will do
+
+886
+00:50:12,860 --> 00:50:15,420
+oh my god this one is lost connection
+
+887
+00:50:15,420 --> 00:50:18,980
+fix it oh i i need to take
+
+888
+00:50:18,980 --> 00:50:19,320
+my
+
+889
+00:50:21,039 --> 00:50:24,239
+cooling fan right here is the it where
+
+890
+00:50:24,239 --> 00:50:24,679
+is it
+
+891
+00:50:26,440 --> 00:50:29,320
+okay air cooler i get it and i
+
+892
+00:50:29,320 --> 00:50:31,179
+should add a one more air cooler here
+
+893
+00:50:31,179 --> 00:50:33,639
+okay it will be perfect from
+
+894
+00:50:33,639 --> 00:50:37,579
+here also this let's just take the power
+
+895
+00:50:37,579 --> 00:50:40,579
+station and put it here so it it
+
+896
+00:50:40,579 --> 00:50:41,539
+will be also cooled down
+
+897
+00:50:42,380 --> 00:50:45,460
+with the racks okay let's plug
+
+898
+00:50:47,539 --> 00:50:52,059
+okay plug it here also the power cable
+
+899
+00:50:52,059 --> 00:50:54,239
+what is the power cable yeah here it
+
+900
+00:50:54,239 --> 00:50:54,519
+is
+
+901
+00:50:56,360 --> 00:51:00,000
+okay plug it here and also let's fix
+
+902
+00:51:00,000 --> 00:51:00,699
+this wall
+
+903
+00:51:02,699 --> 00:51:06,820
+this one is one two three oh this
+
+904
+00:51:06,820 --> 00:51:08,440
+one is fixed one more here
+
+905
+00:51:10,860 --> 00:51:13,519
+fixed fixed nice
+
+906
+00:51:16,219 --> 00:51:18,860
+no i need to connect all of those
+
+907
+00:51:18,860 --> 00:51:24,000
+this one is kd9 yeah so we go
+
+908
+00:51:24,000 --> 00:51:24,340
+here
+
+909
+00:51:25,639 --> 00:51:30,260
+and this one is geforce now kc 35
+
+910
+00:51:30,260 --> 00:51:34,699
+here it will be go this one is
+
+911
+00:51:34,699 --> 00:51:36,639
+polygon a league right
+
+912
+00:51:39,280 --> 00:51:42,639
+here okay is it done oh i connect
+
+913
+00:51:42,639 --> 00:51:44,400
+all the cable from here here here a
+
+914
+00:51:44,400 --> 00:51:45,039
+few more left
+
+915
+00:51:45,619 --> 00:51:49,159
+let's take this oh this is this this
+
+916
+00:51:49,159 --> 00:51:52,500
+one is not okay maybe maybe it mistakenly
+
+917
+00:51:52,500 --> 00:51:53,039
+come here
+
+918
+00:51:54,340 --> 00:51:59,780
+put it okay before that let's let's connect
+
+919
+00:51:59,780 --> 00:52:02,599
+the cable first so i just clean the
+
+920
+00:52:02,599 --> 00:52:03,199
+area this
+
+921
+00:52:03,199 --> 00:52:04,800
+one is connected with that oh maybe this
+
+922
+00:52:04,800 --> 00:52:07,639
+is not a unnecessary cable i needed it
+
+923
+00:52:07,639 --> 00:52:09,139
+okay let's
+
+924
+00:52:09,139 --> 00:52:11,460
+put it here this is one xbox store
+
+925
+00:52:11,460 --> 00:52:16,739
+yeah this one is still id 29 yeah
+
+926
+00:52:16,739 --> 00:52:18,000
+you will be go here
+
+927
+00:52:18,719 --> 00:52:22,000
+perfect all cable are properly managed here i
+
+928
+00:52:22,000 --> 00:52:22,739
+think so
+
+929
+00:52:25,159 --> 00:52:28,559
+and let's add this cable also in the
+
+930
+00:52:28,559 --> 00:52:33,179
+automation tool it will go here okay let's
+
+931
+00:52:33,179 --> 00:52:34,000
+take some more
+
+932
+00:52:34,000 --> 00:52:34,840
+cable first
+
+933
+00:52:39,039 --> 00:52:41,460
+perfect i need to i need to make
+
+934
+00:52:41,460 --> 00:52:44,179
+i have more cable
+
+935
+00:52:46,360 --> 00:52:51,840
+perfect all cable are here take this cable
+
+936
+00:52:51,840 --> 00:52:55,239
+and put it here take some more cable
+
+937
+00:52:55,239 --> 00:52:55,980
+put it here
+
+938
+00:53:05,340 --> 00:53:09,179
+done one more tool here also it's a
+
+939
+00:53:09,179 --> 00:53:14,679
+more cable oh I need to undo that
+
+940
+00:53:14,679 --> 00:53:15,800
+note also
+
+941
+00:53:27,940 --> 00:53:29,260
+untangle from where
+
+942
+00:53:51,400 --> 00:53:53,820
+one more hair and here should be one
+
+943
+00:53:53,820 --> 00:53:56,820
+more automation tool oh one rack is broken
+
+944
+00:53:56,820 --> 00:53:57,059
+maybe
+
+945
+00:53:57,059 --> 00:54:01,840
+the connection goes is this one more automation
+
+946
+00:54:01,840 --> 00:54:03,860
+tool here let's pick
+
+947
+00:54:06,920 --> 00:54:11,860
+why can i pick this work now we'll
+
+948
+00:54:11,860 --> 00:54:16,300
+go here one more here okay undo no
+
+949
+00:54:16,300 --> 00:54:18,360
+undo i need to untangle this
+
+950
+00:54:19,380 --> 00:54:21,480
+one two perfect
+
+951
+00:54:23,619 --> 00:54:27,280
+you'll go here buddy one more also there's
+
+952
+00:54:27,280 --> 00:54:30,219
+lots of knots here
+
+953
+00:54:32,960 --> 00:54:35,900
+perfect maybe it should be go now two
+
+954
+00:54:35,900 --> 00:54:40,019
+pick one more put it here
+
+955
+00:55:18,780 --> 00:55:20,179
+so
+
+956
+00:55:20,179 --> 00:55:23,260
+loose cable heat racks oh my god rack
+
+957
+00:55:23,260 --> 00:55:25,820
+are hitting because the table are loose i
+
+958
+00:55:25,820 --> 00:55:26,920
+need to fix the
+
+959
+00:55:26,920 --> 00:55:30,559
+cable where is the cable where is racks
+
+960
+00:55:30,559 --> 00:55:34,480
+have a loose cable oh those i need
+
+961
+00:55:34,480 --> 00:55:35,820
+to connect the
+
+962
+00:55:35,820 --> 00:55:40,300
+connect this also otherwise if he'll it will
+
+963
+00:55:40,300 --> 00:55:43,480
+be slow down my racks and it will
+
+964
+00:55:43,480 --> 00:55:44,280
+be go down
+
+965
+00:55:44,280 --> 00:55:47,619
+so this is the game span let's add
+
+966
+00:55:47,619 --> 00:55:51,280
+it here any more loose cables from here
+
+967
+00:55:51,280 --> 00:55:53,360
+oh some more here
+
+968
+00:55:53,360 --> 00:55:58,000
+this one is true id 33 let's add
+
+969
+00:55:58,000 --> 00:56:02,539
+it here one more here fork knife j8
+
+970
+00:56:02,539 --> 00:56:04,940
+2 right j8 2 it will be go
+
+971
+00:56:04,940 --> 00:56:08,739
+here okay now all the cable are properly
+
+972
+00:56:08,739 --> 00:56:14,619
+connected here perfect let's check some other racks
+
+973
+00:56:14,619 --> 00:56:14,920
+area
+
+974
+00:56:14,920 --> 00:56:18,659
+also those should be also okay before that
+
+975
+00:56:18,659 --> 00:56:22,400
+let's add some more cables you will go
+
+976
+00:56:22,400 --> 00:56:22,760
+here
+
+977
+00:56:24,119 --> 00:56:26,460
+i can add now 10
+
+978
+00:56:29,119 --> 00:56:31,099
+okay untangle this
+
+979
+00:56:34,400 --> 00:56:40,539
+perfect take the cable put it here some
+
+980
+00:56:40,539 --> 00:56:42,380
+more cable from here also
+
+981
+00:56:47,199 --> 00:56:49,820
+okay let's go go and check
+
+982
+00:56:51,719 --> 00:56:54,360
+oh here's lots of cable i don't need
+
+983
+00:56:54,360 --> 00:56:57,820
+to properly connect with that uh door dish
+
+984
+00:56:57,820 --> 00:57:00,260
+will be go here
+
+985
+00:57:01,300 --> 00:57:05,320
+this one is OC for Google map oh
+
+986
+00:57:05,320 --> 00:57:09,980
+Google Maps should be online yeah perfect this
+
+987
+00:57:09,980 --> 00:57:14,739
+one is Google Drive connected with the Google
+
+988
+00:57:14,739 --> 00:57:16,619
+Drive this one will be connected
+
+989
+00:57:16,619 --> 00:57:20,099
+with the Google Drive also connect with that
+
+990
+00:57:20,099 --> 00:57:22,760
+this one will be connect with my
+
+991
+00:57:22,760 --> 00:57:26,739
+this one PE this one will be connected
+
+992
+00:57:26,739 --> 00:57:29,639
+with lotion where is the lotion here it
+
+993
+00:57:31,199 --> 00:57:34,260
+oh some more cowls here it will be
+
+994
+00:57:34,260 --> 00:57:38,400
+also connected with the lotion perfect this one
+
+995
+00:57:38,400 --> 00:57:39,019
+will be connected
+
+996
+00:57:39,019 --> 00:57:43,940
+with the pe3 we'll go here oh all
+
+997
+00:57:43,940 --> 00:57:46,500
+are connected now i think oh some here
+
+998
+00:57:46,500 --> 00:57:48,739
+also let's pick this
+
+999
+00:57:48,739 --> 00:57:51,199
+and a 16 apple pay will be connected
+
+1000
+00:57:51,199 --> 00:57:55,440
+with apple pay yeah and a 16 this
+
+1001
+00:57:55,440 --> 00:57:56,619
+one take this
+
+1002
+00:57:56,619 --> 00:58:02,440
+aliexpress it will be connected with aliexpress some
+
+1003
+00:58:02,440 --> 00:58:06,099
+more where is the head okay let's go
+
+1004
+00:58:06,099 --> 00:58:07,179
+back and
+
+1005
+00:58:07,639 --> 00:58:10,260
+see this one
+
+1006
+00:58:14,019 --> 00:58:16,619
+did i connect this in in the wrong
+
+1007
+00:58:16,619 --> 00:58:19,039
+place yeah it will be go here yes
+
+1008
+00:58:19,039 --> 00:58:21,139
+now it's okay i did some
+
+1009
+00:58:21,139 --> 00:58:23,360
+miss connection with this one also i think
+
+1010
+00:58:23,360 --> 00:58:26,099
+this one will be go three mc3 the
+
+1011
+00:58:26,099 --> 00:58:27,519
+ebay perfect now
+
+1012
+00:58:30,320 --> 00:58:32,880
+um okay now all are okay in this
+
+1013
+00:58:32,880 --> 00:58:34,719
+area but i think i should add a
+
+1014
+00:58:34,719 --> 00:58:37,039
+oh here here already have a cooler
+
+1015
+00:58:37,039 --> 00:58:39,000
+so i don't need to add any cooler
+
+1016
+00:58:39,000 --> 00:58:42,079
+here and lots of cable here also and
+
+1017
+00:58:42,079 --> 00:58:43,619
+let's connect all the cable
+
+1018
+00:58:43,619 --> 00:58:46,480
+from here this one will be go git
+
+1019
+00:58:46,480 --> 00:58:52,920
+slab 37 this one will be connected to
+
+1020
+00:58:52,920 --> 00:58:57,260
+sa 16 connected this one
+
+1021
+00:58:57,260 --> 00:59:01,000
+will be connected with sc 19 yes where
+
+1022
+00:59:01,000 --> 00:59:04,679
+is sc 19 here here it is some
+
+1023
+00:59:04,679 --> 00:59:06,139
+more cables here also
+
+1024
+00:59:06,139 --> 00:59:09,400
+oh da 13 where is da 13 here
+
+1025
+00:59:09,400 --> 00:59:12,940
+it is de 21
+
+1026
+00:59:22,260 --> 00:59:26,559
+jimini will be here 5 rd5 perfect
+
+1027
+00:59:28,920 --> 00:59:33,780
+some more cables here also tiktok ac 19
+
+1028
+00:59:44,179 --> 00:59:46,559
+Monstagram, yeah.
+
+1029
+00:59:54,199 --> 00:59:57,460
+New York Times, Volbe connected with that.
+
+1030
+01:00:00,179 --> 01:00:03,039
+cnn nope db 34 yeah
+
+1031
+01:00:07,199 --> 01:00:12,320
+df24 where it is here it is this
+
+1032
+01:00:12,320 --> 01:00:17,519
+one is google cd 15. oh the bingo
+
+1033
+01:00:17,519 --> 01:00:19,199
+will be connected with google
+
+1034
+01:00:19,199 --> 01:00:27,340
+right yes let's do it yes connected all
+
+1035
+01:00:27,340 --> 01:00:30,460
+those are connected now let's go and
+
+1036
+01:00:30,460 --> 01:00:34,099
+check other also here one more premium video
+
+1037
+01:00:34,099 --> 01:00:39,619
+ec 14 ed27
+
+1038
+01:00:43,920 --> 01:00:50,860
+EC8 Primo video it's here did I complete
+
+1039
+01:00:50,860 --> 01:00:51,300
+this
+
+1040
+01:01:02,460 --> 01:01:07,219
+combo AC24 connected is all connected from here
+
+1041
+01:01:07,219 --> 01:01:09,380
+okay one more left i think
+
+1042
+01:01:09,380 --> 01:01:14,119
+a b29 will be go here nice all
+
+1043
+01:01:14,119 --> 01:01:14,780
+are connected
+
+1044
+01:01:23,940 --> 01:01:26,480
+okay two more cable here
+
+1045
+01:01:45,780 --> 01:01:48,719
+I will buy some more air cooler for
+
+1046
+01:01:48,719 --> 01:01:50,099
+all other racks.
+
+1047
+01:01:51,440 --> 01:01:53,559
+What is the shopping area?
+
+1048
+01:01:53,559 --> 01:01:57,159
+oh a cable is loose connection here okay
+
+1049
+01:01:57,159 --> 01:01:58,699
+let's fix the cable
+
+1050
+01:02:10,500 --> 01:02:14,639
+four percent world is restored i think four
+
+1051
+01:02:14,639 --> 01:02:17,000
+percent internet of this world is restored till
+
+1052
+01:02:17,000 --> 01:02:17,260
+now
+
+1053
+01:02:18,260 --> 01:02:22,460
+and i need to buy a cooler electric
+
+1054
+01:02:22,460 --> 01:02:26,780
+scooter will be faster but i don't want
+
+1055
+01:02:26,780 --> 01:02:28,119
+this now i am already
+
+1056
+01:02:28,119 --> 01:02:31,480
+walking faster i should just increase the walking
+
+1057
+01:02:31,480 --> 01:02:35,840
+speed for now uh let's try this cooling
+
+1058
+01:02:35,840 --> 01:02:36,260
+pan
+
+1059
+01:02:37,260 --> 01:02:42,360
+and one more cooler rack also power rating
+
+1060
+01:02:42,360 --> 01:02:44,179
+stronger power in it i think i should
+
+1061
+01:02:44,179 --> 01:02:46,539
+Buy the stronger power in it also
+
+1062
+01:02:48,000 --> 01:02:50,579
+Also this one those are not that expensive
+
+1063
+01:02:50,579 --> 01:02:54,000
+I can just easily buy or better upgrade
+
+1064
+01:03:02,360 --> 01:03:05,199
+So server you need yet one more upgrade
+
+1065
+01:03:05,199 --> 01:03:05,500
+here
+
+1066
+01:03:06,280 --> 01:03:09,460
+Light okay, not this for now
+
+1067
+01:03:10,480 --> 01:03:12,059
+Grape increase the grip
+
+1068
+01:03:13,199 --> 01:03:18,159
+also this one steady hands this one also
+
+1069
+01:03:18,159 --> 01:03:22,619
+okay let's take this this one also walking
+
+1070
+01:03:22,619 --> 01:03:23,019
+is pretty
+
+1071
+01:03:23,019 --> 01:03:26,159
+yeah now i did lots of new upgrade
+
+1072
+01:03:26,159 --> 01:03:30,280
+also let's pick this unit first i need
+
+1073
+01:03:30,280 --> 01:03:31,519
+to pull down the rack
+
+1074
+01:03:31,519 --> 01:03:36,239
+here i already have one so i should
+
+1075
+01:03:36,239 --> 01:03:41,619
+add one here yes i'll add one here
+
+1076
+01:03:41,619 --> 01:03:42,340
+i think
+
+1077
+01:03:42,340 --> 01:03:47,440
+let's rotate this properly it will be okay
+
+1078
+01:03:49,360 --> 01:03:53,239
+okay let's take the cable from here take
+
+1079
+01:03:53,239 --> 01:03:57,400
+the cable from here and plug it in
+
+1080
+01:03:57,400 --> 01:03:59,099
+yeah this cooler
+
+1081
+01:03:59,099 --> 01:04:02,599
+will be cool down this whole rack so
+
+1082
+01:04:02,599 --> 01:04:04,480
+let's go i show i i need some
+
+1083
+01:04:04,480 --> 01:04:07,679
+more uh now the internet
+
+1084
+01:04:07,679 --> 01:04:13,059
+connection is 15 mbps let's take this power
+
+1085
+01:04:13,059 --> 01:04:17,679
+unit here here we have already a power
+
+1086
+01:04:17,679 --> 01:04:18,099
+unit
+
+1087
+01:04:18,780 --> 01:04:21,360
+and in this all area we already have
+
+1088
+01:04:21,360 --> 01:04:23,579
+lots of power in it i think yeah
+
+1089
+01:04:23,579 --> 01:04:25,659
+so i will just put
+
+1090
+01:04:25,659 --> 01:04:29,219
+one here no problem with that okay let's
+
+1091
+01:04:29,219 --> 01:04:31,699
+take this this power unit is maybe stronger
+
+1092
+01:04:31,699 --> 01:04:32,639
+and powerful
+
+1093
+01:04:32,639 --> 01:04:40,199
+and plug in here done i have 5
+
+1094
+01:04:40,199 --> 01:04:42,280
+gb right so let's see what we can
+
+1095
+01:04:42,280 --> 01:04:45,760
+buy walking speed can be more
+
+1096
+01:04:45,760 --> 01:04:50,920
+upgrade also jump also let's buy some okay
+
+1097
+01:04:50,920 --> 01:04:55,960
+steady hand spray power oh 25 27 GB
+
+1098
+01:04:55,960 --> 01:04:57,039
+I am not going to buy
+
+1099
+01:04:57,039 --> 01:05:01,840
+this and let's fix our tools lighting for
+
+1100
+01:05:01,840 --> 01:05:05,300
+tools from tools area pressure washer I can
+
+1101
+01:05:05,300 --> 01:05:05,659
+upgrade
+
+1102
+01:05:05,659 --> 01:05:09,800
+this so for the scanner could be important
+
+1103
+01:05:09,800 --> 01:05:11,860
+but before that let's see is there anything
+
+1104
+01:05:11,860 --> 01:05:12,860
+else and
+
+1105
+01:05:12,860 --> 01:05:15,079
+those are not that expensive and i can
+
+1106
+01:05:15,079 --> 01:05:20,920
+buy the jump uh knot spray and thermal
+
+1107
+01:05:20,920 --> 01:05:23,000
+camera okay i can
+
+1108
+01:05:23,000 --> 01:05:26,820
+buy the thermal camera also a shell for
+
+1109
+01:05:26,820 --> 01:05:31,420
+your item yes let's buy a shelf jump
+
+1110
+01:05:31,420 --> 01:05:32,760
+one more upgrade it's
+
+1111
+01:05:32,760 --> 01:05:34,639
+enough i think i did lots of more
+
+1112
+01:05:34,639 --> 01:05:37,880
+upgrade now and from here let's take this
+
+1113
+01:05:37,880 --> 01:05:41,500
+oh wp 30 what it can do
+
+1114
+01:05:42,920 --> 01:05:48,239
+first let's fix the cable first fixed okay
+
+1115
+01:05:48,239 --> 01:05:51,340
+this one is fixed I actually don't know
+
+1116
+01:05:51,340 --> 01:05:51,960
+how it works
+
+1117
+01:05:51,960 --> 01:05:55,280
+so I will just put it here and
+
+1118
+01:05:55,280 --> 01:05:59,179
+take the another box power unit I have
+
+1119
+01:05:59,179 --> 01:06:01,380
+one more power unit I will
+
+1120
+01:06:01,380 --> 01:06:08,260
+put it here just here take the cable
+
+1121
+01:06:10,860 --> 01:06:14,794
+plug in okay the net speed is now
+
+1122
+01:06:14,794 --> 01:06:18,729
+19.5 mbps and i have should i have
+
+1123
+01:06:18,729 --> 01:06:21,679
+i should have one more item
+
+1124
+01:06:21,679 --> 01:06:26,639
+here yes oh using this i can see
+
+1125
+01:06:26,639 --> 01:06:30,500
+the heat okay oh my god this one
+
+1126
+01:06:30,500 --> 01:06:34,780
+this rack are too hot so i i
+
+1127
+01:06:34,780 --> 01:06:34,920
+need
+
+1128
+01:06:34,920 --> 01:06:38,559
+to wear a um air cooler here okay
+
+1129
+01:06:38,559 --> 01:06:41,960
+i i missed it so those are perfect
+
+1130
+01:06:41,960 --> 01:06:45,119
+those also have air cooler
+
+1131
+01:06:45,119 --> 01:06:48,099
+one rack item those are not have any
+
+1132
+01:06:48,099 --> 01:06:51,340
+air cooler thank you for this thermal camera
+
+1133
+01:06:51,340 --> 01:06:52,079
+this is really
+
+1134
+01:06:52,079 --> 01:06:55,500
+helpful okay let's go back i need one
+
+1135
+01:06:55,500 --> 01:06:58,599
+more air cooler let's go oh did i
+
+1136
+01:06:58,599 --> 01:06:59,820
+already buy it i think
+
+1137
+01:06:59,820 --> 01:07:02,440
+i all i should have air cooler oh
+
+1138
+01:07:02,440 --> 01:07:04,400
+this is not air cooler it's just a
+
+1139
+01:07:04,400 --> 01:07:07,039
+storage okay i already
+
+1140
+01:07:07,039 --> 01:07:09,039
+have this storage why should why i buy
+
+1141
+01:07:09,039 --> 01:07:12,159
+this maybe this was not that expensive uh
+
+1142
+01:07:12,159 --> 01:07:13,360
+no problem i need
+
+1143
+01:07:16,059 --> 01:07:20,440
+okay what is the cooling system yes this
+
+1144
+01:07:20,440 --> 01:07:24,821
+one 2.6 yeah i can buy one and
+
+1145
+01:07:24,821 --> 01:07:27,559
+it will be ready soon
+
+1146
+01:07:27,559 --> 01:07:31,360
+let's go oh i can jump the upgrade
+
+1147
+01:07:31,360 --> 01:07:34,780
+was good and what i will do i
+
+1148
+01:07:34,780 --> 01:07:36,460
+will put it here so the
+
+1149
+01:07:36,460 --> 01:07:42,679
+the net speed goes more faster perfect this
+
+1150
+01:07:42,679 --> 01:07:46,920
+place is perfect take the cable from here
+
+1151
+01:07:48,159 --> 01:07:52,980
+and plug in yes the fan are now
+
+1152
+01:07:52,980 --> 01:07:55,739
+up so if i check the thermal now
+
+1153
+01:07:55,739 --> 01:07:58,860
+and yeah all racks
+
+1154
+01:07:58,860 --> 01:08:03,659
+are perfect it can hold every every automation
+
+1155
+01:08:03,659 --> 01:08:07,900
+tool can hold now 10 cables let's put
+
+1156
+01:08:07,900 --> 01:08:08,400
+it here
+
+1157
+01:08:10,119 --> 01:08:12,559
+one more seven
+
+1158
+01:08:15,639 --> 01:08:16,100
+eight
+
+1159
+01:08:18,300 --> 01:08:18,760
+nine
+
+1160
+01:08:21,319 --> 01:08:21,779
+one
+
+1161
+01:08:23,300 --> 01:08:23,760
+ten
+
+1162
+01:08:28,859 --> 01:08:31,180
+Okay here here one more we have
+
+1163
+01:08:31,800 --> 01:08:34,800
+Let's add some cable before that. Oh, I
+
+1164
+01:08:34,800 --> 01:08:37,100
+need some tools. I need this one
+
+1165
+01:08:37,840 --> 01:08:40,079
+Okay before that what I will do I
+
+1166
+01:08:40,079 --> 01:08:42,779
+will just put it here take this one
+
+1167
+01:08:42,779 --> 01:08:44,020
+and go
+
+1168
+01:09:02,100 --> 01:09:04,819
+yes now i have cable lots of cable
+
+1169
+01:09:04,819 --> 01:09:07,399
+okay put it here oh i need to
+
+1170
+01:09:07,399 --> 01:09:08,899
+untangle it first i just
+
+1171
+01:09:08,899 --> 01:09:12,819
+forget it no problem this time okay it's
+
+1172
+01:09:12,819 --> 01:09:15,699
+done take this one
+
+1173
+01:09:32,140 --> 01:09:37,079
+oh six right I can pick more four
+
+1174
+01:09:37,079 --> 01:09:40,939
+more one two
+
+1175
+01:09:43,979 --> 01:09:48,119
+oh two more I can add here it
+
+1176
+01:09:48,119 --> 01:09:50,739
+will go here you will also go here
+
+1177
+01:09:50,739 --> 01:09:52,659
+okay I have one more automation
+
+1178
+01:09:52,659 --> 01:09:55,260
+tool in this side also I hope but
+
+1179
+01:09:55,260 --> 01:09:58,319
+it is yeah here it is let's add
+
+1180
+01:09:58,319 --> 01:09:59,880
+some more cable here also
+
+1181
+01:10:32,699 --> 01:10:35,500
+All right.
+
+1182
+01:10:53,479 --> 01:10:54,600
+Seven.
+
+1183
+01:10:55,260 --> 01:10:56,279
+Oh.
+
+1184
+01:10:57,000 --> 01:10:58,260
+One is eight.
+
+1185
+01:11:00,340 --> 01:11:01,460
+Nine.
+
+1186
+01:11:02,100 --> 01:11:02,619
+One left.
+
+1187
+01:11:02,619 --> 01:11:07,500
+and okay I added a total 30 cables
+
+1188
+01:11:07,500 --> 01:11:09,680
+so I need to now connect those 30
+
+1189
+01:11:09,680 --> 01:11:10,319
+cable with
+
+1190
+01:11:10,319 --> 01:11:14,420
+those proper racks and take this one is
+
+1191
+01:11:14,420 --> 01:11:19,300
+KB 18 you will be go here now
+
+1192
+01:11:19,300 --> 01:11:21,060
+LC 15 what
+
+1193
+01:11:24,720 --> 01:11:26,119
+LB8
+
+1194
+01:11:31,420 --> 01:11:32,819
+LD31
+
+1195
+01:11:34,859 --> 01:11:36,260
+Connected
+
+1196
+01:11:36,260 --> 01:11:37,420
+This one is
+
+1197
+01:11:37,420 --> 01:11:38,600
+LD12
+
+1198
+01:11:38,600 --> 01:11:41,420
+Connected here
+
+1199
+01:11:41,420 --> 01:11:43,260
+Hmm
+
+1200
+01:11:43,260 --> 01:11:44,300
+LE40
+
+1201
+01:11:44,300 --> 01:11:46,100
+Where it is
+
+1202
+01:11:46,100 --> 01:11:47,260
+Here is LE40
+
+1203
+01:11:47,260 --> 01:11:48,279
+Polycom
+
+1204
+01:11:48,279 --> 01:11:50,880
+This one is
+
+1205
+01:11:50,880 --> 01:11:52,979
+PlayStation Plus
+
+1206
+01:11:55,220 --> 01:11:59,819
+yes all cable are perfectly connected here here
+
+1207
+01:11:59,819 --> 01:12:02,600
+some more left i think three or four
+
+1208
+01:12:03,100 --> 01:12:08,600
+league of lemons will be go here this
+
+1209
+01:12:08,600 --> 01:12:13,140
+one league of lemons also will be connected
+
+1210
+01:12:13,140 --> 01:12:13,600
+here
+
+1211
+01:12:14,140 --> 01:12:16,920
+this one is from the mini craft will
+
+1212
+01:12:16,920 --> 01:12:19,479
+be go league of league of lemons yes
+
+1213
+01:12:19,479 --> 01:12:21,520
+now all those
+
+1214
+01:12:21,520 --> 01:12:26,619
+cable are also properly connected and server are
+
+1215
+01:12:26,619 --> 01:12:29,199
+live so let's go and find out some
+
+1216
+01:12:29,199 --> 01:12:29,859
+more now
+
+1217
+01:12:29,859 --> 01:12:33,460
+this one may be broken how can i
+
+1218
+01:12:33,460 --> 01:12:34,739
+fix this use this three
+
+1219
+01:12:37,560 --> 01:12:40,920
+hold e yeah those may be fixed now
+
+1220
+01:12:43,399 --> 01:12:47,880
+take this one is a4 bbq i player
+
+1221
+01:12:47,880 --> 01:12:48,460
+okay
+
+1222
+01:12:59,600 --> 01:13:02,420
+also is it done oh my god lots
+
+1223
+01:13:02,420 --> 01:13:13,920
+of more cable here YouTube music FD7 YouTube
+
+1224
+01:13:13,920 --> 01:13:18,180
+music fd 40 what is the 40 yeah
+
+1225
+01:13:18,180 --> 01:13:21,819
+there it is this one is 80 29
+
+1226
+01:13:21,819 --> 01:13:26,539
+youtube will we go here this one is
+
+1227
+01:13:26,539 --> 01:13:29,840
+netflix yes now we have netflix we can
+
+1228
+01:13:29,840 --> 01:13:34,640
+watch movie now new netflix is live and
+
+1229
+01:13:34,640 --> 01:13:35,779
+sound clone
+
+1230
+01:13:35,779 --> 01:13:40,680
+FB 36 right connect with that this one
+
+1231
+01:13:40,680 --> 01:13:45,060
+is FB 8 I will be go here
+
+1232
+01:13:45,060 --> 01:13:47,720
+buddy where is my robot buddy I
+
+1233
+01:13:47,720 --> 01:13:50,579
+don't see him for a long time is
+
+1234
+01:13:50,579 --> 01:13:55,000
+he working properly or he's just he's just
+
+1235
+01:13:55,000 --> 01:13:55,720
+don't have any
+
+1236
+01:13:55,720 --> 01:14:01,739
+battery to work okay i think i think
+
+1237
+01:14:01,739 --> 01:14:07,420
+all are properly connected here so let's take
+
+1238
+01:14:07,420 --> 01:14:07,899
+this one
+
+1239
+01:14:07,899 --> 01:14:10,800
+oh some connection already loads okay i need
+
+1240
+01:14:10,800 --> 01:14:17,600
+to connect this properly okay you here you
+
+1241
+01:14:17,600 --> 01:14:18,260
+will go
+
+1242
+01:14:18,260 --> 01:14:23,060
+here thank you for connection this one is
+
+1243
+01:14:23,060 --> 01:14:27,840
+a whatsapp yes now i have whatsapps so
+
+1244
+01:14:27,840 --> 01:14:28,300
+i can
+
+1245
+01:14:28,300 --> 01:14:31,667
+i need to connect it first if i
+
+1246
+01:14:31,667 --> 01:14:35,035
+do this completely i can do a another
+
+1247
+01:14:35,035 --> 01:14:37,140
+video call with my ex-girlfriend
+
+1248
+01:14:37,140 --> 01:14:45,380
+Yes. Okay, add 10. So I am a
+
+1249
+01:14:45,380 --> 01:14:48,899
+very responsible person. I know my WhatsApp connection
+
+1250
+01:14:48,899 --> 01:14:49,800
+is restored.
+
+1251
+01:14:50,079 --> 01:14:52,479
+I can call my girlfriend, but I will
+
+1252
+01:14:52,479 --> 01:14:54,979
+complete this work so other people can use
+
+1253
+01:14:54,979 --> 01:14:55,920
+other tools.
+
+1254
+01:14:55,920 --> 01:15:03,239
+here it is okay this this is properly
+
+1255
+01:15:03,239 --> 01:15:06,640
+connected i think yeah okay more more wire
+
+1256
+01:15:06,640 --> 01:15:07,359
+here also
+
+1257
+01:15:07,359 --> 01:15:12,880
+this one will be go here nice you
+
+1258
+01:15:12,880 --> 01:15:17,060
+will be go oh what is this i
+
+1259
+01:15:17,060 --> 01:15:19,140
+don't know actually yahoo maybe
+
+1260
+01:15:19,140 --> 01:15:25,779
+cf3 okay you will go cf3 buddy this
+
+1261
+01:15:25,779 --> 01:15:29,659
+one let's pick it and oh what is
+
+1262
+01:15:29,659 --> 01:15:32,399
+this cnn op okay
+
+1263
+01:15:34,300 --> 01:15:37,119
+is it complete yes this one is complete
+
+1264
+01:15:37,119 --> 01:15:40,319
+this line also completed and see let's see
+
+1265
+01:15:40,319 --> 01:15:40,579
+another
+
+1266
+01:15:40,579 --> 01:15:44,319
+other rack also is those are properly connected
+
+1267
+01:15:44,319 --> 01:15:48,520
+yes the strike also done and
+
+1268
+01:15:48,520 --> 01:15:52,970
+the need speed are now 28.5 mbps oh
+
+1269
+01:15:52,970 --> 01:15:57,420
+my god and I have 20 GB loose
+
+1270
+01:15:57,420 --> 01:16:00,864
+cable okay now now let's see oh my
+
+1271
+01:16:00,864 --> 01:16:04,309
+god 6% of the internet is restored yeah
+
+1272
+01:16:04,309 --> 01:16:04,739
+I
+
+1273
+01:16:04,739 --> 01:16:09,539
+did lots of hard work from here let's
+
+1274
+01:16:09,539 --> 01:16:12,800
+see the important upgrade what can I do
+
+1275
+01:16:12,800 --> 01:16:13,380
+I think
+
+1276
+01:16:13,380 --> 01:16:18,859
+great improve this and you are not so
+
+1277
+01:16:18,859 --> 01:16:22,779
+okay let's take this spray upgrade this release
+
+1278
+01:16:22,779 --> 01:16:25,899
+plug from further away it's enough for now
+
+1279
+01:16:25,899 --> 01:16:30,840
+jeep tile fact tile for queue and the
+
+1280
+01:16:30,840 --> 01:16:31,239
+tools
+
+1281
+01:16:31,239 --> 01:16:36,420
+okay let's take this also spread is important
+
+1282
+01:16:36,420 --> 01:16:38,100
+must be it's working spread
+
+1283
+01:16:38,100 --> 01:16:42,359
+also and this one let's upgrade this one
+
+1284
+01:16:42,359 --> 01:16:46,560
+port scanner okay shows the way to the
+
+1285
+01:16:46,560 --> 01:16:50,760
+port I know pressure washer I think I
+
+1286
+01:16:50,760 --> 01:16:54,079
+don't need this for now I have 7
+
+1287
+01:16:54,079 --> 01:16:54,560
+GB now
+
+1288
+01:16:54,560 --> 01:16:57,979
+so uh every cable send more data ah
+
+1289
+01:16:57,979 --> 01:17:01,140
+this this one will be helpful i if
+
+1290
+01:17:01,140 --> 01:17:02,920
+the cable can send more data
+
+1291
+01:17:03,319 --> 01:17:06,319
+uh cooler rack down okay i already have
+
+1292
+01:17:06,319 --> 01:17:09,600
+coolers uh quick pug spread to the hall
+
+1293
+01:17:09,600 --> 01:17:10,079
+up
+
+1294
+01:17:10,880 --> 01:17:13,300
+power unit i'm not going to buy more
+
+1295
+01:17:13,300 --> 01:17:14,600
+power unit for now
+
+1296
+01:17:17,939 --> 01:17:20,960
+jump let's use the jump for now and
+
+1297
+01:17:20,960 --> 01:17:22,899
+go back i already bought lots of things
+
+1298
+01:17:22,899 --> 01:17:23,159
+and
+
+1299
+01:17:23,159 --> 01:17:25,720
+how far i can jump let's check it
+
+1300
+01:17:25,720 --> 01:17:27,800
+out oh oh
+
+1301
+01:17:29,560 --> 01:17:31,960
+i don't want to use this for now
+
+1302
+01:17:31,960 --> 01:17:37,020
+so just just stay here and i will
+
+1303
+01:17:37,020 --> 01:17:38,180
+i will add those
+
+1304
+01:17:38,180 --> 01:17:41,600
+cable in the automation machine for now let's
+
+1305
+01:17:41,600 --> 01:17:46,739
+let's pick this add it here okay pick
+
+1306
+01:17:46,739 --> 01:17:47,340
+this also
+
+1307
+01:17:47,340 --> 01:17:48,699
+can i pick this also or add it
+
+1308
+01:17:48,699 --> 01:17:50,800
+here no oh i need i need to
+
+1309
+01:17:50,800 --> 01:17:51,960
+undo those
+
+1310
+01:17:54,720 --> 01:17:59,600
+one two perfect it's completed so take this
+
+1311
+01:17:59,600 --> 01:18:04,140
+add it here this one also
+
+1312
+01:18:16,159 --> 01:18:20,979
+this one is aliexpress ma32
+
+1313
+01:18:24,720 --> 01:18:30,000
+here is ma32 one more cable here also
+
+1314
+01:18:30,000 --> 01:18:32,340
+a pill and b20
+
+1315
+01:18:32,340 --> 01:18:38,659
+you will go here this one and c5
+
+1316
+01:18:38,659 --> 01:18:41,039
+what is the nc5 it's here
+
+1317
+01:18:42,939 --> 01:18:47,640
+yeah take this cable also this one is
+
+1318
+01:18:47,640 --> 01:18:49,260
+and d35
+
+1319
+01:18:57,340 --> 01:18:59,479
+mc16 will be go here
+
+1320
+01:19:03,520 --> 01:19:07,180
+oh all cable all connected here perfect
+
+1321
+01:19:09,279 --> 01:19:12,039
+okay some more cable i need to connect
+
+1322
+01:19:12,039 --> 01:19:16,680
+this one is google drive this is 16
+
+1323
+01:19:16,680 --> 01:19:19,159
+26 yes this one is
+
+1324
+01:19:19,159 --> 01:19:23,880
+it then yeah it will be go here
+
+1325
+01:19:23,880 --> 01:19:28,279
+t10 all are connected
+
+1326
+01:19:34,220 --> 01:19:35,500
+gmini rd37
+
+1327
+01:19:39,840 --> 01:19:40,479
+qa33
+
+1328
+01:19:46,079 --> 01:19:48,920
+rv3 where is the rv3 line here here
+
+1329
+01:19:48,920 --> 01:19:52,500
+it is this one is rs16
+
+1330
+01:21:08,420 --> 01:21:09,560
+Okay, this one is full.
+
+1331
+01:21:09,560 --> 01:21:13,220
+so let's send some cable from this automation
+
+1332
+01:21:13,220 --> 01:21:17,880
+tool also for that let's get some cable
+
+1333
+01:21:17,880 --> 01:21:18,560
+separated
+
+1334
+01:21:24,779 --> 01:21:28,260
+perfect i need to untangle those first
+
+1335
+01:22:00,140 --> 01:22:00,760
+oh
+
+1336
+01:22:00,760 --> 01:22:03,539
+oh this is full now so one more
+
+1337
+01:22:03,539 --> 01:22:06,260
+left i think where is the other one
+
+1338
+01:22:06,260 --> 01:22:06,479
+here
+
+1339
+01:22:06,479 --> 01:22:10,600
+here is the other one so let's first
+
+1340
+01:22:10,600 --> 01:22:13,100
+separate the cable from here
+
+1341
+01:22:14,579 --> 01:22:16,000
+take those cable
+
+1342
+01:22:21,560 --> 01:22:24,979
+oh i have lots of more cable first
+
+1343
+01:22:24,979 --> 01:22:27,500
+i need to do i need to untangle
+
+1344
+01:22:27,500 --> 01:22:27,920
+first
+
+1345
+01:22:53,880 --> 01:23:00,460
+pick this put it here pick one three
+
+1346
+01:23:00,460 --> 01:23:06,199
+four five six
+
+1347
+01:23:06,479 --> 01:23:12,899
+six seven eight nine and this is the
+
+1348
+01:23:12,899 --> 01:23:14,739
+last one ten perfect
+
+1349
+01:23:23,340 --> 01:23:26,880
+oh this one is already empty so no
+
+1350
+01:23:26,880 --> 01:23:28,760
+problem i have cable
+
+1351
+01:23:31,880 --> 01:23:35,859
+okay first what i need to do separate
+
+1352
+01:23:35,859 --> 01:23:36,779
+the cavals
+
+1353
+01:23:46,680 --> 01:23:49,439
+oh it is oh my god i can
+
+1354
+01:23:49,439 --> 01:23:52,260
+do this before that i need to untangle
+
+1355
+01:23:52,260 --> 01:23:52,840
+this first
+
+1356
+01:23:54,039 --> 01:23:55,699
+Okay, is it farfraq now?
+
+1357
+01:23:56,380 --> 01:23:57,420
+Oh, I think so.
+
+1358
+01:24:23,220 --> 01:24:26,079
+yes lots of cable now I need to
+
+1359
+01:24:26,079 --> 01:24:32,460
+connect so let's pick this one MD4 it
+
+1360
+01:24:32,460 --> 01:24:32,960
+will be go
+
+1361
+01:24:32,960 --> 01:24:33,399
+here
+
+1362
+01:24:40,460 --> 01:24:43,779
+EC5 let's google this is google drive connection
+
+1363
+01:24:43,779 --> 01:24:47,239
+yeah this one is google map
+
+1364
+01:24:47,239 --> 01:24:54,319
+connection oc 39 this one is google map
+
+1365
+01:24:54,319 --> 01:24:54,859
+connection
+
+1366
+01:24:54,859 --> 01:25:00,939
+oc 17 this one also google door dish
+
+1367
+01:25:00,939 --> 01:25:04,720
+ob 14 yeah let's connect the door dish
+
+1368
+01:25:04,720 --> 01:25:05,159
+also
+
+1369
+01:25:06,239 --> 01:25:09,880
+from here this is enter oe 39 oh
+
+1370
+01:25:09,880 --> 01:25:11,439
+this one
+
+1371
+01:25:15,420 --> 01:25:21,640
+oh 837 connected this one is oh 833
+
+1372
+01:25:21,640 --> 01:25:26,659
+connected properly and what is that
+
+1373
+01:25:28,680 --> 01:25:31,460
+heading head side of this i think did
+
+1374
+01:25:31,460 --> 01:25:34,460
+i wrong place it maybe
+
+1375
+01:25:39,239 --> 01:25:43,140
+i think this one is misplaced okay let's
+
+1376
+01:25:43,140 --> 01:25:45,760
+put it out no this one is correctly
+
+1377
+01:25:45,760 --> 01:25:46,619
+placed i think
+
+1378
+01:25:46,619 --> 01:25:52,159
+this one get wrong oh this one this
+
+1379
+01:25:52,159 --> 01:25:55,079
+one i flashed wrong yes it will be
+
+1380
+01:25:55,079 --> 01:25:57,000
+go here perfect now all
+
+1381
+01:25:57,000 --> 01:26:03,020
+cable are aligned here also here let's check
+
+1382
+01:26:03,020 --> 01:26:03,920
+some other rack
+
+1383
+01:26:08,760 --> 01:26:11,539
+here it is lc 33
+
+1384
+01:26:15,779 --> 01:26:19,699
+this one is la 16
+
+1385
+01:26:29,239 --> 01:26:31,640
+LD34, LD9, what is LD9 here?
+
+1386
+01:26:32,220 --> 01:26:33,600
+Yeah, I get it here.
+
+1387
+01:26:57,659 --> 01:27:00,600
+oh lots of cable here i need to
+
+1388
+01:27:00,600 --> 01:27:05,199
+i need to perfectly align all the cable
+
+1389
+01:27:05,199 --> 01:27:06,659
+and connect
+
+1390
+01:27:06,659 --> 01:27:09,779
+all the rack with them so the net
+
+1391
+01:27:09,779 --> 01:27:15,060
+connection is properly available for all the online
+
+1392
+01:27:15,060 --> 01:27:16,140
+services
+
+1393
+01:27:17,180 --> 01:27:20,640
+okay take this one oh this one is
+
+1394
+01:27:20,640 --> 01:27:26,760
+gb22 i'll go here uh it's before it
+
+1395
+01:27:26,760 --> 01:27:27,539
+will be go here
+
+1396
+01:27:29,539 --> 01:27:34,220
+some more here uh gf oh youtube live
+
+1397
+01:27:34,220 --> 01:27:38,699
+yeah youtube live will be here and youtube
+
+1398
+01:27:38,699 --> 01:27:39,000
+live
+
+1399
+01:27:39,000 --> 01:27:47,220
+one more connection this one is Twizy we
+
+1400
+01:27:47,220 --> 01:27:50,600
+say will be go here this one is
+
+1401
+01:27:50,600 --> 01:27:51,060
+the
+
+1402
+01:27:51,060 --> 01:27:55,199
+24 to 24 okay did I I need
+
+1403
+01:27:55,199 --> 01:27:58,380
+to pick this up first yeah here it
+
+1404
+01:27:58,380 --> 01:28:00,939
+is one more
+
+1405
+01:28:00,939 --> 01:28:06,279
+cable left gd13 and it's perfect so all
+
+1406
+01:28:06,279 --> 01:28:11,159
+the cable here is properly aligned but this
+
+1407
+01:28:11,159 --> 01:28:12,680
+one but this
+
+1408
+01:28:12,680 --> 01:28:14,199
+part how we need to do some more
+
+1409
+01:28:14,199 --> 01:28:22,000
+connections youtube ed3 this one is fc31 spotify
+
+1410
+01:28:22,000 --> 01:28:22,380
+yeah
+
+1411
+01:28:23,180 --> 01:28:27,979
+spotify is live this one is also spotify
+
+1412
+01:28:27,979 --> 01:28:30,520
+and this will be connected with this one
+
+1413
+01:28:30,520 --> 01:28:31,819
+right cloud
+
+1414
+01:28:32,380 --> 01:28:36,279
+or apple music let's connect it with here
+
+1415
+01:28:38,420 --> 01:28:43,859
+oh it's 45 here i think one more
+
+1416
+01:28:43,859 --> 01:28:46,619
+left this one will be go
+
+1417
+01:28:48,079 --> 01:28:49,979
+how did it will be go did i
+
+1418
+01:28:49,979 --> 01:28:51,579
+did i pull it from wrong place yeah
+
+1419
+01:28:51,579 --> 01:28:54,159
+i'm not going to take it from
+
+1420
+01:28:54,159 --> 01:28:59,020
+here just go and those all are properly
+
+1421
+01:28:59,020 --> 01:29:01,279
+connected and here are a lot of messy
+
+1422
+01:29:01,279 --> 01:29:03,640
+wires let's let's
+
+1423
+01:29:03,640 --> 01:29:08,060
+let's connect those all no problem i can
+
+1424
+01:29:08,060 --> 01:29:08,500
+do it
+
+1425
+01:29:10,699 --> 01:29:15,119
+take this one bbq uh you will go
+
+1426
+01:29:15,119 --> 01:29:20,640
+here one more cable db21 will be go
+
+1427
+01:29:20,640 --> 01:29:20,979
+here
+
+1428
+01:29:22,779 --> 01:29:27,199
+new york times dc38 what it is yeah
+
+1429
+01:29:35,300 --> 01:29:36,119
+cc8
+
+1430
+01:29:40,100 --> 01:29:43,979
+is he p7 so you see when we
+
+1431
+01:29:43,979 --> 01:29:47,880
+go here and this area is clean and
+
+1432
+01:29:47,880 --> 01:29:50,300
+now here oh here's loose connection
+
+1433
+01:29:50,979 --> 01:29:54,939
+let's fix the loose connection first this one
+
+1434
+01:29:54,939 --> 01:29:58,319
+also this one here here you had one
+
+1435
+01:29:58,319 --> 01:29:59,119
+or two more
+
+1436
+01:29:59,119 --> 01:30:03,699
+lose connection yes perfect now and now peg
+
+1437
+01:30:03,699 --> 01:30:05,939
+book double a two nine
+
+1438
+01:30:09,460 --> 01:30:12,460
+okay this one is double a three two
+
+1439
+01:30:12,460 --> 01:30:17,840
+will be connect here this one is double
+
+1440
+01:30:17,840 --> 01:30:18,640
+a three five
+
+1441
+01:30:23,500 --> 01:30:27,439
+AB 28 will be go here
+
+1442
+01:30:32,760 --> 01:30:38,979
+whatsapp again whatsapp will be BD 37 right
+
+1443
+01:30:38,979 --> 01:30:41,939
+there is BD 37
+
+1444
+01:30:43,239 --> 01:30:49,739
+connect it one more tick tock AC38 why
+
+1445
+01:30:49,739 --> 01:30:52,500
+is this 38 here it is now all
+
+1446
+01:30:52,500 --> 01:30:54,779
+the wire are connected
+
+1447
+01:30:54,779 --> 01:30:59,859
+here also here also nice some more here
+
+1448
+01:30:59,859 --> 01:31:03,979
+again let's do the connection properly
+
+1449
+01:31:06,039 --> 01:31:09,600
+some here also you will be go here
+
+1450
+01:31:09,600 --> 01:31:14,859
+this wire will be go here
+
+1451
+01:31:57,319 --> 01:31:59,359
+Okay, it's done here also.
+
+1452
+01:31:59,359 --> 01:32:02,479
+perfect oh no this side also left
+
+1453
+01:32:17,199 --> 01:32:21,899
+now it's complete both the side let's check
+
+1454
+01:32:21,899 --> 01:32:26,220
+one more here is there nothing all connection
+
+1455
+01:32:26,220 --> 01:32:29,439
+are perfect here let's visit all those racks
+
+1456
+01:32:29,439 --> 01:32:33,500
+again and make sure everything's work properly
+
+1457
+01:32:33,500 --> 01:32:35,979
+and connected oh this one left this one
+
+1458
+01:32:35,979 --> 01:32:39,779
+i need to probably connect this rack also
+
+1459
+01:33:11,640 --> 01:33:15,779
+yeah now the both sides are perfectly aligned
+
+1460
+01:33:15,779 --> 01:33:19,060
+and all the rack are connected with each
+
+1461
+01:33:19,060 --> 01:33:19,619
+server
+
+1462
+01:33:19,619 --> 01:33:22,960
+properly let's say oh the hair is a
+
+1463
+01:33:22,960 --> 01:33:28,399
+broken part okay let's fix this yes this
+
+1464
+01:33:28,399 --> 01:33:32,119
+power line also fixed all the cables are
+
+1465
+01:33:32,119 --> 01:33:36,140
+perfect here oh I think I lose our
+
+1466
+01:33:36,140 --> 01:33:36,359
+hair
+
+1467
+01:33:36,359 --> 01:33:38,899
+also let's fix this this one also lost
+
+1468
+01:33:38,899 --> 01:33:42,199
+okay perfect and some power connection
+
+1469
+01:33:42,199 --> 01:33:44,399
+I need to fix this one also.
+
+1470
+01:33:45,260 --> 01:33:46,439
+Yes, fixed.
+
+1471
+01:33:47,399 --> 01:33:48,659
+Connection restored.
+
+1472
+01:33:49,039 --> 01:33:52,739
+Now I, oh my god, 32 Mbps second
+
+1473
+01:33:52,739 --> 01:33:52,979
+now.
+
+1474
+01:33:56,180 --> 01:33:59,420
+Okay, any lost connection or mismanagement here.
+
+1475
+01:34:00,039 --> 01:34:01,840
+Everything is going well.
+
+1476
+01:34:02,079 --> 01:34:03,279
+Oh, what just happened?
+
+1477
+01:34:03,760 --> 01:34:06,600
+Oh, I complete 10% now.
+
+1478
+01:34:33,500 --> 01:34:36,560
+let's connect this cable also and this one
+
+1479
+01:34:36,560 --> 01:34:38,300
+will be go lc 13
+
+1480
+01:34:48,020 --> 01:34:49,420
+KD32
+
+1481
+01:34:52,000 --> 01:34:54,319
+this one will be go
+
+1482
+01:34:54,319 --> 01:34:56,619
+PlayStation
+
+1483
+01:34:56,619 --> 01:34:58,619
+5
+
+1484
+01:34:58,619 --> 01:35:00,079
+right
+
+1485
+01:35:00,079 --> 01:35:02,779
+here
+
+1486
+01:35:08,720 --> 01:35:11,159
+oh all cable
+
+1487
+01:35:12,199 --> 01:35:15,239
+some more fuel cable left here this one
+
+1488
+01:35:15,239 --> 01:35:16,560
+is kv 33
+
+1489
+01:35:19,739 --> 01:35:25,880
+take this one 24 oh now now all
+
+1490
+01:35:25,880 --> 01:35:28,899
+are perfectly connected here some more fuel left
+
+1491
+01:35:28,899 --> 01:35:30,539
+take this one
+
+1492
+01:35:32,479 --> 01:35:33,199
+here
+
+1493
+01:35:58,220 --> 01:36:03,399
+all cable are properly connected yeah now let's
+
+1494
+01:36:03,399 --> 01:36:06,699
+check another area here some more fuel cable
+
+1495
+01:36:06,699 --> 01:36:06,960
+i
+
+1496
+01:36:06,960 --> 01:36:10,739
+need to connect this one is connected this
+
+1497
+01:36:10,739 --> 01:36:15,319
+one is will be go here GB 17
+
+1498
+01:36:15,319 --> 01:36:20,000
+oh
+
+1499
+01:36:20,000 --> 01:36:22,399
+No, wrong port, it will be here.
+
+1500
+01:36:53,600 --> 01:36:58,000
+yes properly connected and here let's see this
+
+1501
+01:36:58,000 --> 01:36:59,579
+side how this side few more
+
+1502
+01:37:15,859 --> 01:37:21,079
+Perfect all are properly connected thank you.
+
+1503
+01:37:22,119 --> 01:37:25,600
+here are some more few wire left yeah
+
+1504
+01:37:25,600 --> 01:37:29,960
+this one is CNN OP DB 15 yeah
+
+1505
+01:37:29,960 --> 01:37:30,560
+what is the
+
+1506
+01:37:30,560 --> 01:37:33,180
+video between here it is take this one
+
+1507
+01:37:33,180 --> 01:37:37,220
+will be cool for Wikipedia you put a
+
+1508
+01:37:37,220 --> 01:37:44,880
+connection restored also Google this one one more
+
+1509
+01:37:44,880 --> 01:37:47,340
+here it will be connected to
+
+1510
+01:37:52,960 --> 01:37:55,859
+here oh lots of loose connection here I
+
+1511
+01:37:55,859 --> 01:37:58,720
+need to fix this okay fix this one
+
+1512
+01:37:58,720 --> 01:37:59,539
+this
+
+1513
+01:37:59,539 --> 01:38:03,119
+one also this one also this one also
+
+1514
+01:38:22,680 --> 01:38:28,960
+all oer should be now connected yes take
+
+1515
+01:38:28,960 --> 01:38:35,779
+this here take this cable
+
+1516
+01:39:10,180 --> 01:39:13,760
+yes all are connected here also let's go
+
+1517
+01:39:13,760 --> 01:39:16,840
+okay let's go here some UFO
+
+1518
+01:39:17,340 --> 01:39:20,020
+some few more cable here also i need
+
+1519
+01:39:20,020 --> 01:39:24,819
+to connect with this one is oe21 it
+
+1520
+01:39:24,819 --> 01:39:25,659
+will be go here
+
+1521
+01:39:33,000 --> 01:39:37,948
+google map oh not here this line yeah
+
+1522
+01:39:37,948 --> 01:39:41,659
+perfectly connected this one is banking.com
+
+1523
+01:39:47,340 --> 01:39:50,880
+google docs yeah did i connect it properly
+
+1524
+01:39:50,880 --> 01:39:52,159
+no yeah now it's perfect
+
+1525
+01:39:53,859 --> 01:39:57,800
+here no not here so nothing here two
+
+1526
+01:39:57,800 --> 01:39:59,340
+more connection maybe yeah
+
+1527
+01:40:06,899 --> 01:40:07,659
+perfect
+
+1528
+01:40:13,640 --> 01:40:17,300
+here is the wall connection for all the
+
+1529
+01:40:17,300 --> 01:40:21,300
+racks are okay now i hope so it's
+
+1530
+01:40:21,300 --> 01:40:22,640
+oh some loose connection
+
+1531
+01:40:22,640 --> 01:40:29,079
+here fix it nice and i need to
+
+1532
+01:40:29,079 --> 01:40:34,760
+fix this one also the power connection any
+
+1533
+01:40:34,760 --> 01:40:35,720
+more power connection
+
+1534
+01:40:37,659 --> 01:40:40,340
+and you lose connection oh no i think
+
+1535
+01:40:40,340 --> 01:40:42,939
+all are okay for now and i can
+
+1536
+01:40:42,939 --> 01:40:45,380
+do some more upgrade i have 65
+
+1537
+01:40:45,380 --> 01:40:49,226
+gb and net is freed now 58.7 mbps
+
+1538
+01:40:49,226 --> 01:40:53,073
+grip i will not try the grip for
+
+1539
+01:40:53,073 --> 01:40:56,920
+now jip the pack oh oh now i
+
+1540
+01:40:56,920 --> 01:41:01,720
+understand okay this is the four right i
+
+1541
+01:41:01,720 --> 01:41:05,180
+have the needle and using this
+
+1542
+01:41:09,380 --> 01:41:13,380
+oh oh this is how the jeep work
+
+1543
+01:41:13,380 --> 01:41:17,319
+i i understand so let's use the four
+
+1544
+01:41:17,319 --> 01:41:21,300
+it will go here oh not like
+
+1545
+01:41:21,300 --> 01:41:22,960
+that i want to i don't want to
+
+1546
+01:41:22,960 --> 01:41:25,119
+put it here okay let's get down get
+
+1547
+01:41:25,119 --> 01:41:27,479
+down buddy get down i want to
+
+1548
+01:41:27,479 --> 01:41:32,439
+i want to take all those from here
+
+1549
+01:41:32,439 --> 01:41:36,319
+to here can i unzip this how can
+
+1550
+01:41:36,319 --> 01:41:37,420
+i unzip those
+
+1551
+01:41:37,420 --> 01:41:41,939
+oh those are not perfect and let's take
+
+1552
+01:41:41,939 --> 01:41:47,600
+some more here to here yeah so this
+
+1553
+01:41:47,600 --> 01:41:48,340
+is how it work
+
+1554
+01:41:48,340 --> 01:41:50,880
+but i think it's feel like boring for
+
+1555
+01:41:50,880 --> 01:41:55,800
+me should i do this should i do
+
+1556
+01:41:55,800 --> 01:41:58,560
+this take one more here and
+
+1557
+01:41:58,560 --> 01:42:01,380
+give it here okay
+
+1558
+01:42:03,539 --> 01:42:08,960
+so let's just fix this power line and
+
+1559
+01:42:08,960 --> 01:42:12,520
+some some cable are losing here fix this
+
+1560
+01:42:12,520 --> 01:42:14,640
+this one also
+
+1561
+01:42:16,420 --> 01:42:19,359
+fix this line also and is there any
+
+1562
+01:42:19,359 --> 01:42:21,979
+power line issue no no call oh one
+
+1563
+01:42:21,979 --> 01:42:23,260
+here fix this
+
+1564
+01:42:23,260 --> 01:42:26,600
+power line issue also from here is it
+
+1565
+01:42:26,600 --> 01:42:28,199
+is it done no it's not done it's
+
+1566
+01:42:28,199 --> 01:42:28,760
+not perfect
+
+1567
+01:42:34,359 --> 01:42:36,560
+okay i am not going to use it
+
+1568
+01:42:36,560 --> 01:42:38,760
+for now let's drop it
+
+1569
+01:42:40,539 --> 01:42:45,060
+and i i need to connect those with
+
+1570
+01:42:45,060 --> 01:42:48,680
+the rack okay this one is live and
+
+1571
+01:42:48,680 --> 01:42:50,899
+some more cable here also
+
+1572
+01:42:50,899 --> 01:42:55,640
+this one is elite 37 let's put it
+
+1573
+01:42:55,640 --> 01:43:00,039
+here this one is lc8 put it here
+
+1574
+01:43:00,039 --> 01:43:03,819
+and this one is ld25
+
+1575
+01:43:03,819 --> 01:43:08,500
+you will go here some more cables la23
+
+1576
+01:43:08,500 --> 01:43:10,460
+will go here
+
+1577
+01:43:12,720 --> 01:43:15,439
+some more cable here i need to put
+
+1578
+01:43:15,439 --> 01:43:18,300
+it this one is gf35
+
+1579
+01:43:21,399 --> 01:43:22,159
+gf15
+
+1580
+01:43:25,159 --> 01:43:29,479
+yeah totally clean both side i think yes
+
+1581
+01:43:31,039 --> 01:43:36,760
+oh i lose connection here fix it nice
+
+1582
+01:43:36,760 --> 01:43:40,420
+take the cable facebook and connect it here
+
+1583
+01:43:42,020 --> 01:43:46,380
+this one also messenger finally i found messenger
+
+1584
+01:43:46,380 --> 01:43:49,399
+and where is the messenger okay let's take
+
+1585
+01:43:49,399 --> 01:43:49,680
+this
+
+1586
+01:43:49,680 --> 01:43:52,720
+oh i already connect lots of cable here
+
+1587
+01:43:52,720 --> 01:43:55,100
+maybe i don't check it properly
+
+1588
+01:43:55,100 --> 01:43:58,979
+um 83 where is where the 83 will
+
+1589
+01:43:58,979 --> 01:44:01,840
+be go it will go here oh not
+
+1590
+01:44:01,840 --> 01:44:03,140
+here buddy here
+
+1591
+01:44:04,880 --> 01:44:07,340
+one more cable it will be go here
+
+1592
+01:44:07,340 --> 01:44:10,880
+and no cable left i think oh some
+
+1593
+01:44:10,880 --> 01:44:12,159
+more here also
+
+1594
+01:44:15,359 --> 01:44:24,079
+DE8 this one is CC13 this one is
+
+1595
+01:44:24,079 --> 01:44:28,960
+DC31 DC31 will be go here and all
+
+1596
+01:44:28,960 --> 01:44:30,140
+wires are connected
+
+1597
+01:44:30,140 --> 01:44:32,600
+oh one more left here and i see
+
+1598
+01:44:32,600 --> 01:44:35,600
+a loose connection also okay but first let's
+
+1599
+01:44:35,600 --> 01:44:36,659
+put it here and
+
+1600
+01:44:36,659 --> 01:44:42,859
+fix this connection thank you done all our
+
+1601
+01:44:42,859 --> 01:44:47,500
+are connected how can i install the rating
+
+1602
+01:44:47,500 --> 01:44:48,000
+okay before
+
+1603
+01:44:48,000 --> 01:44:50,899
+that let's connect the wire the rest of
+
+1604
+01:44:50,899 --> 01:44:55,659
+the wire tc4 okay tc4 will be go
+
+1605
+01:44:55,659 --> 01:45:00,119
+here this one is it will be
+
+1606
+01:45:00,119 --> 01:45:00,659
+go here
+
+1607
+01:45:27,939 --> 01:45:29,840
+4d31 yeah
+
+1608
+01:45:30,720 --> 01:45:36,840
+od31 this one is airbnb od30s od7 right
+
+1609
+01:45:36,840 --> 01:45:40,699
+yes this one so all are connected here
+
+1610
+01:45:40,699 --> 01:45:41,539
+also i think
+
+1611
+01:45:41,539 --> 01:45:45,939
+oh is it done did i complete it
+
+1612
+01:45:45,939 --> 01:45:51,140
+almost i completed it oh this is the
+
+1613
+01:45:51,140 --> 01:45:53,380
+full area lots of wire here
+
+1614
+01:45:53,380 --> 01:45:55,739
+Oh my god, end of the demo.
+
+1615
+01:45:56,220 --> 01:46:00,319
+So how much cable I collect 301, JeepTie6,
+
+1616
+01:46:00,739 --> 01:46:07,640
+fix 125, spend total 111 GB and 75
+
+1617
+01:46:07,640 --> 01:46:08,220
+upgrades.
+
+1618
+01:46:08,640 --> 01:46:12,119
+So the demo ends here and most of
+
+1619
+01:46:12,119 --> 01:46:14,579
+the internet connection are restored and I now
+
+1620
+01:46:14,579 --> 01:46:15,279
+can call
+
+1621
+01:46:15,279 --> 01:46:16,739
+my ex-girlfriend in WhatsApp.
+
+1622
+01:46:17,199 --> 01:46:20,100
+Thank you for watching, subscribe and see you
+
+1623
+01:46:20,100 --> 01:46:20,960
+in the next one.

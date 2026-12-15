@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { bigGoalOf } from "../scoring/bigGoal.ts";
 import { cached } from "../cache.ts";
 import { getDb } from "../db/client.ts";
 import { appDetails, currentPlayers, priceNow, STEAM_CC, findPlaytest, news, newsWithText, resolveApp, reviews, searchByTags, STEAM_TAGS, steamSpy, type AppDetails, type DiscoverKind, type PlaytestSignal, type SearchRow } from "../providers/steam.ts";
@@ -176,10 +177,14 @@ export async function steamDiscover(input: z.infer<typeof steamDiscoverInput>): 
   if (i.kind === "top_rated") rows = [...rows].sort((a, b) => (b.review_pct ?? 0) - (a.review_pct ?? 0) || (b.review_count ?? 0) - (a.review_count ?? 0));
   if (i.mac_only) rows = rows.filter((r) => r.platforms.mac);
   if (i.max_price_usd !== undefined) rows = rows.filter((r) => r.price_cents === null || r.price_cents / 100 <= i.max_price_usd!);
-  const out = rows.slice(0, i.limit).map((r) => ({ ...r, price_usd: usd(r.price_cents), youtube_videos_stored: youtubeCoverage(r.name.replace(/\s*demo\s*$/i, "")).videos }));
+  const out = rows
+    .slice(0, i.limit)
+    .map((r) => ({ ...r, price_usd: usd(r.price_cents), youtube_videos_stored: youtubeCoverage(r.name.replace(/\s*demo\s*$/i, "")).videos, ...bigGoalOf(r.name) }))
+    // giant-goal names first (Mamunur, 15 Dec 2026), the kind's own order inside each group
+    .sort((a, b) => Number(b.big_goal) - Number(a.big_goal));
   return localEnvelope(
     { tags: i.tags, kind: i.kind, shown: out.length, matched_on_steam: res.value.total, games: out, note: `From Steam's store search. Mac = Steam lists a Mac build. Prices are the ${STEAM_CC} store price (what Mamunur pays).` },
-    `${out.length} ${i.kind.replace("_", " ")} Steam games for ${i.tags.join(" / ")}${i.mac_only ? " (Mac only)" : ""}. ${out.filter((g) => g.platforms.mac).length} have a Mac build, ${out.filter((g) => g.youtube_videos_stored === 0).length} have no stored YouTube videos.`,
+    `${out.length} ${i.kind.replace("_", " ")} Steam games for ${i.tags.join(" / ")}${i.mac_only ? " (Mac only)" : ""}. ${out.filter((g) => g.platforms.mac).length} have a Mac build, ${out.filter((g) => g.youtube_videos_stored === 0).length} have no stored YouTube videos.${out.some((g) => g.big_goal) ? ` 🔢 Giant-goal names (listed first): ${out.filter((g) => g.big_goal).map((g) => g.name).join(", ")}.` : ""}`,
     "steam",
     { cached: res.cached, fetchedAt: res.fetchedAt },
   );

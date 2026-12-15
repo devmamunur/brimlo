@@ -257,3 +257,7 @@ Split thumbnail made Sun 29 Nov 2026: `thumbnails/2026-11-29-every-last-grain-ma
 
 **Before the swap (Studio, first 6 h 15 min, Sun 29 Nov 2026 ~1:20 PM Dhaka):** 120 views · CTR **2.8%** (channel 28-day avg 5.4%) · avg view 3:13 · ranking 2 of 10. Old thumbnail = "EVERY LAST GRAIN" + "1.6 TRILLION" hand with grain. Swapping to the split thumbnail now.
 Split thumbnail live: Sun 29 Nov 2026 ~1:30 PM Dhaka (seen on the channel page, 6 h after publish, 88 public views). Check CTR Tue 1 Dec 2026.
+
+## Results — weekly review Tue 15 Dec 2026
+
+7-day views 1,477. 28 d: 16,854 impressions, CTR 3.1% (text test #1), **85.7 h** (most of the 3 weeks), avg ~3:14, 3 subs. Long 100% run + FOLLOW wave = Suggested viewers stayed. Source: Studio Advanced mode (17 Nov – 14 Dec) + daily public-view snapshots.

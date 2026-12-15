@@ -232,3 +232,7 @@ Put Out The Sun, put out the sun demo, put out the sun gameplay, put out the sun
 | Watch hours | | |
 
 **Lessons:** 
+
+## Results — weekly review Tue 15 Dec 2026
+
+7-day views **2,450** (best of the 3 weeks; 1,712 on day 1, flat after day 3). 28 d: 19,453 impressions, CTR 3.7% (text test #4), 68.8 h, avg ~1:40, 3 subs. Retention (API): 21% at ~1:51, 10% at ~4:38. Near-hit (~2.6x median). Source: Studio Advanced mode (17 Nov – 14 Dec) + daily public-view snapshots.

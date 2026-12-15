@@ -26,7 +26,7 @@ Signal flow: **OBS (record) → Resolve A1 track (voice presets) → Bus 1 (mast
 
    Then **Normalize**. Check: click one voice clip → Inspector → **Volume** should go up about **+10 to +13 dB** (raw OBS voice is about -33 LUFS, measured 1 Dec 2026). Only about +3 dB = the peak limit stopped it → check Target Level is 0.0. (Not yet checked if Resolve really uses Target Level as a cap in this mode — confirm on the next video.)
 2. **Fairlight page** → top menu **Fairlight → Presets Library…** → filter **Global Track Presets** → click **Brimlo Studio A Clear** ⭐ → click **Audio 1** (white border) → **Apply**.
-3. Filter by **Global Bus Presets** → click **Brimlo Master** → click **Bus 1** → **Apply**.
+3. Filter by **Global Bus Presets** → click **Brimlo Master Loud** (5 Dec 2026; makes the export reach -14 LUFS) → click **Bus 1** → **Apply**.
 4. Check track **A2** (game) is **not muted** (the **M** button must be grey).
 5. Now edit and cut (Edit page).
 6. Deliver page → render preset **Brimlo YouTube** → check video settings → Audio tab → **Normalize Audio ✓, Standard = YouTube** (it jumps back to "Sample Peak Program" when you untick and tick it) → render.
@@ -40,11 +40,26 @@ Do **not** turn on Leveler / Pitch / EQ in the Inspector for the clip. Everythin
 | Preset | Type (where) | Use |
 |---|---|---|
 | **Brimlo Studio A Clear** ⭐ | Global Track Preset | **Recommended.** Clean, close, natural YouTube voice. Every video. |
-| **Brimlo Studio B Radio** | Global Track Preset | Warmer, thicker "radio host" voice, stronger compression. Only if A sounds thin. |
-| **Brimlo Studio C Bright** | Global Track Preset | Brightest. Only for very loud games where the voice gets lost. |
+| **Brimlo Studio A2 Warm** | Global Track Preset | Warmer, a bit deeper copy of A Clear (more chest, no pitch). Ranked #1 in the 5 Dec 2026 test. |
+| **Brimlo Master Loud** | Global Bus Preset | Bus 1 limiter (+4 dB in, -1.5 dBTP) so the export reaches -14 LUFS. Use with every video. |
 | **Brimlo Master** | Global Bus Preset | Whole Bus 1 setup = master limiter |
 | **Brimlo YouTube** | Render preset (Deliver page) | Export with YouTube loudness |
 | **Brimlo YouTube Shorts** | Render preset (Deliver page) | Same as Brimlo YouTube but **1080×1920** |
+
+**Kept: only A Clear and A2 Warm (Mamunur, Sat 5 Dec 2026).** A3 Deep, A4 Night Radio, B Radio and C Bright were removed ("not that impressive"); backup of all preset files: `~/Documents/Resolve-backup-2026-12-05-presets/`. Test report: [research/reports/2026-12-05-voice-presets](../research/reports/2026-12-05-voice-presets/README.md).
+
+**Made Sat 5 Dec 2026 (Mamunur asked for a deeper, grown-up, soothing voice):** three clones of A Clear (same expander, compressor, de-esser and FX limiter; only EQ and pitch change). Test them and pick by ear.
+
+| Preset | Band 1 HPF | Band 2 (chest) | Band 3 (mud) | Band 4 (presence) | Band 5 shelf | Pitch | Compressor |
+|---|---|---|---|---|---|---|---|
+| **Brimlo Studio A2 Warm** | 80 Hz | bell 120 Hz **+2.5**, Q 0.9 | bell 300 Hz **-3**, Q 1.2 | 3 kHz +2 | 10 kHz +1.5 | none | same as A |
+| **Brimlo Studio A3 Deep** | 75 Hz | bell 110 Hz **+3.5**, Q 0.9 | bell 300 Hz -3.5, Q 1.2 | 2.8 kHz +1.5 | 9 kHz +1 | **-40 cents** | same as A |
+| **Brimlo Studio A4 Night Radio** | 70 Hz | bell 120 Hz **+4.5**, Q 0.8 | bell 320 Hz -4, Q 1.4 | 2.5 kHz +1.5 | 8 kHz +0.5 | **-80 cents** | threshold -28, release 100 |
+| **Brimlo Master Loud** (Global **Bus** Preset) | Bus 1: Fairlight FX Limiter, input **+4 dB**, ceiling **-1.5 dBTP**, release 50 ms | | | | | | |
+
+- Test (simulation in ffmpeg, same 80 s clip, loudness matched): bass/"body" rises A -4.5 → A2 -3.1 → A3 -2.7 → A4 -2.2 dB; clarity drops a little in A4. Gemini (blind, 2 runs + solo) was **not reliable** on small tone differences (mixed up which clip had pitch). Both blind runs agreed only on one thing: **A4 at -80 cents sounds fake/boomy** → try A2 and A3 first; if A4 stays fake, lower its pitch to -50/-60 cents and Band 2 to +3.5.
+- **Why exports were quiet (-17.8 LUFS, Mailed It):** the true peak was exactly -1.0 dBTP, so Deliver's YouTube normalization could not lift the file. Fix: apply **Brimlo Master Loud** to Bus 1 (instead of Brimlo Master). Checked with a real Resolve render (Mailed It timeline, 3 min, A Clear + Brimlo Master Loud, Sat 5 Dec 2026): **-14.0 LUFS, -1.2 dBTP**. The bus limiter works for every track preset (A, A2, A3, A4).
+- No "auto-tune" for speech: Resolve free has no pitch correction, and pitch correction on talking sounds robotic.
 
 The old presets (Brimlo Voice A Natural / B Warm / C Deep, 24 Oct 2026) were **deleted on 1 Dec 2026**. They cut the highs and lowered the pitch, which made an already dull voice duller. The new set has **no pitch change** and **no AI Dialogue Leveler**.
 How they were chosen: [research/reports/2026-12-01-audio-check](../research/reports/2026-12-01-audio-check/README.md) (tested with the audio-check tool before building).
@@ -104,18 +119,20 @@ Test copies in the project "New Project 8" (timelines Test A Clear / Test B Radi
 | Area | Setting |
 |---|---|
 | Output mode | **Advanced** (Simple mode records only one mixed audio track) |
-| Recording path | `/Volumes/WD Black/Videos/obs` |
+| Recording path | `~/Movies/OBS` on the Mac's internal SSD (5 Dec 2026; was `/Volumes/WD Black/Videos/obs` — the external SSD sometimes disconnects and breaks the recording) |
 | Format | Hybrid MOV |
-| Video encoder | Apple VT **HEVC** Hardware, CBR **10000 Kbps**, keyframe 2 s, 60 fps (set Mon 26 Oct 2026, not tested yet). Old setting if the test fails: Apple VT H.264 Hardware, CBR 12000 Kbps. See [recording-and-editing.md](recording-and-editing.md). |
+| Video encoder | Apple VT **HEVC** Hardware, CBR **10000 Kbps**, keyframe 2 s, **30 fps** (30 fps since 5 Dec 2026; was 60). Old setting if the test fails: Apple VT H.264 Hardware, CBR 12000 Kbps. See [recording-and-editing.md](recording-and-editing.md). |
 | Recording audio tracks | **1 + 2** on. Names: 1 = **Voice**, 2 = **Game** |
 | Recording audio encoder | **FFmpeg PCM (24-bit)**, lossless (set 1 Dec 2026; was CoreAudio AAC 160 kbps). ~2 GB more per hour (guess). |
-| Video | 1920×1080 canvas and output, 60 fps |
+| Video | 1920×1080 canvas and output, **30 fps** (5 Dec 2026) |
 | Audio | 48 kHz, stereo. Global audio devices disabled (sources used instead) |
 | Advanced | NV12, Rec.709, Limited (standard) |
 | Mic "Audio Input Capture" (FIFINE AmpliGame AM8, USB) | Track 1 only, **Mono**, fader **0 dB** (was -5 until 1 Dec 2026) |
 | Mic filters | Noise Suppression (**RNNoise**) → **Noise Gate** → **Limiter -3 dB** (release 60 ms) |
-| Noise Gate (changed Tue 1 Dec 2026) | Close **-52 dB** · Open **-44 dB** · Attack **5 ms** · Hold 250 ms · Release **250 ms**. The old -41/-31 opened at the normal talking level and cut word starts and soft endings (audio check, 1 Dec). Breaths come through → raise both by 3 dB. |
-| Mic gain knob (AM8) | About **50%**, mouth 4–6 inches from the top foam end, mic tilted a little to the side |
+| Noise Gate (changed Fri 11 Dec 2026, after the gain went up) | Close **-48 dB** · Open **-40 dB** (was -52/-44 from 1 Dec) · Attack **5 ms** · Hold 250 ms · Release **250 ms**. The old -41/-31 opened at the normal talking level and cut word starts and soft endings (audio check, 1 Dec). Breaths come through → raise both by 3 dB. |
+| Mic gain knob (AM8) | About **70%** (11 Dec 2026; was ~45%), mouth **1–2 inches** from the top foam end. Raw voice now **-30 LUFS** (was -41) |
+| Road noise test (Fri 11 Dec 2026) | Knob ~45%: raw voice only **-41 LUFS**, room/road noise **-58 to -66 dB** (car spikes to -40). OBS gate made the silent parts **fully silent**, so horns/breaths are heard **only while talking**, made loud by Resolve Normalize (+21 dB). The **Mac input volume does nothing** for the AM8 (44% → 75% = no change): gain is the knob only. Fix: knob up to ~70% + mouth **2–3 inches** from the top foam end (dynamic mic: closer = voice louder, road the same). Goal: raw voice about **-30 LUFS** (Normalize adds ≤ +10 dB). After raising the gain, re-test the gate (open/close move up by the same dB). **Result (same night):** knob ~70% + mic 1–1.5 inches → raw voice **-30 LUFS**, road ~-55 dB, gate -48/-40: silence stays fully silent, no words cut (Whisper read every word). Normalize now adds only ~+10 dB. |
+| Horns while talking (tested Sun 13 Dec 2026) | The gate keeps silence clean; horns get in only **while talking** (gate open). DeepFilterNet (free AI cleaner; test tool deleted 13 Dec) was tested on the 12 Dec recording, once and twice: Mamunur could **still hear the noise** → not used. Already done (Mamunur, 13 Dec): mic back toward window/door, window + door closed and sealed. Left to try: mouth ~1 inch + knob ~60% (voice same, road lower), soft things in the room (blanket/curtain on the wall behind the mic), game sound a little louder under the voice in Resolve to hide small horns. Optional small gate step: close -46 / open -38, hold 200 ms. |
 | Old recordings (before the gate) | Resolve → Fairlight → Mixer → A1 **Dynamics** → Expander/Gate on, Gate mode, threshold about **-40 dB** |
 | Game "macOS Audio Capture" | Desktop Audio Capture (all Mac sound), Track 2 only, fader -10 dB, no filters |
 | Screen "Left Display Full" | No audio tracks |

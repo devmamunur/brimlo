@@ -259,3 +259,7 @@ Move the Mountain with a Spoon, move the mountain with a spoon game, move the mo
 | Watch hours | | |
 
 **Lessons:**
+
+## Results — weekly review Tue 15 Dec 2026
+
+7-day views 321. 28 d: 1,789 impressions, CTR 2.7% (text test #2), 7.8 h, avg ~1:24, 1 sub. GO game, but YouTube showed it to very few people. Source: Studio Advanced mode (17 Nov – 14 Dec) + daily public-view snapshots.

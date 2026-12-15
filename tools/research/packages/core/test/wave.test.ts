@@ -15,6 +15,11 @@ describe("gameFromVideo", () => {
     expect(g.name).toBe("Drink The Ocean");
     expect(g.source).toBe("description");
   });
+  it("reads 'Game ➞ X' and does not jump to the next line when it is empty (mcveety / azrilich, 14 Dec 2026)", () => {
+    expect(gameFromVideo({ title: "I finally found it...", description: "so many balls\n\nGame ➞ 10 Million Pixels\nThumbnail Artist ➞ @El_Estofado" }).name).toBe("10 Million Pixels");
+    expect(gameFromVideo({ title: "the trees bullied me, so i killed their entire family", description: "★ Discord\n\nGame ➞ \nThumbnail Artist ➞ https://x.com/Hisu_Art" }).source).toBe("none");
+    expect(gameFromVideo({ title: "x", description: "Game -> Directive: Deforest" }).name).toMatch(/Directive/);
+  });
   it("prefers a Steam link and skips self-promo links", () => {
     const g = gameFromVideo({ title: "Numbers go up", description: "twitch: https://twitch.tv/me\nWishlist: https://store.steampowered.com/app/5401660/Diversion/ " });
     expect(g).toMatchObject({ key: "steam:5401660", name: "Diversion", source: "steam_link" });
@@ -85,6 +90,32 @@ describe("groupWaves", () => {
     expect(unknown.map((u) => u.id)).toEqual(["u1"]);
     expect(games.find((g) => g.game === "Diversion")!.status).toBe("CROWDED");
     expect(games.find((g) => g.game === "Old Game")!.status).toBe("OLD");
+  });
+  it("lists a big watched-channel video with no game name even below the channel's normal views (azrilich, 14 Dec 2026)", () => {
+    // 110K subs, ~82K average views: 50K in 27 h is only ~0.6×, and the game name is only in a comment
+    const chans = new Map([["az", ch("az", 110_000, 82_000 * 400, 400)], ["s", ch("s", 1_000, 10_000)]]);
+    const rows = [
+      { ...toRow(vid("az1", "az", "the trees bullied me, so i killed their entire family", "Game ➞ \nThumbnail Artist ➞ x", 50_359, 27), chans.get("az"), now), query: "channel:azrilich" },
+      { ...toRow(vid("s1", "s", "I did something crazy", "subscribe!", 2_000, 10), chans.get("s"), now), query: "q" },
+      { ...toRow(vid("az2", "az", "another normal one", "Game ➞ ", 9_000, 20), chans.get("az"), now), query: "channel:azrilich" },
+    ];
+    const { unknown } = groupWaves(rows, 2);
+    expect(unknown[0]!.id).toBe("az1"); // biggest first
+    expect(unknown.map((u) => u.id)).not.toContain("az2"); // small + below average: still not listed
+  });
+  it("keeps the watched mark when a search found the same video first", () => {
+    const chans = new Map([["az", ch("az", 110_000, 82_000 * 400, 400)]]);
+    const v = vid("az1", "az", "the trees bullied me, so i killed their entire family", "Game ➞ ", 50_359, 27);
+    const rows = [
+      { ...toRow(v, chans.get("az"), now), query: "incremental game" },
+      { ...toRow(v, chans.get("az"), now), query: "channel:azrilich" },
+    ];
+    expect(groupWaves(rows, 2).unknown.map((u) => u.id)).toEqual(["az1"]);
+  });
+  it("counts a big watched-channel video as a wave signal for a named game", () => {
+    const chans = new Map([["az", ch("az", 110_000, 82_000 * 400, 400)]]);
+    const rows = [{ ...toRow(vid("az1", "az", "trees | Directive: Deforest", "", 50_000, 27), chans.get("az"), now), query: "channel:azrilich" }];
+    expect(groupWaves(rows, 2).games.map((g) => g.game)).toContain("Directive: Deforest");
   });
 });
 
@@ -228,5 +259,26 @@ describe("FOLLOW: proven live waves (channel study 27 Nov 2026)", () => {
   it("cooling ignores tiny channels (< 500 subs)", () => {
     const st = stageOf([row("big", 200_000, 80_000, 100), row("t1", 15, 40, 30), row("t2", 50, 90, 50)]);
     expect(st.cooling).toBe(false);
+  });
+});
+
+describe("giant-goal flag in groupWaves (15 Dec 2026)", () => {
+  it("flags the game and lists a giant-goal game with no signal on big_goal_watch", async () => {
+    const { groupWaves: gw, toRow: tr } = await import("../src/features/youtubeSearch.ts");
+    const now = new Date();
+    const mk = (id: string, title: string, desc: string, views: number, ageH: number, subs: number, avg: number) =>
+      tr(
+        { id, channelId: `c${id}`, title, description: desc, publishedAt: new Date(now.getTime() - ageH * 3600_000).toISOString(), durationSec: 40 * 60, views, likes: 0, comments: 0, tags: [], categoryId: "20", language: "en", live: false } as any,
+        { id: `c${id}`, title: `ch${id}`, subscribers: subs, videoCount: 50, totalViews: avg * 50 } as any,
+        now,
+      );
+    const rows = [
+      { ...mk("a", "I broke 20,000 locks", "Play: https://xmasquerade.itch.io/too-many-locks", 30_000, 20, 300, 800), query: "q" },
+      { ...mk("b", "cleaning windows", "Play: https://foo.itch.io/one-million-windows", 40, 5, 200, 100), query: "q" },
+    ];
+    const r = gw(rows, 2);
+    const locks = r.games.find((g) => /locks/i.test(g.game));
+    expect(locks?.big_goal).toBe(true);
+    expect(r.big_goal_watch.map((w) => w.key)).toContain("itch:foo/one-million-windows");
   });
 });

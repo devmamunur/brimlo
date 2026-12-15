@@ -6,6 +6,7 @@ import { COSTS, quotaStatus, unitsCounter } from "../quota/guard.ts";
 import type { Envelope } from "../result.ts";
 import { channelAverage, isShort } from "../scoring/outlier.ts";
 import { truncate } from "../scoring/text.ts";
+import { bigGoalOf } from "../scoring/bigGoal.ts";
 import { loadChannel, loadUploads, type Deps } from "./channels.ts";
 
 /**
@@ -60,7 +61,7 @@ const WEB_GAME_SITES: RegExp[] = [
 ];
 
 const DESC_PHRASES =
-  /(?:the game is called|this game is called|game is called|name of the game(?: is)?|game name|game title|game|juego|jogo|spiel)\s*[:=\-–]\s*["“']?([^\n"”'!?|(\[]{2,50})|(?:the game is called|this game is called|game is called|name of the game is)\s+["“']?([^\n"”'.!?|(\[]{2,50})/i;
+  /(?:the game is called|this game is called|game is called|name of the game(?: is)?|game name|game title|game|juego|jogo|spiel)[ \t]*[:=\-–➞→➜►>]+[ \t]*["“']?([^\n"”'!?|(\[]{2,50})|(?:the game is called|this game is called|game is called|name of the game is)\s+["“']?([^\n"”'.!?|(\[]{2,50})/i;
 
 const TITLE_NOISE = /\b(part|ep\.?|episode|day|#\d|full game|gameplay|walkthrough|let'?s play|no commentary|100%|ending|review|live|stream|test|reaction|tutorial|guide|shorts?)\b/i;
 
@@ -286,34 +287,28 @@ export const DEFAULT_WAVE_QUERIES = [
   "free game",
 ];
 
-/** Channel watch (27 Nov 2026): niche channels whose new uploads show which games are waving, whatever the title says.
- * The five tracked small channels, the big incremental channels, and small channels that had follower hits. ~2 units each per scan (2-h cache). */
+/** Channel watch: niche channels whose new uploads show which games are waving, whatever the title says.
+ * Set by Mamunur on Mon 14 Dec 2026: the 4 growing small channels, 9 big incremental channels, and 2 small channels with big hits
+ * (VitaminGames: Every Last Grain 100% 326K; 미니즈TV (Korean): Every Last Grain 23K). ~2 units each per scan (2-h cache). */
 export const WATCH_CHANNELS: Record<string, string> = {
+  // the 4 growing small channels (role models)
   LuckyLemon: "UCFiYAfmsb0rDd-K9zmepKJg",
   IdleAlex: "UCzGxm5yyLLed_4vgbHUzoNA",
   "Ridiculously Random": "UCDKejJPw0vqH7dmsMNnWe6Q",
   KitGain: "UCnsLYk1uwjsmgP-7j3YlDtw",
+  // big incremental channels
   Azrilich: "UC-6l1LiHsSI67Q9xEXxjghg",
   ImCade: "UCo8F0MWDvuVK21VMC2PHcZQ",
   DangerouslyFunny: "UCudlnfkmb1LgK4tSgctPNOQ",
   "Idle cub": "UCDD9T_c6VD6g1yRXPXW5stw",
   mcveety: "UC2AZdI8C4RNBlE6vsG2_-fQ",
-  FungalBrainRot: "UCH7FyUuZS8g6rkjF6PPSRpA",
-  "Fox Clicks Again": "UCTRnLE6SbgB-OnL_10ZiNRg",
-  Normalhs: "UCUHXdlXWEuLisZYGP7DSIrg",
-  "Sonoket Gaming": "UCtnriB4rkC67ZFzOEBd96-g",
-  "Idle Gamer": "UCJ6ggxJbbJC_Pi614GcJQRQ",
-  "Ash Swoon": "UCqeMvLE3ngOlcpxy4SHRoMw",
-  "Malakye G": "UCw5VoRd90uW9DnLpc7DlxpQ",
-  Beevr: "UCrtfo988HVPj09yYriW1Kyw",
-  "Idle Enns": "UCZQ27fCt0UW8ygEhqMaRNbg",
-  "Jyku Plays": "UCBEk7I3mWTQ_24fE5_knOIQ",
   GrayStillPlays: "UCzEy7pi3B7TIS9cn_sdKK9A",
-  Yusterday: "UCT7FUINjh296Tcz0SzUPFUg",
-  "Trey Tries Games": "UCPO-R0aGsHYVCdEY2SWwYaQ",
-  Floydsonson: "UCO9XZbb3iTp4l5dsLkW8Z1w",
   Skoottie: "UCI_NMOUQwdBGLw-PlcdcWsw",
-  IdleRocky: "UCiA7OPYYYRjo0UZ9c4pxAlA",
+  "Sonoket Gaming": "UCtnriB4rkC67ZFzOEBd96-g",
+  Yusterday: "UCT7FUINjh296Tcz0SzUPFUg",
+  // added 14 Dec 2026
+  VitaminGames: "UCyfAVY3G6ppVX_VKs330wZA",
+  "미니즈TV": "UCtKUEfrCSnQAC9be3iNLeWA",
 };
 
 export const waveScanInput = z.object({
@@ -369,6 +364,22 @@ export interface WaveGame {
   history?: { checked: boolean; english_long_videos_all_time: number; first_english_signal_days_ago: number | null; oldest_english_video_days_ago: number | null; biggest_english_channel_subs: number; note: string; possible_name_clash: { title: string; channel: string; channel_subs: number; views: number; days_ago: number | null; url: string }[] };
   top: Pick<SearchRow, "title" | "channel" | "channel_subs" | "views" | "age_hours" | "outlier_score" | "views_per_hour" | "language" | "url">[];
   found_by: string[];
+  /** Giant number / "every last" / "too many" in the game name (Mamunur, 15 Dec 2026): sorted first inside its verdict, a tie-breaker, never a GO by itself. */
+  big_goal: boolean;
+  big_goal_reason: string | null;
+}
+
+/** A giant-goal game seen in the window with English videos but no wave signal yet: re-check it every ~6 h. */
+export interface BigGoalWatch {
+  game: string;
+  key: string;
+  link: string | null;
+  big_goal_reason: string | null;
+  english_videos: number;
+  best_views: number;
+  best_views_per_hour: number;
+  newest_hours_ago: number;
+  top: Pick<SearchRow, "title" | "channel" | "channel_subs" | "views" | "age_hours" | "url">[];
 }
 
 export type Stage = "EARLY" | "BIG_JUST_POSTED" | "LATE";
@@ -415,12 +426,19 @@ export function verdictOf(g: Pick<WaveGame, "status" | "re_wave" | "stage" | "co
 
 /** A wave signal needs real views (≥ 1,000) AND a high outlier score or fast growth on a small channel. */
 const isSignal = (r: SearchRow, minOutlier: number) => r.views >= 1_000 && (r.outlier_score >= minOutlier || (r.channel_subs < 50_000 && r.views_per_hour >= 300));
+/** A big video (≥ 20,000 views) from a watched niche channel is a signal even below the channel's normal views (azrilich "the trees bullied me…" 50K in 27 h at 0.6× his median, no game name in title or description — missed on 14 Dec 2026). */
+export const BIG_WATCHED_VIEWS = 20_000;
+const isBigWatched = (r: SearchRow & { query?: string }) => r.views >= BIG_WATCHED_VIEWS && (r.query ?? "").includes("channel:");
 
 /** Pure: group search rows by game and judge each wave. */
-export function groupWaves(rows: (SearchRow & { query: string })[], minOutlier: number, windowHours = 48): { games: WaveGame[]; unknown: SearchRow[] } {
+export function groupWaves(rows: (SearchRow & { query: string })[], minOutlier: number, windowHours = 48): { games: WaveGame[]; unknown: SearchRow[]; big_goal_watch: BigGoalWatch[] } {
   const groups = new Map<string, (SearchRow & { query: string })[]>();
   const unknown: SearchRow[] = [];
   const seen = new Set<string>();
+  // merge the queries of the same video first, so a watched-channel video also found by a search keeps its "channel:" mark
+  const queriesById = new Map<string, Set<string>>();
+  for (const r of rows) for (const q of r.query.split(",")) (queriesById.get(r.id) ?? queriesById.set(r.id, new Set()).get(r.id)!).add(q);
+  rows = rows.map((r) => ({ ...r, query: [...queriesById.get(r.id)!].join(",") }));
   for (const r of rows) {
     if (seen.has(r.id)) {
       // same video found by another query: remember the query
@@ -429,7 +447,8 @@ export function groupWaves(rows: (SearchRow & { query: string })[], minOutlier: 
     }
     seen.add(r.id);
     if (!r.game_key) {
-      if (isSignal(r, minOutlier)) unknown.push(r);
+      // no game name: list it when it is a signal, or a big video (≥ 20K) from a watched niche channel — the game name may be only in a comment
+      if (isSignal(r, minOutlier) || isBigWatched(r)) unknown.push(r);
       continue;
     }
     const list = groups.get(r.game_key) ?? [];
@@ -449,9 +468,28 @@ export function groupWaves(rows: (SearchRow & { query: string })[], minOutlier: 
     } else byName.set(nk, k);
   }
   const games: WaveGame[] = [];
+  const bigGoalWatch: BigGoalWatch[] = [];
   for (const [key, list] of groups) {
-    const signals = list.filter((r) => isSignal(r, minOutlier));
-    if (!signals.length) continue;
+    const signals = list.filter((r) => isSignal(r, minOutlier) || isBigWatched(r));
+    if (!signals.length) {
+      // a giant-goal game with English videos but no signal yet: keep it on a watch list (catch it early)
+      const name = list.find((r) => r.game_link)?.game ?? list[0]!.game ?? key;
+      const bg = bigGoalOf(name);
+      const en = list.filter((r) => r.english && r.age_hours <= windowHours);
+      if (bg.big_goal && en.length)
+        bigGoalWatch.push({
+          game: name,
+          key,
+          link: list.find((r) => r.game_link)?.game_link ?? null,
+          big_goal_reason: bg.big_goal_reason,
+          english_videos: en.length,
+          best_views: Math.max(...en.map((r) => r.views)),
+          best_views_per_hour: Math.max(...en.map((r) => r.views_per_hour)),
+          newest_hours_ago: Math.min(...en.map((r) => r.age_hours)),
+          top: [...en].sort((a, b) => b.views - a.views).slice(0, 3).map((r) => ({ title: r.title, channel: r.channel, channel_subs: r.channel_subs, views: r.views, age_hours: r.age_hours, url: r.url })),
+        });
+      continue;
+    }
     const english = list.filter((r) => r.english);
     const englishSignals = signals.filter((r) => r.english);
     const firstEnglish = englishSignals.length ? Math.max(...englishSignals.map((r) => r.age_hours)) : null;
@@ -486,13 +524,16 @@ export function groupWaves(rows: (SearchRow & { query: string })[], minOutlier: 
         .slice(0, 4)
         .map((r) => ({ title: r.title, channel: r.channel, channel_subs: r.channel_subs, views: r.views, age_hours: r.age_hours, outlier_score: r.outlier_score, views_per_hour: r.views_per_hour, language: r.language, url: r.url })),
       found_by: [...new Set(list.flatMap((r) => r.query.split(",")))],
+      ...bigGoalOf((linked ?? list[0]!).game ?? key),
     });
   }
   for (const g of games) Object.assign(g, verdictOf(g, windowHours));
   const rank = { OPEN: 0, CROWDED: 1, NO_ENGLISH_SIGNAL: 2, OLD: 3 } as const;
-  games.sort((a, b) => rank[a.status] - rank[b.status] || b.english_views_per_hour - a.english_views_per_hour || b.best_outlier - a.best_outlier);
-  unknown.sort((a, b) => b.outlier_score - a.outlier_score);
-  return { games, unknown };
+  games.sort((a, b) => rank[a.status] - rank[b.status] || Number(b.big_goal) - Number(a.big_goal) || b.english_views_per_hour - a.english_views_per_hour || b.best_outlier - a.best_outlier);
+  // big watched-channel videos first (a 50K niche video at 0.6× must not fall out of the top 10), then by outlier score
+  unknown.sort((a, b) => Number(isBigWatched(b)) - Number(isBigWatched(a)) || (isBigWatched(a) ? b.views - a.views : b.outlier_score - a.outlier_score));
+  bigGoalWatch.sort((a, b) => b.best_views_per_hour - a.best_views_per_hour);
+  return { games, unknown, big_goal_watch: bigGoalWatch };
 }
 
 /** Pure: judge a game's all-time English history from a no-time-limit search of its name.
@@ -619,7 +660,7 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
   const unknown = grouped.unknown;
   // history check: the hottest live candidates first, up to history_check
   // likely GO games first (no big English video seen in the window), then the hottest
-  const candidates = games.filter(isLive).sort((a, b) => Number(a.stage !== "EARLY") - Number(b.stage !== "EARLY") || b.english_views_per_hour - a.english_views_per_hour);
+  const candidates = games.filter(isLive).sort((a, b) => Number(a.stage !== "EARLY") - Number(b.stage !== "EARLY") || Number(b.big_goal) - Number(a.big_goal) || b.english_views_per_hour - a.english_views_per_hour);
   // games seen only in other languages with strong views: the English wave can be older than the window (Ball Picker, 28 Nov 2026)
   const foreign = games
     .filter((g) => g.status === "NO_ENGLISH_SIGNAL" && g.top.some((t) => t.views >= 5_000 || t.outlier_score >= i.min_outlier))
@@ -641,7 +682,8 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
   }
   // live English waves first, hottest first; status is only a label
   const vRank = { GO: 0, FOLLOW: 1, LATE: 2, NO: 3 } as const;
-  games.sort((a, b) => Number(isLive(b)) - Number(isLive(a)) || vRank[a.verdict] - vRank[b.verdict] || b.english_views_per_hour - a.english_views_per_hour);
+  // giant-goal games first inside the same verdict (tie-breaker, Mamunur 15 Dec 2026)
+  games.sort((a, b) => Number(isLive(b)) - Number(isLive(a)) || vRank[a.verdict] - vRank[b.verdict] || Number(b.big_goal) - Number(a.big_goal) || b.english_views_per_hour - a.english_views_per_hour);
   const live = games.filter(isLive);
   const found = (g: WaveGame) => Boolean(g.history && g.history.english_long_videos_all_time > 0);
   const go = live.filter((g) => g.verdict === "GO" && found(g));
@@ -658,7 +700,7 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
     : "NO GAME NOW: no live English wave. Rest, and scan again in ~6–12 h.";
   const warnings = warningsFor(source);
   if (failed.length) warnings.push(`Some searches failed: ${failed.join(" | ")}`);
-  if (unknown.length) warnings.push(`${unknown.length} signal videos have no game name found. Open them (description / first minute) — a hit game can hide here.`);
+  if (unknown.length) warnings.push(`${unknown.length} signal videos have no game name found. Open them (description, top comments, first minute) — a hit game can hide here; big videos (≥ 20K) from watched niche channels are listed first, even at a low outlier score.`);
   return {
     data: {
       checked_at: now.toISOString(),
@@ -671,12 +713,14 @@ export async function waveScan(input: z.infer<typeof waveScanInput>, deps: Deps 
       verdict: overall,
       verdict_text: overallText,
       verdict_rules: "GO = live English wave ≤ window AND (0 big English videos ≥ 30K, or exactly 1 that is ≤ 24 h old) AND not cooling, history checked. FOLLOW = after the big channels, but the wave is proven and live (1+ English video ≥ 50K in the last 21 days) and not cooling. LATE = 2+ big videos or the first > 24 h old. NO = old or cooling. From the wave-timing study 27 Nov 2026 (Brimlo before big channels ~1,800 avg, after ~400, no wave ~110). Claude still runs the hard gates and the Brimlo fit gate.",
-      shortlist: live.slice(0, 3).map((g) => ({ game: g.game, verdict: g.verdict, verdict_reason: g.verdict_reason, stage: g.stage, big_videos: g.big_videos, proven_videos_21d: g.proven_videos_21d, first_big_video_hours_ago: g.first_big_video_hours_ago, cooling: g.cooling, label: g.re_wave ? "RE_WAVE" : g.status, history_checked: Boolean(g.history), english_wave_age_hours: g.english_wave_age_hours, english_views_per_hour: g.english_views_per_hour, english_long_videos: g.history?.english_long_videos_all_time ?? g.english_long_videos, link: g.link })),
+      shortlist: live.slice(0, 3).map((g) => ({ game: g.game, verdict: g.verdict, verdict_reason: g.verdict_reason, stage: g.stage, big_videos: g.big_videos, proven_videos_21d: g.proven_videos_21d, first_big_video_hours_ago: g.first_big_video_hours_ago, cooling: g.cooling, label: g.re_wave ? "RE_WAVE" : g.status, history_checked: Boolean(g.history), english_wave_age_hours: g.english_wave_age_hours, english_views_per_hour: g.english_views_per_hour, english_long_videos: g.history?.english_long_videos_all_time ?? g.english_long_videos, link: g.link, big_goal: g.big_goal, big_goal_reason: g.big_goal_reason })),
+      big_goal_note: "big_goal = a giant number, 'every last', 'too many' or '100%' in the game name (Brimlo's best type: Drink the Ocean, Every Last Grain). A tie-breaker and a reason to re-check every ~6 h, never a GO by itself (no wave ≈ 50–320 views). big_goal_watch = such games with English videos in the window but no wave signal yet.",
+      big_goal_watch: grouped.big_goal_watch.slice(0, 10),
       history_note: i.history_check || i.foreign_check ? `History checked for ${toCheck.length} games (top live candidates + ${foreign.length} seen only in other languages). Games without 'history' were only seen in the ${i.hours}-h window: run wave_scan again with more history_check or check them in Chrome.` : "No history check: a game can look fresh but have older videos.",
       games: games.slice(0, i.limit),
       unknown_game_signals: unknown.slice(0, 10).map((r) => ({ title: r.title, channel: r.channel, channel_subs: r.channel_subs, views: r.views, age_hours: r.age_hours, outlier_score: r.outlier_score, language: r.language, url: r.url, description_start: r.description_start })),
     },
-    summary: `${overallText} | Wave scan (${queries.length} searches + ${i.watch_channels.length} watched channels + ${toCheck.length} history checks, last ${i.hours} h): ${games.length} games with signals, ${live.length} with a live English wave${live.length ? `: ${live.slice(0, 3).map((g) => `${g.game} [${g.re_wave ? "RE_WAVE" : g.status}] (wave ${g.english_wave_age_hours} h, ${g.history ? `${g.history.english_long_videos_all_time} EN long all time` : "history not checked"}, ${g.verdict})`).join("; ")}` : ""}. ${unknown.length} signal videos without a game name.`,
+    summary: `${overallText} | Wave scan (${queries.length} searches + ${i.watch_channels.length} watched channels + ${toCheck.length} history checks, last ${i.hours} h): ${games.length} games with signals, ${live.length} with a live English wave${live.length ? `: ${live.slice(0, 3).map((g) => `${g.game} [${g.re_wave ? "RE_WAVE" : g.status}] (${g.big_goal ? "🔢 giant goal, " : ""}wave ${g.english_wave_age_hours} h, ${g.history ? `${g.history.english_long_videos_all_time} EN long all time` : "history not checked"}, ${g.verdict})`).join("; ")}` : ""}. ${unknown.length} signal videos without a game name.${grouped.big_goal_watch.length ? ` 🔢 Giant-goal games, no wave yet (re-check ~6 h): ${grouped.big_goal_watch.slice(0, 5).map((g) => `${g.game} (${g.english_videos} EN, best ${g.best_views})`).join("; ")}.` : ""}`,
     source,
     fetched_at: now.toISOString(),
     cached: allCached,

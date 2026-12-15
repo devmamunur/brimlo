@@ -21,7 +21,7 @@ import subprocess
 import sys
 
 LOG_DIR = os.path.expanduser("~/Library/Application Support/obs-studio/logs")
-REC_DIR = "/Volumes/WD Black/Videos/obs"
+REC_DIR = os.path.expanduser("~/Movies/OBS")  # internal SSD since 5 Dec 2026 (was /Volumes/WD Black/Videos/obs)
 SILENT_DB = -80.0  # mean volume below this = no sound at all
 OK, BAD, WARN = "✅", "❌", "⚠️"
 

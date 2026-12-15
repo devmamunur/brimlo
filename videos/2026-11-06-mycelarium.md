@@ -327,6 +327,8 @@ mycelarium, mycelarium 100%, mycelarium gameplay, mycelarium full game, mycellar
 
 On track for a hit (~100 views/day). 34% left at ~2 min.
 
+**Studio, since published (read Sat 5 Dec 2026 ~5:30 PM Dhaka):** 5.7K impressions · CTR 3.7% · 899 views · avg 2:42 · Browse 69.9%, Search 17.3% (top term "mycelarium"). Live: title C + "100%" thumbnail. Impressions curve almost flat since late Nov. **Decision: no new thumbnail** (old video with very few impressions now; it's already bright; time goes to new videos). Refresh only if Mycelarium gets a new YouTube wave.
+
 ## Short: one mushroom, whole Earth (16 Nov 2026)
 
 | | |

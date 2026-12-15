@@ -4,7 +4,11 @@ Update this every Sunday (`/weekly-review`) and after big events.
 
 ## Right now
 
-**Last updated:** Thu 26 Nov 2026 (full audit, see [weekly review](../analytics/weekly-reviews.md))
+- **Weekly review Tue 15 Dec 2026:** 24 subs, **588 qualified watch hours** (Studio Earn, 10 Dec). 28 days: 18,532 views, 548.8 h (~137 h/week; need ~154), CTR 4.0%. 11 long videos in 3 weeks; 7-day median ~950 views (was ~180). Best: Put Out The Sun (2,450). Unharvest swap to B is due (2.2% CTR). Drain It All is edited but not published. Full review: [weekly-reviews.md](../analytics/weekly-reviews.md).
+
+**Last updated:** Tue 15 Dec 2026 (weekly review) · Fri 11 Dec 2026 ~12:50 AM (Unharvest scheduled) · Thu 26 Nov 2026 (full audit, see [weekly review](../analytics/weekly-reviews.md))
+
+- **Unharvest scheduled Fri 11 Dec 2026, 1:00 AM Dhaka** ("I Withered 100% of the WORLD With One Finger", 1:20:27, https://youtu.be/CGXdgJ3PZEk). Playlist, subtitles, end screen set in Studio. Swap check Sun 13 Dec (to B if weak); 7-day results Fri 18 Dec. Next: one game, picked fresh (`/pick-game`).
 
 - **Kick Rocks scheduled Thu 26 Nov 2026, 4:00 AM Dhaka** ("My Boss Said Go Kick Rocks, So I Made It My CAREER", 46:20, https://youtu.be/sBxmm2Rwb5s). Playlists, game title, subtitles, end screen set in Studio. Swap check Sun 29 Nov (to B if weak); 7-day results Thu 3 Dec. Subs: 11. Next: one game, picked fresh (`/pick-game`).
 
@@ -41,6 +45,7 @@ Update this every Sunday (`/weekly-review`) and after big events.
 | Date | Subs | Total views | Watch hours (365 days) | Videos | Notes |
 |---|---|---|---|---|---|
 | 13 Oct 2026 | ? | ? | ? | 1 public + 1 scheduled | Fill from YouTube Studio |
+| 15 Dec 2026 | 24 | 24,439 | **588 qualified** (Studio Earn, data 10 Dec) · 678 (API, to 14 Dec) | 28 public | 28 days (Studio, 17 Nov – 14 Dec): 129,886 impressions, CTR 4.0% (Search 9.1%, Browse 4.0%, Suggested 3.2%), 18,532 views, 548.8 h, +17 subs. Suggested = 55% of watch time from 17% of views. |
 | 26 Nov 2026 | 11 | 11,457 | **306 qualified** (Studio Earn, data 20 Nov) · 368 (API, to 22 Nov) | 18 public long + 7 private Shorts | 28 days (Studio): 60,097 impressions, CTR 5.4% (Search 8.9%, Suggested 4.5%, Browse 3.7%), 11,444 views, 360 h, +9 subs. Last API week (16–22 Nov): 183 h. Drink the Ocean = 37% of watch time. |
 | 11 Nov 2026 | 3 | 3,187 | **75 qualified** (Studio Earn, data 5 Nov) · 99.4 (API, to 10 Nov) | 14 public + 1 private | Last 7 days (4–10 Nov): 840 views, 29.6 h, +1 sub. 28 days (Studio): 19,181 impressions, CTR 4.5% (Search 11.7%, Browse 3.3%). Hits = wave games. See [weekly review](../analytics/weekly-reviews.md). |
 | 6 Nov 2026 | 2 (3 gained, 1 lost in 365 days) | 2,310 | **69.6** (365 days, vidIQ / YouTube Analytics) | 11 public | Engaged views 812 (35%). Avg view 5:04. Traffic 1 Oct–6 Nov: Home/Browse 1,562 views but only 317 engaged (avg 3:35); Search 450 (avg 6:34, **1/3 of all watch time**); Suggested 200 (avg 6:26). Pack Ripper: Home viewers avg **15 seconds**; only 20% left at ~2:15. |
@@ -55,6 +60,7 @@ Update this every Sunday (`/weekly-review`) and after big events.
 | 6 Nov 2026 | 2 | 0.2% | 69.6 | 0.9% |
 | 11 Nov 2026 | 3 | 0.3% | 75 (Studio, 5 Nov) / 99.4 (API, 10 Nov) | 0.9–1.2% |
 | 26 Nov 2026 | 11 | 1.1% | 306 (Studio, 20 Nov) | 3.8% |
+| 15 Dec 2026 | 24 | 2.4% | 588 (Studio, 10 Dec) / 678 (API, 14 Dec) | 7.4% |
 
 ## Open to-dos
 
