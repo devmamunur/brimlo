@@ -158,7 +158,8 @@ Last updated: Mon 14 Dec 2026 ~0:30 AM (Scrap the Giant edited 1:08:43, /finish-
 
 | Upload | Video | Status |
 |---|---|---|
-| Tue 15 Dec | Scout pick | ❓ |
+| **Wed 16 Dec, 2:30–4 AM Dhaka** (record Tue 15 Dec evening) | **Squeegee Crew (free Mana browser game)** — ✅ GO (new Mana game, 0 videos). "I Cleaned 100% of a GIANT Skyscraper With One Squeegee". [file](../videos/2026-12-16-squeegee-crew.md) | 📝 planned |
+| **Thu 17 Dec, 2:30–4 AM Dhaka** (record Wed 16 Dec evening) | **One Billion Burgers Please (free Steam demo)** — ✅ GO (azrilich 73K 19 h; launch window passed at publish ~55 h). "I Ate a GIANT Burger Mountain With One Toilet". [file](../videos/2026-12-17-one-billion-burgers-please.md) | ✂️ edited, 1:48:25 — ready to upload |
 | Fri 18 Dec | Calm long video (best "relaxing" game so far) | ❓ |
 | Sun 20 Dec | Scout pick | ❓ |
 

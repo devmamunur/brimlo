@@ -41,6 +41,8 @@ Do **not** turn on Leveler / Pitch / EQ in the Inspector for the clip. Everythin
 |---|---|---|
 | **Brimlo Studio A Clear** ⭐ | Global Track Preset | **Recommended.** Clean, close, natural YouTube voice. Every video. |
 | **Brimlo Studio A2 Warm** | Global Track Preset | Warmer, a bit deeper copy of A Clear (more chest, no pitch). Ranked #1 in the 5 Dec 2026 test. |
+| **Brimlo Studio A5 Grown Up** (test) | Global Track Preset | Made Tue 15 Dec 2026: more bass, warmer top, pitch -50 cents for a mid-age man voice. Mamunur tests by ear. |
+| **new test** (Mamunur's) | Global Track Preset | His hand test of A2 Warm, 15 Dec 2026: Band 2 +5.0, Band 4 -2.1, Band 5 -1.0. |
 | **Brimlo Master Loud** | Global Bus Preset | Bus 1 limiter (+4 dB in, -1.5 dBTP) so the export reaches -14 LUFS. Use with every video. |
 | **Brimlo Master** | Global Bus Preset | Whole Bus 1 setup = master limiter |
 | **Brimlo YouTube** | Render preset (Deliver page) | Export with YouTube loudness |
@@ -55,6 +57,7 @@ Do **not** turn on Leveler / Pitch / EQ in the Inspector for the clip. Everythin
 | **Brimlo Studio A2 Warm** | 80 Hz | bell 120 Hz **+2.5**, Q 0.9 | bell 300 Hz **-3**, Q 1.2 | 3 kHz +2 | 10 kHz +1.5 | none | same as A |
 | **Brimlo Studio A3 Deep** | 75 Hz | bell 110 Hz **+3.5**, Q 0.9 | bell 300 Hz -3.5, Q 1.2 | 2.8 kHz +1.5 | 9 kHz +1 | **-40 cents** | same as A |
 | **Brimlo Studio A4 Night Radio** | 70 Hz | bell 120 Hz **+4.5**, Q 0.8 | bell 320 Hz -4, Q 1.4 | 2.5 kHz +1.5 | 8 kHz +0.5 | **-80 cents** | threshold -28, release 100 |
+| **Brimlo Studio A5 Grown Up** (15 Dec 2026, made from the A3 Deep backup file) | **70 Hz** | bell 110 Hz **+4.5**, Q 0.9 | bell 300 Hz **-4**, Q 1.2 | 2.8 kHz **+1** | **8 kHz -1** | **-50 cents** | same as A |
 | **Brimlo Master Loud** (Global **Bus** Preset) | Bus 1: Fairlight FX Limiter, input **+4 dB**, ceiling **-1.5 dBTP**, release 50 ms | | | | | | |
 
 - Test (simulation in ffmpeg, same 80 s clip, loudness matched): bass/"body" rises A -4.5 → A2 -3.1 → A3 -2.7 → A4 -2.2 dB; clarity drops a little in A4. Gemini (blind, 2 runs + solo) was **not reliable** on small tone differences (mixed up which clip had pitch). Both blind runs agreed only on one thing: **A4 at -80 cents sounds fake/boomy** → try A2 and A3 first; if A4 stays fake, lower its pitch to -50/-60 cents and Band 2 to +3.5.

@@ -23,7 +23,7 @@ Run through this before every upload. After uploading, run `/publish`.
 
 ## Thumbnail
 
-- [ ] House style v4 premium paint (`playbook/thumbnails.md`): thick even outlines, two-tone shading, clean bright colors, simple background, pure white POV hand with a black outline, no sleeve (the Brimlo character, 13 Dec 2026) **doing the job** with a natural grip, one big object close up, top 25% empty; text added in Canva in text style v3 (Lilita One, outline 85, black 3D copy), never the title's words
+- [ ] House style v4 premium paint (`playbook/thumbnails.md`): thick even outlines, two-tone shading, clean bright colors, simple background, pure white POV hand with a black outline, real hand anatomy and one light grey shadow, no sleeve (the Brimlo character v5, 17 Dec 2026; no hand image attached) **doing the job** with a natural grip, one big object close up, top 25% empty; text added in Canva in text style v3 (Lilita One, outline 85, black 3D copy), never the title's words
 - [ ] Made with the master prompt + AVOID part in [thumbnails.md](thumbnails.md); object looks like the real game
 - [ ] Readable at phone size
 - [ ] No corner boxes and no mascot/logo stamp in any corner
