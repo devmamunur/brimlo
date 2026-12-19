@@ -10,7 +10,6 @@
 | End screen | **Specific video: Big Ice** ("I Spent an Hour Destroying a GIANT Mountain of ICE!", changed from Best for viewer on Tue 17 Nov 2026 by Claude, Mamunur's request: send Drink the Ocean viewers to Big Ice) + Satisfying Upgrade Games + Subscribe, 1:36:02–1:36:22. Switch back to Best for viewer later (~1–2 weeks). |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% (free browser game, same as Scrapecremental; checked against the video: drink → treasure → sell → upgrades = satisfying upgrade game) |
 | Runs on | Chrome on the Mac (no CrossOver). Played to 100% ✅ |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 60–90 min (Jayify's full run: 1 h 40 min game time, 54 min after his edit) |
 | YouTube link | https://youtu.be/HpeLCQoVhNk (Studio: https://studio.youtube.com/video/HpeLCQoVhNk/edit) |
 

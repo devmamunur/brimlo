@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe (imported, video slot set to Best for viewer) — set: ✅ 29 Nov |
 | Playlists | Satisfying Upgrade Games |
 | Runs on | Chrome on the Mac, fullscreen (like Drink the Ocean and Big Ice). Played fine |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 60–90 min planned · **real: 1:55:24** (no silences, talk 88%) |
 | YouTube link | https://youtu.be/yDM7mSq_DpA |
 

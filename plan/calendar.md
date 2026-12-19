@@ -159,8 +159,9 @@ Last updated: Mon 14 Dec 2026 ~0:30 AM (Scrap the Giant edited 1:08:43, /finish-
 | Upload | Video | Status |
 |---|---|---|
 | **Wed 16 Dec, 2:30–4 AM Dhaka** (record Tue 15 Dec evening) | **Squeegee Crew (free Mana browser game)** — ✅ GO (new Mana game, 0 videos). "I Cleaned 100% of a GIANT Skyscraper With One Squeegee". [file](../videos/2026-12-16-squeegee-crew.md) | 📝 planned |
-| **Thu 17 Dec, 2:30–4 AM Dhaka** (record Wed 16 Dec evening) | **One Billion Burgers Please (free Steam demo)** — ✅ GO (azrilich 73K 19 h; launch window passed at publish ~55 h). "I Ate a GIANT Burger Mountain With One Toilet". [file](../videos/2026-12-17-one-billion-burgers-please.md) | ✂️ edited, 1:48:25 — ready to upload |
-| Fri 18 Dec | Calm long video (best "relaxing" game so far) | ❓ |
+| **Thu 17 Dec, 2:30–4 AM Dhaka** (record Wed 16 Dec evening) | **One Billion Burgers Please (free Steam demo)** — ✅ GO (azrilich 73K 19 h; launch window passed at publish ~55 h). "I Ate a GIANT Burger Mountain With One Toilet". [file](../videos/2026-12-17-one-billion-burgers-please.md) | ✅ published Thu 17 Dec 2:15 AM Dhaka (https://youtu.be/HZ4G-fXxYVU) — 133 views day 1, CTR 2.4% |
+| **Fri 18 Dec, ~9 AM Dhaka** (record Fri 18 Dec ~5 AM) | **Too Many Locks (free itch browser game)** — 🥈 FOLLOW 🔢 (launch window passed; azrilich 56K 1 d). "I Broke 100% of a 20,000 LOCK Vault With One Lockpick". [file](../videos/2026-12-18-too-many-locks.md) | 📅 scheduled 9:15 AM, https://youtu.be/pLEDjS4g3SA |
+| **Sat 19 Dec, afternoon/evening Dhaka** (record Sat 19 Dec ~2 PM, holiday) | **The Resilience Protocol (free Steam demo)** — ✅ GO (GrayStillPlays 108K at 9.6 h, checked 1:40 PM Dhaka). "I Flipped One Switch Until They Let Me Out". [file](../videos/2026-12-19-the-resilience-protocol.md) | 📅 scheduled 6:00 PM Dhaka |
 | Sun 20 Dec | Scout pick | ❓ |
 
 ### Week 11 · 21–27 Dec

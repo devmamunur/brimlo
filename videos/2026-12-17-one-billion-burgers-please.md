@@ -17,7 +17,7 @@
 
 | | |
 |---|---|
-| Status | ✂️ edited — final export ready Thu 17 Dec 2026 1:17 AM Dhaka (`/Volumes/WD Black/Videos/da-vinci/One Billion Burgers Please.mov`, 1:48:25). Not uploaded yet. |
+| Status | ✅ published Thu 17 Dec 2026 2:15 AM Dhaka (public). Day 1 (checked Fri 18 Dec 2026 ~6 AM Dhaka): 133 views, 2.3K thumbnail impressions, CTR 2.4–2.8%, avg view 6:33. Flop (channel median ~760–950). |
 | Upload | Thu 17 Dec 2026, 2:30–4 AM Dhaka (publish as soon as ready) |
 | Label | ✅ **GO** by the tool (one big video ≤ 24 h: azrilich 73K in 19 h). First English outlier: ShadesOfNate 27K, ~48 h ago (checked Wed 16 Dec 7:40 PM Dhaka). At publish it will be ~55 h → **the launch window has passed**, but the wave is hot: azrilich's viewers are searching now. Other: Sir Krojak 923 (16 h), Shorts 28K + 44K. |
 | Game | One Billion Burgers Please — free Steam demo (app 5587200), full game Q1 2027. https://store.steampowered.com/app/5585270/ |
@@ -25,7 +25,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: yes (17 Dec 2026) |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | Windows only → CrossOver Steam (recorded fine). |
-| Mascot | no |
 | Length | **1:48:25** (over the 40–70 min target, but it is the full demo to its end screen). Background music: "Hear The Bells" looped on A3. |
 | YouTube link | https://youtu.be/HZ4G-fXxYVU (uploaded; Studio says private/not public yet). Set by Claude Thu 17 Dec 2026: video language English (US), captions uploaded + published (videos/subtitles/2026-12-17-one-billion-burgers-please.srt, Whisper + word fixes: pile, beans, poop, mowers, hoppers, I), end screen imported from Scrap the Giant (Best for viewer + Satisfying Upgrade Games + Subscribe, 1:48:05–1:48:25). |
 
@@ -45,8 +44,8 @@
 ## Titles
 
 ```
-A (live): My Last Time Eating Burgers, So I Tried to Eat One BILLION Burgers
-B (swap): I Ate 100% of a Valley Full of Burgers
+A (was live, Thu 17 – Fri 18 Dec): My Last Time Eating Burgers, So I Tried to Eat One BILLION Burgers
+B (LIVE from Fri 18 Dec 2026): I Ate 100% of a Valley Full of Burgers
 C (swap): I Had to Eat 300,000 Burgers to See the Grass
 ```
 
@@ -56,6 +55,10 @@ C (swap): I Had to Eat 300,000 Burgers to See the Grass
 - C: true number + the green ending. Score 73.
 - Dropped: "I Had to Eat One Billion Burgers" (Sir Krojak's exact title), "…Demo" (game name + Demo rule), "10,000,000" (not true), "Do not eat…" (unclear), "With One Toilet/Mouth" (Mamunur: means nothing).
 - Playlists: Satisfying Upgrade Games + New Steam Demos Played to 100%.
+
+- **Title swap Fri 18 Dec 2026 (~day 1, Mamunur):** A → B "I Ate 100% of a Valley Full of Burgers". Why: A had 133 views, 1.5K impressions, CTR 2.4% (channel ~4%) and the wave is ending. Thumbnail kept ("JUST ONE MORE"). Judge B on Mon 21 Dec 2026; swap to C only if B is also weak.
+
+- **Check Sat 19 Dec 2026 5:20 PM Dhaka (~63 h):** 175 views (Studio: typical for the channel ~235), 3.4K impressions (still rising, not stopped), CTR 2.6%, 88 unique viewers. Traffic: Suggested 60%, Browse 19%, Search 18%. Retention (API, day 1): 13% left at 5% (~5 min), avg view ~5.5 min of 1:48. Other channels on this game: azrilich 108K, ShadesOfNate 29K, Odd Jobs George 14K (same night as us), Sir Krojak 3.3K, harryponders 1.6K, IdleAlex 1,140 in 15 h (title = game name), TearPixel 274, GameOnNitin 154, BeevR 27. Verdict: we were late (~55 h after the first outlier, after azrilich), so small channels get 25–300; the weak spots are CTR 2.6% and the drop in the first 5 min. Next step: new thumbnail (one change at a time); judge title B on Mon 21 Dec as planned.
 
 ## Thumbnail idea
 
@@ -85,6 +88,12 @@ AVOID (negative prompt): any text, letters, numbers, words, broken, melted, half
 ```
 
 - After the image: 10-second check (premium paint, empty top band, grip). Final file: 1280×720, JPG/PNG, under 2 MB. Canva text: "JUST ONE MORE" (JUST ONE white, MORE gold, text style v3).
+
+### Thumbnail v2 (Sat 19 Dec 2026, CTR fix — v1 "JUST ONE MORE" got 2.6%)
+
+- Idea: the satisfying "clean" reveal: half the valley still covered in burgers, half already eaten down to bright clean grass, with a sharp line between. My hand holds one burger right on that line. Matches title B ("100% of a Valley").
+- Canva words: **EAT IT ALL** (EAT IT white, ALL gold, text style v3).
+- Attach: frame `tools/transcribe/out/2026-12-17-one-billion-burgers-please/frames/15_01-05-30.jpg` (burgers on the grass). No hand image (hand v5 is described in the prompt).
 
 ## Recording script (short card)
 
@@ -219,7 +228,7 @@ One Billion Burgers Please, one billion burgers please demo, one billion burgers
 
 ## Results
 
-| Check | 7 days | 28 days |
+| Check | 7 days (Thu 24 Dec 2026) | 28 days (Thu 14 Jan 2027) |
 |---|---|---|
 | Views | | |
 | Impressions CTR | | |
@@ -227,4 +236,8 @@ One Billion Burgers Please, one billion burgers please demo, one billion burgers
 | Subs gained | | |
 | Watch hours | | |
 
-**Lessons:** 
+**Lessons (day 1, Fri 18 Dec 2026):**
+- Views 133, thumbnail impressions 2.3K, CTR 2.4–2.8% (channel ~4%), avg view 6:33. Traffic: Suggested 57% (from random videos, not from the big burger videos), Browse 23%, Search 16% ("one billion burger(s)").
+- **Main cause: too late and too crowded.** The "GO" label was wrong. The tool said GO because azrilich's video was young (19 h), but the FIRST English outlier (ShadesOfNate 27K) came out Sun 13 Dec 2:31 PM UTC → ~78 h before our publish (not ~48 h). At publish there were already azrilich (now 100K), ShadesOfNate 28K, Sir Krojak 3.2K, and Odd Jobs George (10.6K) posted 15 min before us. Every small channel got 9–80 views (TearPixel 60, Dani 80, Pathan 9) = the wave fed only big channels.
+- **Second cause: low CTR.** 2.4% vs our usual ~4% → YouTube stopped showing it. On a crowded game the title + thumbnail must beat 4 bigger videos; "My Last Time Eating Burgers, So…" starts slow.
+- Fix: GO uses the FIRST English outlier's age, never the youngest big video. And run the small-channel check before any late pick.

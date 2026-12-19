@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | Windows only → CrossOver Steam ✅ (recorded Sun 13 Dec 2026). |
-| Mascot | |
 | Target length | 40–70 min final. The whole giant is too big for one video (OutbackBiff: 141 plates in 61 min, then a part 2). **Goal = the whole HAND 100%** (Ruddaii finished the hand about halfway through his video), then keep going on the arm until ~70–90 min raw. |
 | YouTube link | https://youtu.be/6mssko1mRJA (⏰ scheduled). Set by Claude Mon 14 Dec 2026: 2 playlists (Satisfying Upgrade Games + New Steam Demos Played to 100%), captions uploaded (videos/subtitles/2026-12-13-scrap-the-giant.srt, Whisper + word fixes), end screen imported from Goblin Must Clean (Best for viewer + Satisfying Upgrade Games + Subscribe). Thumbnail "ONLY 2%" (full sleeping robot). |
 

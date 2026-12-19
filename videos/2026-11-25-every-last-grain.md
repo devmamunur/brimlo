@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: yes (imported from The Pool Problem, 50:12–50:32) |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% (itch.io demo, same as Drink the Ocean) |
 | Runs on | Chrome on the Mac, fullscreen (no CrossOver). Recorded fine Tue 24 Nov 2026 |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 60–80 min (first clear ~40 min + 2–3 sandstorm rounds) |
 | YouTube link | https://youtu.be/u-EyMDPwIWY · Studio: https://studio.youtube.com/video/u-EyMDPwIWY/edit |
 

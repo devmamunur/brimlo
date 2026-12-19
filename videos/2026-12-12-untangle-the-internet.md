@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | Windows only → **CrossOver Steam. Not tested yet.** Steam minimum is a GTX 1060 → the 10-minute test matters (smooth? mouse OK?). |
-| Mascot | |
 | Music | |
 | Target length | 40–70 min final. Stop at the **demo end screen** (Odd Jobs George reached it at ~1:40 raw, 301 cables). Raw will be long → speed up / cut slow walking. |
 | YouTube link | https://youtu.be/7fB_truS2fU (⏰ scheduled, Studio shows "Scheduled", Sun 13 Dec 2026 ~2 AM check). Captions uploaded (videos/subtitles/2026-12-12-untangle-the-internet.srt, Whisper + word fixes) + end screen imported from Goblin Must Clean (Best for viewer + Satisfying Upgrade Games + Subscribe), by Claude. |

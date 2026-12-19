@@ -35,7 +35,7 @@ Growth in this niche comes from **hits**: 1–3 videos that do 10–40x better t
 
 | Period | Videos / week | How |
 |---|---|---|
-| From 28 Nov 2026 | **6–7** | Mamunur's decision (27 Nov 2026). 1–2 rest days are fine. Publish window **2:30–4:00 AM Dhaka** (3:30–5 PM ET), as soon as the video is ready; FOLLOW videos may be scheduled for the next night to cover a rest day |
+| From 28 Nov 2026 | **6–7** | Mamunur's decision (27 Nov 2026). 1–2 rest days are fine. Publish **in the morning, as soon as ready, ~7–10 AM Dhaka** (~8–11 PM ET; from 19 Dec 2026; was 2:30–4 AM); FOLLOW videos may be scheduled for the next morning to cover a rest day |
 | 26 Oct – 27 Nov 2026 | 3–4 | old rule |
 
 ## GO / FOLLOW (replaces the 🔥/🟡/🟢 upload speed labels, 27 Nov 2026)

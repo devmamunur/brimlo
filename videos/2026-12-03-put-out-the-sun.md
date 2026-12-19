@@ -11,7 +11,6 @@
 | Captions | ✅ English SRT uploaded with timing + published Thu 3 Dec 2026 (`videos/transcripts/2026-12-03-put-out-the-sun.srt`, 42 fixes) |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% — added in Studio ✅ Thu 3 Dec 2026 |
 | Runs on | CrossOver Steam (Windows only). **10-minute run test: not yet** |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 40–70 min final. FloppySims played 63 min and reached the backpack pump at ~41 min |
 | YouTube link | https://youtu.be/qPkgmGlsDc8 (Studio: uploaded, Scheduled) |
 

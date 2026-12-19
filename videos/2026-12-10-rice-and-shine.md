@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | **Safari** on the Mac (tested by Mamunur Wed 9 Dec 2026 ~9:45 PM: works). **Not Chrome:** in Chrome the rice and lights are dark (game bug: the rice shader fails to compile, `uRiceLampGrid` undeclared). Record the whole video in Safari (the save stays in Safari). |
-| Mascot | |
 | Music | |
 | Target length | 40–70 min final. **Silo #3 · Big** (48 m × 48 m, ~1.82 billion grains, 1.5× upgrade costs; chosen Wed 9 Dec 2026). The game has 6 silos (Small 605M → Colossal 4.84B). Odd Jobs George did a ~3.7B silo (≈ Huge) in ~80 min, so Big ≈ half of his rice → guess ~50–70 min raw. Stop when the counter hits 0. |
 | YouTube link | |

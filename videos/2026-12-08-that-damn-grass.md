@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: no |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | Windows only → **CrossOver Steam**. **10-minute run test: not yet** |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 40–70 min final. Other channels played 1–4.8 h (Sonoket's demo "END" 3:47). Stop at one clear goal (see "Goal"), speed up the slow middle. |
 | YouTube link | |
 

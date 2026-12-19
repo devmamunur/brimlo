@@ -61,7 +61,6 @@ New to Resolve? Watch the short video list in [learn-davinci.md](learn-davinci.m
 8. **First 2 minutes check before export:** watch 0:00–2:00 once. ✅ Reason → goal in the first ~10 s, said once. ✅ The first real action is by 0:05. ✅ No menu, no store page, no tour. ✅ First upgrade before ~1:30. ✅ No subscribe line before 5:00. If any check fails, cut more.
 9. Export: render preset **Brimlo YouTube** (YouTube loudness -14 LUFS): QuickTime, **H.265, Quality "Restrict to" 12000 Kb/s**, hardware acceleration on (updated Mon 9 Nov 2026; before it was H.264 "Automatic" = ~24 Mbps, 16 GB for 89 min, bigger file with no extra quality). ~8.5 GB for 79 min. **Before you render, check the timeline frame rate matches the recording** (Deliver → Frame rate line). Wait, They Can Climb?! was recorded at 30 fps but "New Project 6" timeline is 24 fps.
 
-10. **Mascot (test phase, 13 Nov 2026):** after `/finish-video`, run `/add-mascot` on this export and upload the "- mascot.mov" file. Guide: [mascot.md](mascot.md).
 
 Silence removal: one source says Resolve 20.2+/21 free has *Clip → Audio Operations → Ripple Delete Silence* — check your version. Run it on the voice track (Audio 1) so it finds the gaps in your talking, then watch the result for jumpy cuts in the middle of a big moment. If it is not in your version, cut gaps by hand with the blade tool (B). CapCut's auto silence removal is mostly a paid feature.
 
@@ -76,5 +75,6 @@ Silence removal: one source says Resolve 20.2+/21 free has *Clip → Audio Opera
 ## Upload
 
 - Big files can take hours on slow internet → start in the evening, let it run overnight.
-- Publish in the **2:30–4:00 AM Dhaka window** (3:30–5 PM ET) as soon as the video is ready; ready before 2:30 → schedule 2:30 AM.
+- Publish **as soon as the video is ready in the morning, ~7–10 AM Dhaka** (= ~8–11 PM ET the evening before; from Sat 19 Dec 2026). Not ready by ~10:15 AM → schedule the next morning ~7–9 AM.
+- **Record 4–7 AM on weekdays** (quiet roads). Daytime weekend recordings have horns: clean the voice track with MossFormer2 (`tools/denoise/mf_full.py`) and swap it into Resolve.
 - After it is live: fix the English subtitles in Studio (see [upload-checklist.md](upload-checklist.md) → "After it's live").

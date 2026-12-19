@@ -25,5 +25,5 @@ Keep the log true. Ask only for what's missing (title, date, status, YouTube lin
 
 ## Rules
 
-- Dates as "Day DD Mon YYYY". Publish window 2:30–4:00 AM Dhaka (3:30–5 PM ET, from 27 Nov 2026); before that 10 PM Dhaka.
+- Dates as "Day DD Mon YYYY". Publish in the morning as soon as ready, ~7–10 AM Dhaka (~8–11 PM ET, from 19 Dec 2026); 27 Nov – 19 Dec 2026 the 2:30–4 AM window; before that 10 PM Dhaka.
 - If a planned slot is now empty because a video moved, say so and suggest filling it (`/pick-game`).

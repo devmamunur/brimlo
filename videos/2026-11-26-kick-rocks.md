@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: yes (26 Nov) |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | CrossOver Steam (Windows only) — **10-minute run test: not yet. Do it first.** |
-| Mascot | no (decide after export) |
 | Target length | Play the whole demo. Expect ~40–60 min raw (it is short). Do not stretch it. |
 | YouTube link | https://youtu.be/sBxmm2Rwb5s |
 

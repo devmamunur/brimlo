@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: no |
 | Playlists | Satisfying Upgrade Games (full Steam game, not a demo → no demo list) |
 | Runs on | CrossOver Steam (Windows + Linux only). **10-minute run test: not yet** — 3D physics, watch the FPS when many pieces fly |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 40–70 min final. Floydsonson's 100% video is 73 min (edited); FungalBrainRot 2:52 raw. Speed up grind parts |
 | YouTube link | |
 

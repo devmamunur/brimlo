@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe (imported from Goblin Must Clean) — set: ✅ Fri 11 Dec 2026 ~12:50 AM (Claude) |
 | Playlists | Satisfying Upgrade Games |
 | Runs on | Windows only → **CrossOver Steam**. Not tested yet: **10-minute test before anything else.** |
-| Mascot | |
 | Music | |
 | Target length | 40–70 min final. Stop at the real ending (the whole world withered). 100% runs: Skoottie 57 min, "100% in under 2 hours" 56 min, Steam average 2.9 h (guess: ~1–1.5 h raw for us). |
 | YouTube link | https://youtu.be/CGXdgJ3PZEk — scheduled Fri 11 Dec 2026 1:00 AM Dhaka. Studio checked by Claude Fri 11 Dec ~12:50 AM: title A, description + chapters, playlist Satisfying Upgrade Games, tags, not made for kids. Set by Claude: end screen + English subtitles published (`videos/subtitles/2026-12-10-unharvest.srt`, from the final-export transcript; "weather" → "wither" fixed, 15×). **Swap check: Sun 13 Dec 2026** (to B if weak). |

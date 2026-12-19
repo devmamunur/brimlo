@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: no |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | Mac + Windows build. Use **CrossOver Steam** (main) or Mac Steam, whichever runs smoother. **10-minute run test: not yet** |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 40–70 min final. Stop when the demo's 2.5 m are drained (the demo end) |
 | YouTube link | |
 

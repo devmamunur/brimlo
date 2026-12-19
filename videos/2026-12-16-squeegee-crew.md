@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: no |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% (free browser game, like Drink the Ocean) |
 | Runs on | Chrome (desktop browser) — play 2 minutes before OBS |
-| Mascot | no |
 | Target length | 40–70 min (the game is ~2 h: speed up slow floors) |
 | YouTube link | |
 

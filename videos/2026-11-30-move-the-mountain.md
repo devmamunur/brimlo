@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: ✅ (30 Nov) |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% (itch.io game → extra list, by the checklist rule) |
 | Runs on | Windows .exe → CrossOver ✅ (recorded fine) |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 40–70 min in the final video. DangerouslyFunny needed 2:15 for 100% (he talks a lot and fixed his belts many times). Speed up the long hauling parts |
 | YouTube link | https://youtu.be/_m9HIn59lIw — ⏰ scheduled Mon 30 Nov 2026 2:00 AM (Studio time). Studio checked by Claude (30 Nov): title A, description, tags, Gaming, not for kids ✅; added playlist "New Steam Demos Played to 100%"; uploaded own English captions (`videos/transcripts/2026-11-30-move-the-mountain.srt`, Whisper + 25 word fixes); end screen = Best for viewer + Satisfying Upgrade Games + Subscribe (last 20 s) |
 

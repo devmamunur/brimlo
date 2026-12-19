@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: no |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | CrossOver Steam (Windows only). **10-minute run test: not yet** — the German player had bad stutter at the start |
-| Mascot | decide after the edit (test phase) — playbook/mascot.md |
 | Target length | 40–70 min in the final video. The demo is long (Flotidus: 2.5 h to the demo end): speed up long pumping parts, or stop at a big milestone |
 | YouTube link | |
 

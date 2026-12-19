@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: no |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | CrossOver Steam (10-minute test: pending, Sat 14 Nov 2026) |
-| Mascot | no (no time tonight) |
 | Target length | 90–110 min (Idle cub's full clear was 1:52 raw) |
 | YouTube link | |
 

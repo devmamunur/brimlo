@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: ✅ Wed 9 Dec 2026 |
 | Playlists | Satisfying Upgrade Games + New Steam Demos Played to 100% |
 | Runs on | Windows only → **CrossOver Steam** (ran fine for the full recording) |
-| Mascot | not added (no time in the publish window) |
 | Music | "Hear The Bells" – John Patitucci (YouTube Audio Library), looped on A3 for the whole video, -24.6 dB |
 | Target length | 40–70 min final. Stop at the demo goal: **25,000 plates clean** (Odd Jobs George: ~85 min with cuts) |
 | YouTube link | https://youtu.be/uCi1mggskTk — uploaded + scheduled Wed 9 Dec 2026 ~3:30 AM Dhaka. Studio set by Claude: English subtitles published (`videos/subtitles/2026-12-09-goblin-must-clean.srt`, from the transcript), end screen imported from the latest video (Best for viewer + Satisfying Upgrade Games + Subscribe, 1:10:22–1:10:42), title changed to "…With a Sponge" (Mamunur: he holds many plates, not one sponge). Description in Studio is the short version (no chapters, no CURRENT SUBS line): Mamunur chose to keep it short. |

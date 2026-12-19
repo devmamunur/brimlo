@@ -5,7 +5,6 @@ tools/research/data/
 .venv/
 tools/research/apps/dashboard/dist/
 tools/transcribe/out/
-tools/avatar/out/
 tools/edit/out/
 tools/transcribe/.venv/
 __pycache__/
@@ -17,3 +16,7 @@ tools/practice-audio/out/
 tools/practice-audio/.venv/
 tools/audiobook-video/out/
 /*.mp3
+tools/denoise/bin/
+tools/denoise/out/
+tools/denoise/.venv/
+tools/denoise/checkpoints/

@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Satisfying Upgrade Games + Subscribe — set: ✅ Sat 21 Nov 2026 (imported from Big Ice, 40:54–41:14) |
 | Playlists | Satisfying Upgrade Games · New Steam Demos Played to 100% |
 | Runs on | Test play Sat 21 Nov 2026 (4.5 min): runs well, smooth 3D. |
-| Mascot | no (not added) |
 | Length | 41:14 final (raw 55:26). The demo ends when the pool is full. |
 | YouTube link | https://youtu.be/eCtoI_ADLjM |
 

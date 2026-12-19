@@ -6,7 +6,7 @@ argument-hint: "[optional: a game name to check, or 'next fest']"
 
 # /pick-game
 
-"Pick a game" = **he records it NOW** (starts within a few hours, publishes in the 2:30–4:00 AM Dhaka window). Up to 3 games, one ⭐ BEST. Fewer is fine; never filler. Order: **GO → FOLLOW → 🎒 BACKUP DEMO → rest.** "No game now, rest" is only for when not even a backup demo passes (Mamunur, 6 Dec 2026: "instead of doing nothing, I can upload a game; it's okay if it gets few views").
+"Pick a game" = **he records it NOW** (starts within a few hours, publishes in the morning as soon as ready, ~7–10 AM Dhaka; weekday picks happen at ~4 AM when he wakes up). Up to 3 games, one ⭐ BEST. Fewer is fine; never filler. Order: **GO → FOLLOW → 🎒 BACKUP DEMO → rest.** "No game now, rest" is only for when not even a backup demo passes (Mamunur, 6 Dec 2026: "instead of doing nothing, I can upload a game; it's okay if it gets few views").
 
 **The goal: never miss a good game, never pick a weak one.** Only the gates below can drop a game. Do not add new drop rules after one bad video.
 
@@ -102,7 +102,7 @@ Verdict: ✅ GO — record <Game> now  |  🥈 FOLLOW — record <Game> (new ang
 
 ⭐ BEST: <Game> — <link> (<free demo / browser / owned / paid $X>)
   Wave: first English outlier <N> h ago · big videos: <list with views + age> · newest small: <views>
-  Publish tonight <2:30–4 AM Dhaka> = <N> h after the first outlier
+  Publish <~7–10 AM Dhaka, as soon as ready> = <N> h after the first outlier
   Fit: <the one goal in a few words> · Runs: <tested / do the 10-minute test>
   Angle (FOLLOW): <100% / ending / full game> · Title type: <house pattern line>
   Backup only: first English outlier <N> days ago · best English video <views, age> · newest small videos <views, age> · Steam <X%>

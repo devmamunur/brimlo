@@ -10,7 +10,6 @@
 | End screen | Best for viewer + Incremental Games: Numbers Go UP + Subscribe — set: no |
 | Playlists | Incremental Games: Numbers Go UP · New Steam Demos Played to 100% |
 | Runs on | CrossOver Steam (Windows only). 10-minute run test: **pending — do it first** |
-| Mascot | no (fast lane, no time) |
 | Target length | 60–90 min (unknown: the demo may be shorter than the full game — see the length warning) |
 | YouTube link | |
 
