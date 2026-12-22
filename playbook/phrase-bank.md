@@ -52,7 +52,7 @@ The number shows how many times the phrase was used in the 13 videos.
 
 ## Part 2: Quick reactions
 
-Say these all the time. One or two words is enough.
+Say these all the time. One or two words is enough. Bigger list by moment and size (to replace "Oh my god" + "Let's go"): [reactions.md](reactions.md).
 
 - Okay.
 - Oh.
