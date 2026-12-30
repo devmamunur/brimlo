@@ -1,6 +1,6 @@
 # Strategy — how Brimlo wins
 
-Last updated: 27 Nov 2026 (niche, length, frequency, GO/FOLLOW). First version 13 Oct 2026. Based on [the deep research report](../research/reports/Idle%20gaming%20channel%20playbook.md) (vidIQ data 12–13 Oct 2026).
+Last updated: 27 Nov 2026 (niche, length, frequency) · 31 Dec 2026 (be first). First version 13 Oct 2026. Based on [the deep research report](../research/reports/Idle%20gaming%20channel%20playbook.md) (vidIQ data 12–13 Oct 2026).
 
 ## The big idea
 
@@ -16,7 +16,7 @@ Growth in this niche comes from **hits**: 1–3 videos that do 10–40x better t
 **One clear type: simple one-goal incrementals, chore games first.** Collect / clean / dig / empty / destroy / punch / shred a **giant amount** of something, with upgrades that make the numbers explode. A viewer must understand the video in one second (Drink the Ocean, Every Last Grain, Punch The Walls, One Million Coins, Bean In A Ball Pit).
 
 - **Swarm / horde games** (I Am Plague 1,740 views + 3 subs, Wait They Can Climb, Ant Mill Inc): OK, 1–2 a week.
-- **"Weak → OP" combat upgrade games** (Outbreak Z 840, Heroll): only as a GO game (early), max ~1 a week, never FOLLOW.
+- **"Weak → OP" combat upgrade games** (Outbreak Z 840, Heroll): only when we are first or early, max ~1 a week.
 - **Out:** games that need long menus, story or deck building to understand; plain sims with no progression. Judge how the game plays, not its store genre label.
 - **Why:** [four-channel study](../research/reports/2026-11-27-four-channel-study/README.md) (27 Nov 2026). LuckyLemon, IdleAlex, Ridiculously Random and KitGain started Sep–Oct 2026 like Brimlo; most of their videos are simple one-goal games (57–76% chore games by title), and YouTube recommends them next to every big video of the game, even days late. On the same games Brimlo got 10–100× fewer views, even when earlier: the mixed niche (Heroll, Seabun, Outbreak Z, Pack Ripper…) means YouTube does not know Brimlo's audience. Brimlo's two best videos (Ocean 3,991, Desert 1,974) are exactly this type.
 - Old niche (13 Oct – 27 Nov 2026): incremental / idle / survivor-like + satisfying job-sim, 60/40.
@@ -25,7 +25,7 @@ Growth in this niche comes from **hits**: 1–3 videos that do 10–40x better t
 
 ## Format rules
 
-- **One game per video, 40–70 min** (27 Nov 2026; was 60–120). Stop when the game's main goal is done. Never stretch. The four channels' median is 44–59 min; shorter also makes daily uploads possible.
+- **One game per video, no fixed length** (Mamunur, 22 Dec 2026; was 40–70 min from 27 Nov 2026). Do a professional edit; the good parts decide the length. Stop when the game's main goal is done. Never stretch. The four channels' median is 44–59 min; shorter also makes daily uploads possible.
 - **Live commentary.** Talk about what's on screen and why you choose things. Silence is fine for a few seconds, not minutes.
 - **Light edit:** cut loading, menus, mistakes, dead time. Speed up idle waits (x4–x16) with a small label.
 - **No multi-part series.** (Idle Niv stalled after a 15-part series; none of the four channels make series.)
@@ -35,28 +35,22 @@ Growth in this niche comes from **hits**: 1–3 videos that do 10–40x better t
 
 | Period | Videos / week | How |
 |---|---|---|
-| From 28 Nov 2026 | **6–7** | Mamunur's decision (27 Nov 2026). 1–2 rest days are fine. Publish **in the morning, as soon as ready, ~7–10 AM Dhaka** (~8–11 PM ET; from 19 Dec 2026; was 2:30–4 AM); FOLLOW videos may be scheduled for the next morning to cover a rest day |
+| From 28 Nov 2026 | **6–7** | Mamunur's decision (27 Nov 2026). 1–2 rest days are fine. Publish **in the morning, as soon as ready, ~7–10 AM Dhaka** (~8–11 PM ET; from 19 Dec 2026; was 2:30–4 AM) |
 | 26 Oct – 27 Nov 2026 | 3–4 | old rule |
 
-## GO / FOLLOW (replaces the 🔥/🟡/🟢 upload speed labels, 27 Nov 2026)
+## Be first (new, Thu 31 Dec 2026; replaces GO / FOLLOW)
 
-Every pick gets one label (CLAUDE.md rules 11–12, `/pick-game`, tool `brimlo_wave_scan`):
+Play a **good new incremental game before others have videos of it**. Free browser games first, then demos and downloads, then Steam. Rank by potential (graphics, idea, satisfying upgrades), never hide games. Full rules: `/pick-game`, CLAUDE.md rules 11–12.
 
-| Label | When | Publish |
+| Sign | Meaning | Do |
 |---|---|---|
-| ✅ **GO** | Live English wave, first outlier ≤ 48 h (best ≤ 24 h), **0 big English videos (≥ 30K)** or exactly 1 that is ≤ 24 h old, not cooling | **The same night** |
-| 🥈 **FOLLOW** | After the big channels, but the wave is **proven and live**: 1+ English video ≥ 50K in the last 21 days, not cooling. Needs a new angle (100% / ending / full game) | Same night, or the next night for a rest day |
-| ❌ LATE / NO | Old or small wave (no ≥ 50K video in 21 days), cooling (3+ channels with 500–50K subs from the last 1–4 days all < 500 views), or no English wave. A new Mana game that fits is GO right away | Do not record. No GO/FOLLOW → a 🎒 BACKUP DEMO (below); none → "No game now, rest" |
+| 🟢 FIRST | No English video, or only ones under 1,000 views | Best. Publish as soon as ready |
+| 🟡 EARLY | Videos exist, none has 30K+ views | OK, be fast |
+| 🔴 TAKEN | Any English video has 30K+ views | Do not pick |
 
-| 🎒 **BACKUP DEMO** (6 Dec 2026) | No GO and no FOLLOW game. A free demo ($0) with a real English wave (1+ video ≥ 10K), first outlier ≤ 14 days old, newest small-channel videos still get views (1+ ≥ ~200), chore/swarm fit. Never a game with no wave. Exception: full game launches in ≤ ~3 days → older wave OK | Same night. Expect ~100–300 views: better than no upload |
-
-**Demo → full game (6 Dec 2026):** free demo before launch, then the full game 1–3 days after launch if the demo video got ~1,000+ views in 2 days, price ≤ $5 (or the $10 GO slot), the full game has new things, one recording reaches the goal. Different title + thumbnail; demo end screen → full video. `/pick-game` Step 2c.
-
-**Data:** [wave timing study](../research/reports/2026-11-27-wave-timing-study.md): Brimlo before the big channels avg ~1,800 views, after 2+ big videos ~400, no wave ~110. [Four-channel study](../research/reports/2026-11-27-four-channel-study/README.md): their hits came from GO (KitGain first on Drink the Ocean 105K) **and** FOLLOW (LuckyLemon Punch The Walls 353K four days after the first big video; IdleAlex AMMO DUMP 93K). Brimlo gets ~300–900 from FOLLOW now; it should grow once the niche is tight.
-
-Always say the hours since the first English outlier video; over 48 h → "the launch window has passed". Only English waves count.
-
-**Sources of FOLLOW games:** what Azrilich, ImCade, DangerouslyFunny, Idle cub and the four channels played in the last 10 days (weekly `channel_dump` in `/weekly-review`), kept in the FOLLOW list in `games/backlog.md`.
+**Why (Mamunur):** after a big video, or a small channel with many views, it is hard to get views and subs. Our early videos did best (I Am Plague, Peel These Walls); [wave study](../research/reports/2026-11-27-wave-timing-study.md): before the big channels ~1,800 views, after them ~400.
+**The risk, said honestly:** the same study found that games nobody else ever played got ~110 views. Being first only helps when the game is good enough to become popular. So quality decides the pick, and we measure it: [results](../research/reports/2026-12-31-be-first-results.md), judge after 10 videos.
+Old rules: `archive/2026-12-31-old-game-picking/`.
 
 ## Who to learn from
 
@@ -82,7 +76,7 @@ Details: [playbook/titles.md](../playbook/titles.md), [playbook/thumbnails.md](.
 
 - Themes that break out: **a giant amount of one thing** (ocean, desert, 1,000,000 coins, 10,000 nails, a wall you punch 7 million times), **cozy satisfying cleanup**, **mining/digging**.
 - Free first: Steam demos, playtests, browser games, developer keys (Keymailer, email).
-- **Budget (27 Nov 2026): up to $10–15/month**, for GO or FOLLOW games ≤ $5, plus one GO game a month up to $10.
+- **Budget (27 Nov 2026): up to $10–15/month**, for games ≤ $5, plus one very good game a month up to $10.
 
 Details: [games/backlog.md](../games/backlog.md), [games/checklist.md](../games/checklist.md).
 
@@ -101,7 +95,7 @@ Azrilich is the **game-choice and title-shape model**, not the copy target. Brim
 
 | Azrilich | Brimlo (my way) |
 |---|---|
-| Fast edit, jokes, ~20–50 min, ~1 video/day | Calm live commentary, 40–70 min, 6–7 videos/week |
+| Fast edit, jokes, ~20–50 min, ~1 video/day | Calm live commentary, no fixed length, 6–7 videos/week |
 | Skits and fast-talking | Explain what's on screen, why I choose, honest verdict |
 | Shows the "wow" result | Shows the **whole journey** and tells viewers if the game is worth buying |
 

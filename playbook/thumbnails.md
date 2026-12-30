@@ -1,10 +1,69 @@
-# Thumbnails — Premium v4 (the only style, from 30 Nov 2026)
+# Thumbnails — v6 Semi-real (the style from 27 Dec 2026; v4 rules below only where v6 does not change them)
 
 1280×720. The image is made with GPT image or Gemini (Nano Banana) from **one master prompt** (below), with **no text**. The text is added in the **Canva template** (text style v3). Mamunur reviews; fix with a short follow-up message, never start over.
 
 **Approved reference (Mamunur, 30 Nov 2026: "this one is perfect"):** [Move the Mountain premium v4](thumbnail-examples/2026-11-30-move-the-mountain-premium-v4.webp) + "MOVE THE MOUNTAIN" in text style v3. Every new thumbnail must reach this quality.
 
-## What makes it premium
+## 🎯 Scene comes from the GAME, not from a formula (Mamunur, 31 Dec 2026) — wins over everything below
+
+**Not every thumbnail is a pile, a mountain, or a hand with a tiny tool.** Choose the scene by the game and its type:
+1. Look at the real frames first. **If the game already has a strong, beautiful scene, keep that exact scene** (same objects, angle and designs) and only make it closer, bigger, brighter, with no game buttons and empty space for the text.
+2. Use a giant pile only when the game is really about a giant pile (North Pole Grind, Just Shovel It). Use the white hand + tiny tool only when that is really the game's picture.
+3. Attach that one frame and list the objects exactly (how many, order, colors).
+
+Example: Hard Candy = a close-up of 5 candy sticks under the cleaver, with big pictures on the cut ends facing the camera, and the white Brimlo hand holding the cleaver. No mountain. The v6 look (semi-real, contrast, no black outlines) still applies.
+
+## ⭐ v6 Semi-real — READ THIS FIRST (Mamunur, 27 Dec 2026)
+
+**Approved reference:** [North Pole Grind v6](thumbnail-examples/2026-12-27-north-pole-grind-v6-semi-real.webp) ("this one is perfect"). It replaces the "very cartoon" v4 look. Why: North Pole Grind v1 (v4 style) had CTR 0.9%; v6 is the new test (check Studio → Reach → Last 24 hours on 28 Dec 2026).
+
+**What changed from v4 (v6 wins when they conflict):**
+
+| | v4 (old) | **v6 (use this)** |
+|---|---|---|
+| Look | flat 2D cartoon vector | **polished, semi-realistic 3D-like illustration: real shapes, real materials (plush bears, shiny plastic, snow), soft but clear shading. Not too cartoonish, not a photo** |
+| Outlines | very thick black on every shape | **NO black outlines on objects, sky, snow, trees, moon, lamp posts. Black/dark outline ONLY on the hand and scissors/tool** (white hand needs it on white snow) |
+| Contrast | two-tone hard shadows | **strong contrast**: bright lit side, clear darker shadow side, deep blue vs warm light, saturated but natural colors |
+| Main object | ~60%, a few big shapes | **a REAL-looking huge pile/heap: hundreds to thousands of items of many sizes** (big in front, smaller toward the top), messy, natural outline, tilted and overlapping. Never a neat stack, a perfect triangle or a few big items ("layered cake" looks fake) |
+| Sky | flat sky blue | **natural, calm sky with contrast** (deep clear blue to pale near the horizon, soft warm glow at the horizon). Not neon, not rainbow, not purple. Add **one theme detail** that fits the season/game (e.g. big moon + Santa sleigh for Christmas) |
+| Hand | v5 white, thick outline | same v5 white hand, but **bigger (~30% of width), fully visible, thin dark outline**, holding the tool toward a **tiny item** (about 10% of the height) = "me vs the giant" |
+| Layout | object centered, top 25% empty | **object in the CENTER, tall; the TOP-LEFT (about 22% width, top 40% height) is clean empty sky for the Canva text**; only a few snowflakes/props on the right side. Snow/ground only ~15% of the bottom |
+
+**Canva text for v6:** Lilita One, 2 stacked lines at the top-left, white first words + gold last word, **Outline 85, black. NO black 3D copy behind** (it made ghost layers; the approved thumbnail has none). Move both lines together; keep them off the pile.
+
+**Master prompt v6 — use this instead of the v4 STYLE paragraph (keep CENTER / BACKGROUND / TEXT SPACE / TEXT parts of the master prompt below, fill them for the game):**
+
+```
+Create a YouTube thumbnail, exactly 1280x720 pixels (16:9).
+
+STYLE: polished, semi-realistic illustration, like a high-end mobile game ad, with real-looking shapes and materials and soft but clear shading. Strong contrast: a bright lit side and a darker shadow side on every object, clean saturated natural colors. NOT too cartoonish: no flat cartoon vector look, no clip art, no cute thick-outline look. NO black outlines around the objects, sky, snow, trees, moon, lamp posts or props: edges come from color and light contrast only. Use the attached [GAME] screenshot for how the real pile/object looks (a huge messy heap of thousands of items) and redraw it in this style. Do not copy any text, numbers or menus from the screenshot.
+
+MAIN OBJECT (must feel REAL and HUGE): [ONE enormous heap/mountain/object] in the CENTER, tall and steep, from near the bottom edge up to about 10% from the top, base about 60% of the image width. Natural, uneven silhouette like a real pile, not a perfect triangle and not tidy layers. Made of hundreds of [ITEMS] of MANY different sizes: large at the bottom front, medium in the middle, many small near the top, so it looks like thousands. Tilted, rotated, overlapping, wedged together, a few rolling at the base. A bright lit side and a darker shadow side with natural shadows between the items.
+
+TINY ITEM: in front of the object, one finished [ITEM] about 10% of the image height, clearly visible, alone on the ground.
+
+HAND: first-person view. ONE bigger hand (about 30% of the image width) comes in from the bottom-right, fully visible, holding [TOOL] in a natural firm grip, pointing at the tiny item. PURE WHITE (#FFFFFF) with a THIN dark outline (only the hand and tool have an outline), correct realistic anatomy (four tapering fingers with knuckle bends, nails, strong thumb, clear palm and wrist), ONE light cool-grey (#D9DEE8) soft shadow shape, bare forearm leaving the bottom-right edge, no sleeve, not a glove or mitten.
+
+SKY / BACKGROUND: natural, calm and bright with good contrast: smooth gradient from clear deep blue at the top to pale light blue near the horizon, a gentle warm glow only at the horizon. Not neon, not rainbow, not purple, not dark. [ONE theme detail on the right side, e.g. big pale moon with Santa's sleigh and 2 reindeer (small, ~15% width), 3 simple snowflakes, a few snowy pines at the far right]. Ground: only the bottom 15%, [snow/grass] with soft shadows. 
+
+LEFT SIDE (empty for text): the top-left area (left 22% of the width, top 40% of the height) and the whole left edge above the ground is clean open sky only: no objects, no snowflakes, no trees.
+
+TEXT: none. No letters, numbers or words anywhere.
+
+AVOID: any text, letters, numbers, black outlines on objects or background, flat cartoon vector look, thick outlines, clip art, a perfect triangle, a neat tiered stack, a layered-cake look, only a few big items, same-size items, a low wide hill, neon or rainbow or purple sky, dark night sky, empty ground taking more than 15%, a small hand, a tiny gift, a cut-off hand, skin-colored or grey hands, glove or mitten hands, any sleeve, broken or merged items, muddy colors, houses, fences, extra people, a huge background character, photo-real faces, extra fingers, more than one hand, logos, watermarks, the YouTube logo, borders, frames, inset boxes, arrows, emoji, radial lines, blurry colors.
+```
+
+**Fix prompt "too cartoonish":** "Keep the layout and objects exactly the same. Redraw in a polished semi-realistic style with real materials and soft clear shading, stronger contrast, and remove all black outlines except on the hand and the tool."
+
+**Fix prompt "too realistic" (Mamunur, 31 Dec 2026, Hard Candy: photo-like wood, metal and blur = wrong):** "Keep the exact same layout. Change only the style: a polished stylized illustration, halfway between a cartoon and a 3D render, like high-end mobile game key art. Smooth, a little chunkier shapes, clean saturated colors, simple soft shading, a few big highlights, no photo textures, no camera blur, no thick black outlines."
+
+**Fix prompt "pile looks fake":** "Keep everything else the same. Make the heap a messy natural pile of hundreds of items of many sizes (big at the bottom, small at the top), tilted and overlapping, with an uneven outline, not a neat stack."
+
+**Rule from this study (27 Dec 2026):** a fake-looking, neat, few-item pile is read as AI slop and also hides the "GIANT" promise. Always show many items, then check the thumbnail at phone size (360 px wide).
+
+---
+
+## What makes it premium (v4 — old look, kept for the rules that v6 does not change: hand, top band, one detail, text)
 
 | | Premium v4 |
 |---|---|
@@ -25,6 +84,19 @@
 │                    tool → doing the job ✋ │  ← white hand, bare arm, no sleeve
 └──────────────────────────────────────────┘
 ```
+
+## Step 0: find the BIGGEST SURPRISE first (Mamunur, 23 Dec 2026)
+
+Before writing any prompt, go through the **whole** video or game (contact sheet + transcript, the late part too) and find the biggest, most exciting or most surprising thing in it. That thing is the main focus and the biggest object; everything else is built around it.
+
+1. List 3 candidates with their times: the largest place or object (whole mansion, giant machine), a surprising find (a buried car in the desert), the craziest moment (a sleeping giant, peeling the sky).
+2. Pick the one that is **huge at phone size**, understood in 1 second, and fits the title. Show it **whole**, not a small part of it.
+3. Put our white hand + the tiny tool next to it: tiny tool against a giant thing.
+4. It must really be in the video. Attach the frame that shows it best and biggest (check the seconds before and after for a better view).
+
+Example, Peel These Walls: v1–v3 showed one wall being peeled (clean, but small). The winner was the **whole mansion with the clock tower** (seen only at 1:33:33) + the credit card: it shows "GIANT" at once ([comparison](../videos/thumbnails/2026-12-22-peel-compare-mansion.png)). Before recording (no video yet): use Steam screenshots and the trailer, then check again after recording.
+
+When the object fills the top, put the Canva text in the empty sky at one side, in 2 short lines (150 / YEARS, size 86, line spacing 0.95).
 
 ## The rules
 
@@ -93,7 +165,7 @@ Reply in the same chat with the image and change only 1–3 things:
 ## Text style v3 (Canva)
 
 - **Font: Lilita One**, all CAPS, one straight line, about 60% of the image width, **never touching the main object**. Position: top center by default, or **top-left / top-right** where the picture has empty space (Mamunur, 5 Dec 2026). The empty text area then only needs to be on that side, not the whole top band.
-- **Two flat colors split by words:** first words **white #FFFFFF**, last word **gold #FFC83D** ("MOVE THE" white · "MOUNTAIN" gold). On a yellow, sand or gold background use **red #E63946** for the last word.
+- **Two flat colors split by words:** first words **white #FFFFFF**, last word **gold #FFC83D** ("MOVE THE" white · "MOUNTAIN" gold). On a yellow, cream, sand or gold background use **bright warm red #FF4B1F** for the last word (22 Dec 2026, Peel These Walls: Mamunur rejected the old #E63946 as dull).
 - **Thick black outline:** Effects → Outline, black, **thickness 85**.
 - **Solid 3D drop = a black copy behind the text** (Canva can't do Outline + Shadow on one text): select the text → Cmd+D → Position → Advanced: copy at **X +2 px, Y +8 px** from the top text → **Backward** → text color **black**.
 - Flat colors only: no gradient, no bevel, no glow, no tilt, no curve.
@@ -104,6 +176,15 @@ Reply in the same chat with the image and change only 1–3 things:
 The next 5 videos get 2–3 chore words at the top in text style v3 (not the title's words: "EMPTY THE LAKE"). Then compare their CTR with the last 5 no-text videos in `/weekly-review` and keep the winner. Background: [four-channel study](../research/reports/2026-11-27-four-channel-study/README.md) (IdleAlex and KitGain use 2–3 big words, LuckyLemon uses none).
 
 **Result (weekly review Tue 15 Dec 2026):** 4 text videos were published (Every Last Grain Mana, Move the Mountain, Put Out The Sun, Mailed It; #3 Drain It All was never published). Their 28-day CTR: 3.1%, 2.7%, 3.7%, 2.7% → **average 3.1%**. The 5 no-text videos before them: Every Last Grain itch 6.3%, Kick Rocks 3.0%, Heroll 2.3%, Big Ice 3.9%, The Pool Problem 7.4% (313 impressions) → **median 3.9%**. Text did **not** win. Weak proof: few videos, different waves, and channel CTR fell for everyone as Browse traffic grew. Decision: **text is optional now, not required.** Use it only when 2–3 words add something the picture cannot show (a true number like "ONLY 2%"). Scrap the Giant ("ONLY 2%", 4.0%) is the best text example so far.
+
+## 100% thumbnails (study Sun 20 Dec 2026, 18 top "100%" videos, last 90 days)
+
+Use only when we really finished (rule 5 below).
+- **14 of 18** put a giant **"100%"** at the top (~1/3 of the height), two colors (white + yellow/gold), with the main object in front of the bottom of the text (depth).
+- **4 of 18** use a **0% | 100% split**: the same place before (giant pile / empty land) and after (cleaned / built). FonFon 2.7M, Floydsonson "I Built 100% of A Pyramid" 1.2M.
+- One big hero object, simple bright background, no clutter — same as our v4 style.
+- Titles match the thumbnail: "I [verb] 100% of [thing]". Ours: house pattern with 100% (no game name).
+- Brimlo version: v4 prompt with a split layout, our white hand only on the "after" side, text "0%" white + "100%" gold in Canva. Never copy another video's exact pictures for the same game (example: `videos/2026-12-20-too-many-lemons.md`).
 
 ## Your 10-second check before upload
 

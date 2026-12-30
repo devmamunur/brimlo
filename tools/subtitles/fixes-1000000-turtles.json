@@ -1,0 +1,162 @@
+[
+ [
+  "Thank you\\.(?=\\s*$)",
+  ""
+ ],
+ [
+  "\\bi\\b",
+  "I"
+ ],
+ [
+  "(?i)\\bone person of this game\\b",
+  "one percent of this game"
+ ],
+ [
+  "(?i)\\bthat demo ends here\\b",
+  "the demo ends here"
+ ],
+ [
+  "(?i)\\b(baby|the|my|thousand|10 000|little bit) tutorials\\b",
+  "\\1 turtles"
+ ],
+ [
+  "(?i)\\btutorials\\b",
+  "turtles"
+ ],
+ [
+  "(?i)\\btutorial\\b",
+  "turtle"
+ ],
+ [
+  "(?i)\\bmore controls\\b",
+  "more turtles"
+ ],
+ [
+  "(?i)\\bbigger controls\\b",
+  "bigger turtles"
+ ],
+ [
+  "(?i)\\bnot feel like total\\b",
+  "not feel like turtle"
+ ],
+ [
+  "(?i)\\bor totals gonna\\b",
+  "all turtles gonna"
+ ],
+ [
+  "(?i)\\bthose are turtles\\b",
+  "those are turtles"
+ ],
+ [
+  "(?i)\\bup guaranteed\\b",
+  "enough gratitude"
+ ],
+ [
+  "(?i)\\bguaranteed\\b",
+  "gratitude"
+ ],
+ [
+  "(?i)\\b56 character\\b",
+  "56 gratitude"
+ ],
+ [
+  "(?i)\\b62 carried out\\b",
+  "62 gratitude"
+ ],
+ [
+  "(?i)\\bflip pops\\b",
+  "flip flops"
+ ],
+ [
+  "(?i)\\b(welding|wielding) (globes|gloves)\\b",
+  "welding gloves"
+ ],
+ [
+  "(?i)\\bbetter breaks their teeth\\b",
+  "biters break their teeth"
+ ],
+ [
+  "(?i)\\bfull turn paste triple\\b",
+  "full turn pays triple"
+ ],
+ [
+  "(?i)\\bthree falls for that\\b",
+  "three times for that"
+ ],
+ [
+  "(?i)\\b(tight|teddy) calendar\\b",
+  "tide calendar"
+ ],
+ [
+  "(?i)\\bweb brings bigger cried\\b",
+  "waves bring bigger crowds"
+ ],
+ [
+  "(?i)\\bshells get splitty every\\b",
+  "shells get slippery every"
+ ],
+ [
+  "(?i)\\bchild gets sleepy every shockwave breeze further\\b",
+  "shells get slippery every shockwave reaches further"
+ ],
+ [
+  "(?i)\\bpush them on every bonus pace more\\b",
+  "push them on every bounce pays more"
+ ],
+ [
+  "(?i)\\bmy mare\\b",
+  "my mayor"
+ ],
+ [
+  "(?i)\\bthose nodes from\\b",
+  "those notes from"
+ ],
+ [
+  "(?i)\\bpudding pool\\b",
+  "paddling pool"
+ ],
+ [
+  "(?i)\\b(three|two|3) mess\\b",
+  "\\1 match"
+ ],
+ [
+  "(?i)\\bmass three\\b",
+  "match three"
+ ],
+ [
+  "(?i)\\b(three|two) mass\\b",
+  "\\1 match"
+ ],
+ [
+  "(?i)\\bno mess\\b",
+  "no match"
+ ],
+ [
+  "(?i)\\boh Clinton\\b",
+  "oh clean flip"
+ ],
+ [
+  "(?i)\\bfirst tour i think\\b",
+  "first two I think"
+ ],
+ [
+  "(?i)\\ba turtles with\\b",
+  "a turtle with"
+ ],
+ [
+  "(?i)\\bthis turtle will slip other\\b",
+  "this turtle will flip other"
+ ],
+ [
+  "(?i)\\bthe fish rod\\b",
+  "the fishing rod"
+ ],
+ [
+  "(?i)\\blast letter shark\\b",
+  "last letter shark"
+ ],
+ [
+  "(?i)\\bpart la\\b",
+  "spatula"
+ ]
+]

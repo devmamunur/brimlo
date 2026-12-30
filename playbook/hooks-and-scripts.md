@@ -8,7 +8,7 @@ You talk live. A script is **not** something to read word for word. It is a **ca
 - [First 5 minutes study](../research/reports/2026-11-19-first-5-minutes/README.md) (Thu 19 Nov 2026): 10 channels, 50 videos, with all transcripts.
 - Our own retention: [head-to-head review](../research/reports/2026-10-28-head-to-head-review.md) (28 Oct 2026), and Drink the Ocean (Nov 2026): 96% still watching at ~1:00, only **14% at 2:00**.
 
-## Video structure (40–70 min, from 27 Nov 2026)
+## Video structure (no fixed length, from 22 Dec 2026)
 
 | Part | Time | What happens |
 |---|---|---|
@@ -22,6 +22,10 @@ You talk live. A script is **not** something to read word for word. It is a **ca
 **Cold open:** optional, and **none of the 50 study videos use one**. Only use `/hook` mode A (a 2 s gold text pop over your first line) if you want. The "2-moment preview" test was dropped on 19 Nov 2026: no top niche video uses a preview.
 
 ## The start: Reason → Goal → Go (most important rule)
+
+> **NEW SHAPE from Fri 25 Dec 2026 (Mamunur): greeting + reason + goal. Nothing else.** No game name, no "Today I'm gonna play…", no third "tiny tool / Let's go" line.
+> Example (North Pole Grind): "Hey everyone, good to see you again. I ate Santa's last cookie by mistake. And now he's punishing me with the night shift. So, to say sorry, I have to wrap 100,000 gifts."
+> This replaces "Line 0" and "Line 3" below. The game name now lives only in the description, tags and chapters.
 
 **Line 0 — the fixed greeting (Mamunur, 2 Dec 2026; game name added the same day; changed to the natural American "Hey everyone, good to see you again" the same day).** Every video starts with the same words, said the same way:
 

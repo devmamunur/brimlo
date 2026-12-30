@@ -1,0 +1,234 @@
+[
+[
+"(?i)\\b(fall|adventure type) feeling\\b",
+"\\1 FEELKEEP"
+],
+[
+"(?i)\\b(it|this|it's) (feel|feels) like\\b",
+"\\1 FEELSLIKE"
+],
+[
+"(?i)\\bpillet tech to buy\\b",
+"peel a tag to buy"
+],
+[
+"(?i)\\bfillet freeze\\b",
+"fridge"
+],
+[
+"(?i)\\bfull raise paint are filled\\b",
+"full fridge paint are peeled"
+],
+[
+"(?i)\\b(phrase|priest|freeze)\\b",
+"fridge"
+],
+[
+"\\b(feeling|filling)\\b",
+"peeling"
+],
+[
+"\\b(Feeling|Filling)\\b",
+"Peeling"
+],
+[
+"\\b(feel|fill)\\b",
+"peel"
+],
+[
+"\\b(Feel|Fill)\\b",
+"Peel"
+],
+[
+"\\bfilled\\b",
+"peeled"
+],
+[
+"FEELSLIKE",
+"feels like"
+],
+[
+"FEELKEEP",
+"feeling"
+],
+[
+"(?i)\\bdid build 50\\b",
+"did peel 50"
+],
+[
+"(?i)\\bbuild (the|some|a|this) (whole garden|whole field|wall|boss|no problem)\\b",
+"peel \\1 \\2"
+],
+[
+"(?i)\\bbuild this whole field\\b",
+"peel this whole field"
+],
+[
+"(?i)\\bcan build the\\b",
+"can peel the"
+],
+[
+"(?i)\\ba big build\\b",
+"a big bill"
+],
+[
+"(?i)\\bkill the wall\\b",
+"peel the wall"
+],
+[
+"(?i)\\bgonna kill automatically\\b",
+"gonna peel automatically"
+],
+[
+"(?i)\\bjust kill those\\b",
+"just peel those"
+],
+[
+"(?i)\\bspill those\\b",
+"peel those"
+],
+[
+"(?i)\\bcan i deal here\\b",
+"can I peel here"
+],
+[
+"(?i)\\brun and fail\\b",
+"run and peel"
+],
+[
+"(?i)\\bget build up print\\b",
+"get more upgrades"
+],
+[
+"(?i)\\bmr\\.? (grub|group|grab|garb group|garb)\\b\\.?",
+"Mr. Grubb"
+],
+[
+"(?i)\\b(this|the) hard one\\b",
+"this harpoon"
+],
+[
+"(?i)\\b(harphone|hard phone|hardphone|power phone)\\b",
+"harpoon"
+],
+[
+"(?i)\\bswiss\\b",
+"switch"
+],
+[
+"(?i)\\bowner of the switch\\b",
+"on or off the switch"
+],
+[
+"(?i)\\bganfa\\b",
+"grandfather"
+],
+[
+"(?i)\\bone motor\\b",
+"one more door"
+],
+[
+"(?i)\\b(bending|branding) machine\\b",
+"vending machine"
+],
+[
+"(?i)\\bmillioner\\b",
+"millionaire"
+],
+[
+"(?i)\\btrilliona\\b",
+"trillionaire"
+],
+[
+"(?i)\\brumors done\\b",
+"rooms done"
+],
+[
+"(?i)\\bpool wall\\b",
+"full wall"
+],
+[
+"(?i)\\bthe worldest\\b",
+"the oldest coat"
+],
+[
+"(?i)\\bold escort\\b",
+"Oldest coat"
+],
+[
+"(?i)\\bfor the snipe\\b",
+"for this knife"
+],
+[
+"(?i)\\boh,? shit,? i just want\\b",
+"oh I just want"
+],
+[
+"(?i)\\bshit\\b",
+"sheet"
+],
+[
+"(?i)\\bShade\\b",
+"Sheet"
+],
+[
+"(?i)\\beasy pg\\b",
+"easy peasy"
+],
+[
+"(?i)\\bleft button\\b",
+"lift button"
+],
+[
+"(?i)\\bwashing me\\b",
+"watching me"
+],
+[
+"(?i)\\btears first\\b",
+"stairs first"
+],
+[
+"(?i)\\bless than one person\\b",
+"less than one percent"
+],
+[
+"(?i)\\bthe first hand\\b",
+"the faster hand"
+],
+[
+"(?i)\\bfirst hand\\b",
+"faster hand"
+],
+[
+"(?i)\\boh amg\\b",
+"oh my god"
+],
+[
+"(?i)\\bBrimlow?\\b",
+"Brimlo"
+],
+[
+"(?i)\\bdivine\\b",
+"divine"
+],
+[
+"\\bi\\b",
+"I"
+],
+[
+"\\bi'm\\b",
+"I'm"
+],
+[
+"\\bi'll\\b",
+"I'll"
+],
+[
+"\\bbmw\\b",
+"BMW"
+],
+[
+"\\bmona lisa\\b",
+"Mona Lisa"
+]
+]

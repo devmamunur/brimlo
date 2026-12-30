@@ -126,7 +126,7 @@ Test copies in the project "New Project 8" (timelines Test A Clear / Test B Radi
 | Format | Hybrid MOV |
 | Video encoder | Apple VT **HEVC** Hardware, CBR **10000 Kbps**, keyframe 2 s, **30 fps** (30 fps since 5 Dec 2026; was 60). Old setting if the test fails: Apple VT H.264 Hardware, CBR 12000 Kbps. See [recording-and-editing.md](recording-and-editing.md). |
 | Recording audio tracks | **1 + 2** on. Names: 1 = **Voice**, 2 = **Game** |
-| Recording audio encoder | **FFmpeg PCM (24-bit)**, lossless (set 1 Dec 2026; was CoreAudio AAC 160 kbps). ~2 GB more per hour (guess). |
+| Recording audio encoder | **FFmpeg ALAC (24-bit)**, lossless (set Thu 24 Dec 2026; was FFmpeg PCM 24-bit from 1 Dec 2026). ~1 GB per hour instead of 2.1; the voice track is bit-identical in a 10-minute test. ⚠ Not tested in DaVinci yet. Back to PCM: `basic.ini.bak-pcm-2026-12-24` in the OBS profile folder. |
 | Video | 1920×1080 canvas and output, **30 fps** (5 Dec 2026) |
 | Audio | 48 kHz, stereo. Global audio devices disabled (sources used instead) |
 | Advanced | NV12, Rec.709, Limited (standard) |

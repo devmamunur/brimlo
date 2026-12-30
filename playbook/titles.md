@@ -156,6 +156,7 @@ Update 7 days after publish (and after each swap).
 | Mailed It | "These letters aren't going to sort themselves" (Sat 5 Dec; Azrilich lowercase P4) → "I Delivered 1,000 Letters With My Bare Hands" (Sun 6 Dec 2026 ~10:35 PM; 48 views in ~43 h, CTR 2% at 14 h). Lesson (guess): the lazy-boss lowercase line needs Azrilich's known channel; for us it shows no giant job or tiny tool. "GIANT Mountain of Mail" dropped: not true, the game has small piles. | 81 (7 d), 97 (day 10) | 2.7% after (1,225 impressions, 28 d) — swap did not save it (no reach) |
 | Goblin Must Clean | "I Washed 100% of a GIANT Pile of Plates With a Sponge" (Wed 9 Dec) → "I Washed 100% of a GIANT Pile of Plates With a Sponge - Goblin Must Clean" (Wed 9 Dec 2026 ~9 PM, ~17 h after publish; 146 views, Search 0%, not in the top 48 of the API search for the name; English videos with the name: 75K, 21K, 18K, 14K). Test of the name on a late FOLLOW video — not a rule change yet. | check Sat 12 Dec | 2.5% before (2.4K impressions) |
 | One Billion Burgers Please (17 Dec) | A: "My Last Time Eating Burgers, So I Tried to Eat One BILLION Burgers" (Thu 17 Dec) → B: "I Ate 100% of a Valley Full of Burgers" (Fri 18 Dec, day 1) | A: 133 (day 1) | A: 2.4% (1.5K impr.) |
+| Hard Candy | "This Satisfying Incremental Is S+ Tier" (Thu 31 Dec) → "I Can't Stop Cutting This Candy" (Thu 31 Dec 2026, ~2 h after publish, 1 view, so no test of the old title) | check Sat 2 Jan 2027 | no data before |
 
 **These rules are not fixed (Mamunur, 11 Nov 2026).** Change a rule only after new market research (20+ games, small and big channels) or our own clear data, and write the date and the reason here.
 
@@ -175,3 +176,10 @@ Why different: in the Shorts feed the picture plays first and the title is a sma
 | **S4** | **"I" story, short** | I Waited the Whole Game for This MINIGUN | A personal moment |
 
 Rules: A/B/C set uses 3 different shapes · 25–45 characters before the hashtags, whole title under 75 · first words = the first 2 seconds · 1–2 CAPS words · no game name in the sentence (only a famous, searched game) · **exactly 2 hashtags at the end: `#GameNameNoSpaces #GenreTag`** (`#IncrementalGame`, `#IdleGame`, `#SurvivorLike` or `#ZombieGame`; never `#shorts`) · true to the Short, no "Demo", no emoji, no creator names · questions must have a real answer in the Short.
+
+## "I Played 100% of…" or "I [chore] 100% of…"? (checked 23 Dec 2026)
+
+- vilton uses "I Played 100% of [Verb] [giant number] [thing]" on all 7 videos. With a giant number: 9,451 (1,000,000 rubber bands) · 2,045 (1,000,000,000 lemons) · 1,410 (1,000,000 cigarettes). No number: 1,389 (Every Last Grain) · 131 (Let It Snow) · 113 (punching walls). So the giant number and the crazy job matter, not the words "I Played 100% of".
+- GamesAboutNothing never writes 100%: "I [did crazy job] [giant number] [thing]" → 68,458 (1,000,000,000,000 casino chips), 10,673 (1 million pounds of snow), 3,900 (10,000,000 words). One hit has no number (Chair Burning Game, 62,749).
+- Same game, both patterns: vilton "I Played 100% of Squeeze 1,000,000,000 Lemons" 2,045 · ours "I Squeezed 100% of a BILLION Lemons With My Hands" 2,366. About equal.
+- **Keep the house pattern.** When the game has a real giant number, put it in the title. Small sample (19 videos): an observation, not a new rule. To test next: full digits (1,000,000,000) instead of BILLION.

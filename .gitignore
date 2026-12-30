@@ -20,3 +20,7 @@ tools/denoise/bin/
 tools/denoise/out/
 tools/denoise/.venv/
 tools/denoise/checkpoints/
+tools/new-games/out/
+# AI model weights (216 MB, downloaded again by tools/denoise)
+/checkpoints/
+tools/subtitles/out/

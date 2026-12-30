@@ -1,0 +1,13 @@
+[
+["(?i)\\b(bean|been|bing|being|beam)\\b(?= (is|are|was|full|getting|again|upgrade|size|first))","bin"],
+["(?i)\\bthe bean\\b","the bin"],
+["(?i)\\bbigger bean\\b","bigger bin"],
+["(?i)\\bmore bigger bean\\b","more bigger bin"],
+["(?i)\\bbean and battery\\b","bin and battery"],
+["(?i)\\bthe dog\\b(?= (turns|charged|station|side))","the dock"],
+["(?i)\\bdog station\\b","dock station"],
+["(?i)\\bdust (fellow|valve|valu)\\b","dust value"],
+["(?i)\\bmaybe biscuit\\b","Biscuit"],
+["(?i)\\bbiscuit\\b","Biscuit"],
+["(?i)\\bMara\\b","Mara"]
+]

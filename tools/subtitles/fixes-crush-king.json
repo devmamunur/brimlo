@@ -1,0 +1,362 @@
+[
+[
+"Thank you\\.(?!\\w)",
+""
+],
+[
+"\\bi\\b",
+"I"
+],
+[
+"(?i)\\bcrash(ed|ing|es)?\\b",
+"crush\\1"
+],
+[
+"\\bcrushes comes\\b",
+"crushes cans"
+],
+[
+"(?i)\\bcrush comes by itself\\b",
+"crush cans by itself"
+],
+[
+"(?i)\\b(a|definitely a) (stare|stair) incremental\\b",
+"\\1n S-tier incremental"
+],
+[
+"(?i)\\bdefinitely a stair game\\b",
+"definitely an S-tier game"
+],
+[
+"(?i)\\ba stair incremental\\b",
+"an S-tier incremental"
+],
+[
+"\\bdefinitely an? ?n S-tier\\b",
+"definitely an S-tier"
+],
+[
+"(?i)\\bthe str upgrade\\b",
+"the S-tier upgrade"
+],
+[
+"(?i)\\bgts6\\b",
+"GTA 6"
+],
+[
+"(?i)\\b(the|this|nice|those) scans?\\b(?= in my bag| now| too| nice| also|$)",
+"\\1 cans"
+],
+[
+"(?i)\\bthe scans\\b",
+"the cans"
+],
+[
+"(?i)\\bthe scan\\b",
+"the can"
+],
+[
+"(?i)\\bthis scan\\b",
+"this can"
+],
+[
+"(?i)\\bnice scan\\b",
+"nice can"
+],
+[
+"(?i)\\bbury the cans?\\b",
+"carry the cans"
+],
+[
+"(?i)\\bbear (can|bottle)\\b",
+"beer \\1"
+],
+[
+"(?i)\\bbear bottle\\b",
+"beer bottle"
+],
+[
+"(?i)\\bex-gulpin\\b",
+"ex-girlfriend"
+],
+[
+"(?i)\\bmy X heart\\b",
+"my ex heart"
+],
+[
+"(?i)\\bmore (velo|below|bellow)\\b",
+"more value"
+],
+[
+"(?i)\\bless fellow\\b",
+"less value"
+],
+[
+"(?i)\\ba risk(en)? (can|and) further away\\b",
+"reach cans further away"
+],
+[
+"(?i)\\bLiverpool and done\\b",
+"lever pull and done"
+],
+[
+"(?i)\\bthe liver swing\\b",
+"the lever swing"
+],
+[
+"(?i)\\bone pulpit extra\\b",
+"one pull pays extra"
+],
+[
+"(?i)\\bit one full pre extra\\b",
+"in one pull pay extra"
+],
+[
+"(?i)\\b(a|the) full (crate spray|great price|credit fee) extra\\b",
+"\\1 full crate pays extra"
+],
+[
+"(?i)\\ba full credit fee extra\\b",
+"a full crate pays extra"
+],
+[
+"(?i)\\bif whole create sell itself\\b",
+"a full crate sells itself"
+],
+[
+"(?i)\\bfull car raise every five up to 50 crates\\b",
+"full crate raise every price up to 50 crates"
+],
+[
+"(?i)\\bdifferent can in the crate race it's parise\\b",
+"different can in the crate raises its price"
+],
+[
+"(?i)\\bteam can count\\b",
+"tin can count"
+],
+[
+"(?i)\\bflick loader\\b",
+"quick loader"
+],
+[
+"(?i)\\bquick holds\\b",
+"quick hands"
+],
+[
+"(?i)\\bone can two coins\\b",
+"one can two cans"
+],
+[
+"(?i)\\bnearby coins pump into\\b",
+"nearby cans jump into"
+],
+[
+"(?i)\\bpile of coins\\b(?! not| no)",
+"pile of cans"
+],
+[
+"(?i)\\bswap up\\b",
+"sweep up"
+],
+[
+"(?i)\\bSlickle the next\\b",
+"quicker the next"
+],
+[
+"(?i)\\bheavy handle the coins gave it sooner\\b",
+"heavy handle the cans give in sooner"
+],
+[
+"(?i)\\bhalfway and the price finish the can\\b",
+"halfway and the press finish the can"
+],
+[
+"(?i)\\b60 percent spread\\b",
+"60 percent speed"
+],
+[
+"(?i)\\bhalfway and press fight\\b",
+"halfway and press finish"
+],
+[
+"(?i)\\bpress finish then can\\b",
+"press finish the can"
+],
+[
+"(?i)\\bpicking spread\\b",
+"picking speed"
+],
+[
+"(?i)\\bthe press is spread up\\b",
+"the press is speed up"
+],
+[
+"(?i)\\bstill buyer\\b",
+"steel buyer"
+],
+[
+"(?i)\\bstill cans? pays? more\\b",
+"steel can pay more"
+],
+[
+"(?i)\\bfish seed\\b",
+"fish tin"
+],
+[
+"(?i)\\blucky log\\b",
+"lucky one"
+],
+[
+"(?i)\\btake eternals\\b",
+"take eternity"
+],
+[
+"(?i)\\bwhere is the hanger uh lamp burles\\b",
+"where is the hammer uh lamp bulbs"
+],
+[
+"(?i)\\bLumpburles\\b",
+"lamp bulbs"
+],
+[
+"(?i)\\bTrust this\\b",
+"Crush this"
+],
+[
+"(?i)\\bsix turn more other six turn also\\b",
+"six done more other six done also"
+],
+[
+"(?i)\\bone goes here\\b",
+"one goes here"
+],
+[
+"(?i)\\bnice one score\\b",
+"nice one goes"
+],
+[
+"(?i)\\btell (everything|what we have)\\b",
+"sell \\1"
+],
+[
+"(?i)\\bsale what we have\\b",
+"sell what we have"
+],
+[
+"(?i)\\bthe back can\\b",
+"the bag can"
+],
+[
+"(?i)\\bthe back capacity\\b",
+"the bag capacity"
+],
+[
+"(?i)\\bthe game is in\\b",
+"the game is end"
+],
+[
+"(?i)\\bgame is in here\\b",
+"game is end here"
+],
+[
+"(?i)\\bthe demo is in\\b",
+"the demo is end"
+],
+[
+"(?i)\\ball are mixed\\b",
+"all are maxed"
+],
+[
+"(?i)\\btie this one was\\b",
+"try this one was"
+],
+[
+"(?i)\\bthe throat lots of car\\b",
+"the road lots of car"
+],
+[
+"(?i)\\btalk and face more\\b",
+"tall can pays more"
+],
+[
+"(?i)\\bgive me some bread\\b",
+"give me some upgrade"
+],
+[
+"(?i)\\belephant left\\b",
+"eleven left"
+],
+[
+"(?i)\\bdig up a big load of coins\\b",
+"dig up a big load of cans"
+],
+[
+"(?i)\\bshovel holds more coins\\b",
+"shovel holds more cans"
+],
+[
+"(?i)\\bwith hands and coins\\b",
+"with cans and coins"
+],
+[
+"(?i)\\bwho am I have 9451\\b",
+"who am I I have 9451"
+],
+[
+"(?i)\\boh I have z 300 three thousand\\b",
+"oh I have the 303 thousand"
+],
+[
+"(?i)\\bthis update that\\b",
+"this upgrade that"
+],
+[
+"(?i)\\bnumber 7 the bag\\b",
+"the bag"
+],
+[
+"(?i)\\boh m g\\b",
+"OMG"
+],
+[
+"\\bOMZ\\b|\\boh MZ\\b",
+"OMG"
+],
+[
+"(?i)\\bstill can't pay more\\b",
+"steel cans pay more"
+],
+[
+"(?i)\\bI can't crush in the in a row pay more\\b",
+"cans crushed in a row pay more"
+],
+[
+"(?i)\\bcan crush in a row payment\\b",
+"cans crushed in a row pay more"
+],
+[
+"(?i)\\blever this softly\\b",
+"lever press softly"
+],
+[
+"(?i)\\bthrill a port left\\b",
+"thirty four left"
+],
+[
+"(?i)\\bwhat I have great\\b",
+"what I have upgrade"
+],
+[
+"(?i)\\bhow the pool area\\b",
+"how the full area"
+],
+[
+"(?i)\\bthis is what I went\\b",
+"this is what I want"
+],
+[
+"(?i)\\bjust feel forget\\b",
+"just feel forgot"
+]
+]

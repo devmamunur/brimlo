@@ -1,0 +1,6 @@
+[
+["(?i)\\b(the )?seizure\\b","scissors"],
+["(?i)\\bthe center is taking\\b","Santa is taking"],
+["(?i)\\bSanta take electricity\\b","Santa takes electricity"],
+["(?i)\\bthe scissor\\b","the scissors"]
+]

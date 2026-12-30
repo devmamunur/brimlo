@@ -50,17 +50,17 @@ Write with `/script`. Fill [../playbook/script-card/template.md](../playbook/scr
 ## Description
 
 ```
-[First line: one short personal line, e.g. "This one was really fun. Help Brimlo reach 100 subs :)"]
-[Game name + "incremental game" + the hook]
-CURRENT SUBS: [real number from Studio]
+[Line 1: one short story line about the game's job, e.g. "My landlord painted this mansion for 150 years, and I only had a credit card."]
 
-🎮 Game: [Name] on Steam: [link]
-Developer: [name]
+I played [Game name], a new [type] incremental game: [the chore + the goal, one sentence]. [Full game / demo, from the start to the ending.]
+
+🎮 Game name: [Game name]
 
 Chapters
-00:00 ...
+00:00 [Hook title]
+...
 
-#incremental #idlegame #[game]
+#[GameName] #IncrementalGame #SatisfyingGames
 ```
 
 ## Tags

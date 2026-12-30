@@ -40,3 +40,4 @@ Honest, short, practical. One clear decision at the end.
 
 - Don't invent numbers. If something is missing, write "?".
 - Compare videos with each other, not with big channels.
+- **No-link experiment (from 23 Dec 2026):** read the comments of every video since 23 Dec 2026, count viewers who ask for the game link or name, and fill the table in `playbook/upload-checklist.md` → Description. Decide after 10 videos.

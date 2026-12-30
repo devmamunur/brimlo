@@ -1,0 +1,6 @@
+[
+["(?i)\\balien crushed my birthday party\\b", "aliens crashed my birthday party"],
+["(?i)\\bdessert for\\b", "dessert fork"],
+["(?i)\\bflavor broke\\b", "flavor book"],
+["(?i)\\bdeep team\\b", "dev team"]
+]

@@ -309,7 +309,14 @@ export const WATCH_CHANNELS: Record<string, string> = {
   // added 14 Dec 2026
   VitaminGames: "UCyfAVY3G6ppVX_VKs330wZA",
   "미니즈TV": "UCtKUEfrCSnQAC9be3iNLeWA",
+  // added 21 Dec 2026 (Mamunur): new small channels that grew fast by playing new Steam chore games ~1 day after launch.
+  // /pick-game checks their newest uploads FIRST.
+  GamesAboutNothing: "UCSKJww_2LDQFsaxNxvxLNVg",
+  "vilton (VLTPlays)": "UCD9FZnG_cHAAPKauRR5d1Bg",
 };
+
+/** New small channels /pick-game reads first (Mamunur, 21 Dec 2026). */
+export const NEW_SMALL_CHANNELS = ["GamesAboutNothing", "vilton (VLTPlays)"];
 
 export const waveScanInput = z.object({
   queries: z.array(z.string().min(2)).min(1).max(12).default(DEFAULT_WAVE_QUERIES).describe("Searches to run. Each costs ~102 units (0 if run in the last 2 hours)"),

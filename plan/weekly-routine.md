@@ -19,7 +19,7 @@ About 10–12 hours a week. Most of it on Saturday and Sunday.
 |---|---|
 | 9–10 PM | Home, dinner, family time |
 | 10 PM | Sleep |
-| 4:00 AM | Wake up, `/pick-game` (waves change overnight, pick now) |
+| 4:00 AM | Wake up, `/pick-game` (new games of the last 48 h, pick now) |
 | 4:15–7:00 | Record (quiet roads, no horns) |
 | 7:00–9:00 | Edit + export (short game → done ~8 AM) |
 | ~9:00–10:00 | `/finish-video`, upload, publish as soon as ready |

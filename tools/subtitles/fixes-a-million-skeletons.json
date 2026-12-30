@@ -1,0 +1,13 @@
+[
+["(?i)\\blighting\\b", "lightning"],
+["(?i)\\b(stop|staff|stuff) of water\\b", "Staff of Water"],
+["(?i)\\belbow\\b", "elf bow"],
+["(?i)\\b(bonds|bone's)\\b", "bones"],
+["(?i)\\bthe (lice|lick|lich's)\\b sword", "the Lich's sword"],
+["(?i)\\bleast sword\\b", "Lich's sword"],
+["(?i)\\buse the lich\\b", "use the Lich's sword"],
+["(?i)\\bwarrior demon blade\\b", "Warrior Demon Blade"],
+["(?i)\\bthunder thrower\\b", "Thunder Thrower"],
+["(?i)\\bbaseball board\\b", "baseball bat"],
+["(?i)\\bbaseball is good\\b", "baseball bat is good"]
+]

@@ -1,0 +1,122 @@
+[
+[
+"(?i)\\b(play|playing) the shovel( it)?\\b",
+"\\1 Just Shovel It"
+],
+[
+"(?i)\\bi water(ed)? a (pizza|relay)\\b",
+"I ordered a \\2"
+],
+[
+"(?i)\\bpizza guy can find\\b",
+"pizza guy can't find"
+],
+[
+"(?i)\\bgarage (font|fund|farm|form)\\b",
+"garage front"
+],
+[
+"(?i)\\bguidance font\\b",
+"garage front"
+],
+[
+"(?i)\\bback (capacity|cap)\\b",
+"bag \\1"
+],
+[
+"(?i)\\bsnow fries\\b",
+"snow price"
+],
+[
+"(?i)\\bmore fries\\b",
+"more price"
+],
+[
+"(?i)\\b(hit|head|it) ?(canon|cannon)(s?)\\b",
+"heat cannon\\3"
+],
+[
+"(?i)\\bheadcanon\\b",
+"heat cannon"
+],
+[
+"(?i)\\bhit gun\\b",
+"heat gun"
+],
+[
+"(?i)\\b(melt|mail|meld|male) ?(the |this |those |full )?(eyes|dice|dies|ize)\\b",
+"melt \\2ice"
+],
+[
+"(?i)\\bmeldize\\b",
+"melt ice"
+],
+[
+"(?i)\\b(some more|the|those|full|clean some more|big|lots of) eyes\\b",
+"\\1 ice"
+],
+[
+"(?i)\\bfew more (plates|fleas|plays|place)\\b",
+"few more please"
+],
+[
+"(?i)\\bcobbles\\b",
+"cables"
+],
+[
+"(?i)\\bcowl\\b",
+"cable"
+],
+[
+"(?i)\\b(kismas|christmas) (tea|mystery)\\b",
+"Christmas tree"
+],
+[
+"(?i)\\bkismas\\b",
+"Christmas"
+],
+[
+"(?i)\\bscope (depth|dip|dipped)\\b",
+"scoop depth"
+],
+[
+"(?i)\\bscoop (dip|dipped)\\b",
+"scoop depth"
+],
+[
+"(?i)\\byour fashions\\b",
+"your patience"
+],
+[
+"Shovel It!\\.",
+"Shovel It!"
+],
+[
+"(?i)\\bdice are broken\\b",
+"the ice is broken"
+],
+[
+"(?i)\\bmy eyes okay\\b",
+"my ice okay"
+],
+[
+"(?i)\\bdigging spirit\\b",
+"digging speed"
+],
+[
+"(?i)\\bsnow like (tool|tools)\\b",
+"snowflake \\1"
+],
+[
+"(?i)\\bscoop plates\\b",
+"scoop please"
+],
+[
+"(?i)\\bmay sent a\\b",
+"may Santa"
+],
+[
+"(?i)\\bheat canon\\b",
+"heat cannon"
+]
+]

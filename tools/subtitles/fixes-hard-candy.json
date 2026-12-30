@@ -1,0 +1,226 @@
+[
+[
+"Thank you\\.(?!\\w)",
+""
+],
+[
+"Let's pray\\.",
+""
+],
+[
+"\\bi\\b",
+"I"
+],
+[
+"(?i)\\bcandy brooks\\b",
+"candy broke"
+],
+[
+"(?i)\\b(three|23) events lies\\b",
+"\\1 even slice"
+],
+[
+"(?i)\\beven slides\\b",
+"even slice"
+],
+[
+"(?i)\\bevent slice\\b",
+"even slice"
+],
+[
+"(?i)\\b14 events nice\\b",
+"14 even slice nice"
+],
+[
+"(?i)\\bnot the event\\b",
+"not the even"
+],
+[
+"(?i)\\beven lies\\b",
+"even slice"
+],
+[
+"(?i)\\beven is sliced\\b",
+"even slice"
+],
+[
+"(?i)\\ball slides\\b",
+"all slice"
+],
+[
+"(?i)\\bgreen strip strict\\b",
+"green striped stick"
+],
+[
+"(?i)\\bnews type\\b",
+"new type"
+],
+[
+"(?i)\\bgive me more hair\\b",
+"give me more here"
+],
+[
+"(?i)\\bstick knife\\b",
+"steak knife"
+],
+[
+"(?i)\\bhow long history\\b",
+"longer stick"
+],
+[
+"(?i)\\byolo\\b",
+"yellow"
+],
+[
+"(?i)\\bcreamy stick\\b",
+"cream stick"
+],
+[
+"(?i)\\beven car\\b",
+"even cut"
+],
+[
+"(?i)\\b(proper|perfect|more) card\\b",
+"\\1 cut"
+],
+[
+"(?i)\\bwrong cart\\b",
+"wrong cut"
+],
+[
+"(?i)\\bI can card\\b",
+"I can cut"
+],
+[
+"(?i)\\bsharp treat\\b",
+"sharp teeth"
+],
+[
+"(?i)\\bnot showing oh too even\\b",
+"not showing oh two even"
+],
+[
+"(?i)\\bI\\s+brachia ",
+""
+],
+[
+"(?i)\\blemon country\\b",
+"lemon candy"
+],
+[
+"(?i)\\blight I have\\b",
+"right I have"
+],
+[
+"(?i)\\broller\\b",
+"ruler"
+],
+[
+"(?i)\\bbuy the roll at\\b",
+"buy the ruler at"
+],
+[
+"(?i)\\bI just you lost\\b",
+"I just lost"
+],
+[
+"(?i)\\bbatter knife hearing knife help enough\\b",
+"better knife paring knife"
+],
+[
+"(?i)\\bclean throw in one place\\b",
+"clean through in one press"
+],
+[
+"(?i)\\bon its floor\\b",
+"a flower"
+],
+[
+"(?i)\\bDaisy floor\\b",
+"daisy flower"
+],
+[
+"(?i)\\btry bag with\\b",
+"striped bag with"
+],
+[
+"(?i)\\bback paper\\b",
+"paper bag"
+],
+[
+"(?i)\\bmore than \\$60\\. Yeah\\b",
+"more than $16. Yeah"
+],
+[
+"(?i)\\bpopper hot candy\\b",
+"proper hard candy"
+],
+[
+"(?i)\\blemonet\\b",
+"lemonade"
+],
+[
+"(?i)\\b31 \\$1\\b",
+"31 dollar"
+],
+[
+"(?i)\\bworm slab\\b",
+"warm slab"
+],
+[
+"(?i)\\bthis one is hard\\b(?= perfect)",
+"this one is heart"
+],
+[
+"(?i)\\bit's hard and lemon\\b",
+"it's heart and lemon"
+],
+[
+"(?i)\\blime streak\\b",
+"lime stick"
+],
+[
+"(?i)\\bthe shape knife\\b",
+"the sharp knife"
+],
+[
+"(?i)\\bupgrade is hard stick\\b",
+"upgrade is third stick"
+],
+[
+"(?i)\\bclever\\b",
+"cleaver"
+],
+[
+"(?i)\\bleft it let it go\\b",
+"lift it let it go"
+],
+[
+"(?i)\\bfourth stake\\b",
+"fourth stick"
+],
+[
+"(?i)\\bget wise\\b",
+"get twice"
+],
+[
+"(?i)\\btry it's low\\b",
+"try it's slow"
+],
+[
+"(?i)\\bperfect for right for at once\\b",
+"perfect four right four at once"
+],
+[
+"(?i)\\bchristian area\\b",
+"kitchen area"
+],
+[
+"(?i)\\bnow the beast\\b",
+"now the beach"
+],
+[
+"(?i)\\bbest part today\\b",
+"beach part today"
+]
+]

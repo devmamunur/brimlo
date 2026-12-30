@@ -32,7 +32,7 @@ def probe(path):
     v = next(s for s in j["streams"] if s["codec_type"] == "video")
     num, den = map(int, v["r_frame_rate"].split("/"))
     return {"fps": round(num / den), "w": v["width"], "h": v["height"],
-            "duration": float(j["format"]["duration"]),
+            "duration": float(j["format"]["duration"]), "streams": j["streams"],
             "audio": sum(1 for s in j["streams"] if s["codec_type"] == "audio")}
 
 
@@ -64,11 +64,18 @@ def prep(a):
     game = 1 - voice
     print(f"voice = track {voice + 1} ({sil[voice]/60:.0f} min silent), game = track {game + 1}")
     base = Path(raw).with_name(a.name)
-    vmov, gm4a = f"{base}-voice.mov", f"{base}-game.m4a"
+    # AAC game track -> .m4a copy; PCM game track (OBS setting since 22 Dec 2026) -> 16-bit .wav (m4a cannot hold PCM)
+    pcm = any(x["codec_type"] == "audio" and x["codec_name"].startswith("pcm") for x in info["streams"])
+    vmov, gm4a = f"{base}-voice.mov", f"{base}-game.{'wav' if pcm else 'm4a'}"
     # PCM voice: an AAC voice source made Resolve swap A1/A2 (3 Nov 2026)
-    sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-map", "0:v:0", "-map", f"0:a:{voice}",
-        "-c:v", "copy", "-c:a", "pcm_s16le", vmov])
-    sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-map", f"0:a:{game}", "-c", "copy", gm4a])
+    if a.reuse_voice and os.path.exists(vmov) and abs(probe(vmov)["duration"] - info["duration"]) < 0.5:
+        print("voice copy: already made, reusing it")
+    else:
+        sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-map", "0:v:0", "-map", f"0:a:{voice}",
+            "-c:v", "copy", "-c:a", "pcm_s16le", vmov])
+    sh(["ffmpeg", "-v", "error", "-y", "-i", raw, "-map", f"0:a:{game}",
+        "-c:a", "pcm_s16le" if pcm else "copy", gm4a])
+    info.pop("streams")
     s, open_start = silences(vmov, 0)
     if open_start is not None:
         s.append((open_start, info["duration"]))
@@ -181,6 +188,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     a = sub.add_parser("prep"); a.add_argument("raw"); a.add_argument("--name", required=True)
+    a.add_argument("--reuse-voice", action="store_true")
     b = sub.add_parser("build"); b.add_argument("--name", required=True); b.add_argument("--plan", required=True)
     args = p.parse_args()
     prep(args) if args.cmd == "prep" else build(args)

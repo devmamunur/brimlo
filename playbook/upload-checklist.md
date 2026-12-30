@@ -32,24 +32,26 @@ Run through this before every upload. After uploading, run `/publish`.
 
 ## Description
 
+**Final template (Mamunur, 23 Dec 2026), use it for every new video.** Never add: subscriber count, "subscribe" or "help us reach X subs" text, the developer name, or any link. Only the game name.
+
+**No-link experiment (Mamunur, started 23 Dec 2026 with Peel These Walls):** keep the link out and count how many viewers ask for the link or the game name in the comments. `/weekly-review` checks it with `brimlo_video_comments` on every video since 23 Dec. Decide after 10 videos (starting limits, a guess): 3 or more different viewers ask → add one Steam link line; fewer → keep it out. When someone asks, reply with the game name.
+
+| Video | Checked | Asked for link / name |
+|---|---|---|
+| Peel These Walls (23 Dec 2026) | | |
+
 ```
-[Line 1: one short personal line, e.g. "This one was really fun. Help Brimlo reach 100 subs :)"]
-[Line 2: game name + "incremental game" + the hook, one sentence]
-[Line 3: demo / playtest / launch info if relevant]
-CURRENT SUBS: [real number from Studio]
+[Line 1: one short story line about the game's job, e.g. "My landlord painted this mansion for 150 years, and I only had a credit card."]
 
-Calm, full-length gameplay to relax or fall asleep to. You rest. I'll keep going.
-Which game should I play next? Tell me in the comments.
+I played [Game name], a new [type] incremental game: [the chore + the goal, one sentence]. [Full game / demo, from the start to the ending.]
 
-🎮 [Game] on Steam: [link]
-Developer: [name]
+🎮 Game name: [Game name]
 
 Chapters
-00:00 [Cold open title]
-00:30 [...]
+00:00 [Hook title]
 ...
 
-#incrementalgame #[GameName] #idlegame
+#[GameName] #IncrementalGame #SatisfyingGames
 ```
 
 ## Chapters
@@ -80,8 +82,9 @@ Chapters
 
 ## After it's live
 
-- [ ] **Fix the subtitles** (same day, once the automatic captions exist): run the subtitle cleaner in [tools/subtitles/](../tools/subtitles/README.md) and upload the file in Studio (Edit subtitles → ⋮ → Upload file → Publish). Auto captions get an accent wrong; good subtitles help viewers understand you (JonnyBebop's viewers praise his). The chapters are made from these captions too.
-- [ ] **Pin your own comment** right after publishing: one funny moment or extra fact from the video + "Which game should I play next?"
+- [ ] **Captions: upload our own, before publish** (23 Dec 2026, worked on Peel These Walls; no need to wait for YouTube's automatic ones): `python3 -I tools/subtitles/seg2srt.py tools/transcribe/out/<name>/segments.json tools/subtitles/out/<slug>.srt <fixes.json>` (transcript must be from the **final export**). Copy `fixes-peel-these-walls.json` and change the words for this game (misheard verbs, names). Studio → Languages → Edit subtitles → Upload file → With timing → Publish. Chapters come from the same transcript.
+- [ ] **Studio check before publish:** title, description, thumbnail, playlist, tags (easy to forget: empty on 22 Dec), captions, end screen ("Import from latest video" if it has the same playlist), not made for kids, AI use = No, Gaming, language English, schedule time.
+- [ ] **Pin your own comment** right after publishing. **Short version from 23 Dec 2026 (Mamunur): ONE line, about 6–12 words, a RIDICULOUS joke that fits this game's job and vibe + subscribing, 1 emoji.** Model: VLTPlays "Smoking kills, but subscribing to the channel heals. :)" (4 likes). Ours: "I peeled my landlord like a banana. Subscribe or you're next 🍌". The sub goal number is optional now. Older 2-line version: **Test from Tue 22 Dec 2026** (Mamunur, idea from VLTPlays' pinned "few spots left before 50 subs" comment): line 1 = a funny joke about **this game's chore** (new every video, like the running joke); line 2 = a light subscribe joke with a **real small goal** (50 → 100 → 250 → 500 as we grow). Example: "I squeezed a BILLION lemons and still didn't get one glass of lemonade 🍋 / Help me reach 50 subs — I promise not to squeeze you." Never "sub for sub", never begging. `/finish-video` writes it. Say the same small goal once in the video (after the first big upgrade, ~minute 3–5) and at the end. **Measure:** subs per 1,000 views (before the test ~1.3, 21 Dec 2026) in `/weekly-review` after ~10 videos.
 - [ ] **Reply to every comment** in the first 48 h, short and friendly. marqujj does this and gets 150–376 comments per video.
 - [ ] Game suggestions from comments → write them in `games/backlog.md`. When you play one, say "You suggested this one" in the video and the description.
 - [ ] Run `/publish` so the log and calendar stay true

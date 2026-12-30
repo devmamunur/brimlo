@@ -9,7 +9,7 @@ Full, checked OBS + Resolve audio setup: **[voice-presets.md](voice-presets.md)*
 1. **Output mode: Advanced. Recording format: Hybrid MOV.** Recording path on the **Mac's internal SSD**: `~/Movies/OBS` (Mamunur, 5 Dec 2026: the external SSD sometimes disconnects and breaks the recording, so OBS never records to it). ~10 GB per 90 min (Mailed It raw), so delete or move old raw files after the video is published.
 2. **Settings → Hotkeys → "Add Chapter Marker"** → choose a key you can press easily (e.g. F9).
 3. **Audio:** mic on **Track 1 (Voice)** only, game on **Track 2 (Game)** only. Mic filters: RNNoise → Limiter -3 dB. No EQ/pitch/compressor in OBS.
-4. Video: 1920×1080, **30 fps** (Mamunur, 5 Dec 2026), **Apple VT HEVC (H.265)** hardware encoder, CBR **10000 Kbps**, keyframe 2 s, profile main. In use since Oct 2026; a 94-min recording is ~10 GB (Mailed It raw, 4 Dec 2026). If a recording ever looks blocky, go back to Apple VT H.264, 12000 Kbps.
+4. Video: 1920×1080, **30 fps** (Mamunur, 5 Dec 2026), **Apple VT HEVC (H.265)** hardware encoder, CBR **6000 Kbps** (from Thu 24 Dec 2026, Mamunur wants smaller files; before 10000), keyframe 2 s, profile main. Size: ~3.7 GB per hour (video 2.7 + lossless ALAC sound ~1, estimate); before ~6.6 GB. Test on the Peel These Walls raw (3 clips × 20 s): SSIM 0.983–0.998 against the 10000 file. Old setting: `recordEncoder.json.bak-10000-2026-12-24` in the OBS profile folder. At 10000 a 94-min recording was ~10 GB (Mailed It raw, 4 Dec 2026). If a recording ever looks blocky, go back to Apple VT H.264, 12000 Kbps.
    - Why: the **bitrate** sets the file size, not the fps. 30 fps at 12000 Kbps gives about the same file size. Seabun (60 fps, H.264 12000 Kbps) was ~16 GB raw. Why 10000 and not 8000: the video is compressed 3 times (OBS → Resolve export → YouTube), and OBS forum users advise more data for recordings you edit than for streams. HEVC 10000 should look better than the old H.264 12000 and be ~1/6 smaller (estimate). **30 fps since 5 Dec 2026** (Mamunur): chore games are calm, 30 fps looks fine and is lighter for the Mac. (Before: 60 fps for fast survivor-likes; YouTube plays 1080p60 at a higher bitrate — only worth it for fast games.)
 5. Sources: macOS Screen Capture (game window) for Mac games; for CrossOver games, capture the window or the display.
 6. Test once: record 2 minutes, press the marker, check in DaVinci that the marker is in the right place (one user saw markers ~65 s late).
@@ -68,7 +68,7 @@ Silence removal: one source says Resolve 20.2+/21 free has *Clip → Audio Opera
 
 ## Length guide
 
-- **40–70 minutes** (27 Nov 2026; was 60–120). Stop when the game's main goal is done. **Never stretch.**
+- **No fixed length** (Mamunur, 22 Dec 2026; was 40–70 min). Keep every good part, cut the boring parts. Stop when the game's main goal is done. **Never stretch.**
 - The length is whatever is left **after** the cuts above. Do not keep quiet parts just to reach a length. A busy 50 min video is better than a 90 min video with gaps.
 - From 9 Nov: the Saturday session makes **two** 60–90 min videos on **two different games**.
 
